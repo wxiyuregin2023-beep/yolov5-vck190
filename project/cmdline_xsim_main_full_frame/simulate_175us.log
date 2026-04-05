@@ -1,0 +1,141 @@
+#-----------------------------------------------------------
+# xsim v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Fri Apr  3 15:41:57 2026
+# Process ID: 153500
+# Current directory: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim_main_full_frame
+# Command line: xsim.exe -log simulate_175us.log -mode tcl -source {xsim.dir/tb_vck190_yolov5_cmdline/xsim_script.tcl}
+# Log file: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim_main_full_frame/simulate_175us.log
+# Journal file: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim_main_full_frame\xsim.jou
+# Running On: DESKTOP-ISTDRED, OS: Windows, CPU Frequency: 3110 MHz, CPU Physical cores: 12, Host memory: 16892 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_vck190_yolov5_cmdline/xsim_script.tcl
+# xsim {tb_vck190_yolov5_cmdline} -autoloadwcfg -tclbatch {run_175us.tcl} -onfinish quit -protoinst {protoinst_files/bd_b846.protoinst} -protoinst {protoinst_files/vck190_noc_ddr_bd.protoinst} -protoinst {protoinst_files/xlnoc.protoinst}
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_b846.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst//S00_AXI_nmu/SAXI4
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst//S01_AXI_nmu/SAXI4
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst//S02_AXI_nmu/SAXI4
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/vck190_noc_ddr_bd.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i//axi_noc_0/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i//axi_noc_0/S01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i//axi_noc_0/S02_AXI
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/xlnoc.protoinst
+Time resolution is 1 ps
+source run_175us.tcl
+## run 175 us
+File : nocattrs.dat Opened Successfully for IP bd_b846_MC0_ddrc_0
+S80 is ACTIVE
+Updating  bd_b846_S00_AXI_nmu_0 and nocattrs.dat
+Updating  bd_b846_S01_AXI_nmu_0 and nocattrs.dat
+Updating  bd_b846_S02_AXI_nmu_0 and nocattrs.dat
+Info: tb_vck190_yolov5.dut.vck190_yolov5_top_i.u_noc_ddr_bd.vck190_noc_ddr_bd_i.axi_noc_0.inst.MC0_ddrc.inst.noc_ddr4_phy.inst.u_ddr4mc_top,initDone raised at  356.00 ns 
+Time: 356 ns  Iteration: 10
+[500.00 ns] INFO: testbench asserted reset low.
+[1000.00 ns] INFO: testbench released reset.
+[1300.00 ns] INFO: entering DDR preload.
+[1300.00 ns] INFO: preload burst start addr=0x0000000000000000 beats=54
+[1300.05 ns] DDR RESP CLK edge ck_t=0 ck_c=1
+[1300.55 ns] DDR RESP CLK edge ck_t=1 ck_c=0
+[1301.05 ns] DDR RESP CLK edge ck_t=0 ck_c=1
+[1301.55 ns] DDR RESP CLK edge ck_t=1 ck_c=0
+[1302.05 ns] DDR RESP CLK edge ck_t=0 ck_c=1
+[1302.55 ns] DDR RESP CLK edge ck_t=1 ck_c=0
+[1306.00 ns] INFO: preload burst AW handshake addr=0x0000000000000000 len=54
+[1306.00 ns] AXI FMAP WR AW addr=0x0000000000000000 len=54 [preload]
+[1314.00 ns] INFO: preload burst W handshake addr=0x0000000000000000 beat=1/54
+[1322.00 ns] INFO: preload burst W handshake addr=0x0000000000000040 beat=2/54
+[1330.00 ns] INFO: preload burst W handshake addr=0x0000000000000080 beat=3/54
+[1338.00 ns] INFO: preload burst W handshake addr=0x00000000000000c0 beat=4/54
+[1396.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1396.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=00 ba=00 adr=0x00000
+[1397.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=00 ba=00 adr=0x00000
+[1397.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1400.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1400.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=01 ba=00 adr=0x00000
+[1401.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=01 ba=00 adr=0x00000
+[1401.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1408.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=0 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1408.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=0 cke=1 odt=0 bg=00 ba=00 adr=0x10008
+[1409.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=00 ba=00 adr=0x10008
+[1409.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1416.55 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0000
+[1417.05 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0000
+[1417.30 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0c06
+[1417.55 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0c06
+[1417.80 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0003
+[1418.05 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0003
+[1418.30 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0001
+[1418.55 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0001
+[9998.00 ns] INFO: preload progress beats=1024/19258 addr=0x000000001000f140
+[18590.00 ns] INFO: preload progress beats=2048/19258 addr=0x000000001001f140
+[27182.00 ns] INFO: preload progress beats=3072/19258 addr=0x000000001002f140
+[35774.00 ns] INFO: preload progress beats=4096/19258 addr=0x000000001003f140
+[44366.00 ns] INFO: preload progress beats=5120/19258 addr=0x000000001004f140
+[52958.00 ns] INFO: preload progress beats=6144/19258 addr=0x000000001005f140
+[61550.00 ns] INFO: preload progress beats=7168/19258 addr=0x000000001006f140
+[70142.00 ns] INFO: preload progress beats=8192/19258 addr=0x000000001007f140
+[78734.00 ns] INFO: preload progress beats=9216/19258 addr=0x000000001008f140
+[87326.00 ns] INFO: preload progress beats=10240/19258 addr=0x000000001009f140
+[95934.00 ns] INFO: preload progress beats=11264/19258 addr=0x00000000100af140
+[104526.00 ns] INFO: preload progress beats=12288/19258 addr=0x00000000100bf140
+[113118.00 ns] INFO: preload progress beats=13312/19258 addr=0x00000000100cf140
+[121710.00 ns] INFO: preload progress beats=14336/19258 addr=0x00000000100df140
+[130302.00 ns] INFO: preload progress beats=15360/19258 addr=0x00000000100ef140
+[138894.00 ns] INFO: preload progress beats=16384/19258 addr=0x00000000100ff140
+[147486.00 ns] INFO: preload progress beats=17408/19258 addr=0x000000001010f140
+[156078.00 ns] INFO: preload progress beats=18432/19258 addr=0x000000001011f140
+[162986.00 ns] INFO: preload progress beats=19258/19258 addr=0x000000001012bfc0
+[163078.00 ns] INFO: DDR preload completed. files=5 bytes=1232480 beats=19258 fmap_base=0x10000000 weight_base=0x00000000
+[163078.00 ns] INFO: DDR responder monitor enabled.
+[163086.00 ns] INFO: start asserted after DDR preload and PHY/Responder boot window.
+[163090.00 ns] INFO: fmap load started for layer=1 src=0x10000000 bank=0 inputs=1
+[163090.00 ns] INFO: feature_map_pool frame-stream load_start layer=1 src=0x10000000 dst=0x1012c000
+[163094.00 ns] MILESTONE: fmap_load_done layer=1 bank=0
+[163094.00 ns] SNAPSHOT fmap_load_done done=0 accel_done=0 sched_done=0 hc_state=1 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=1
+[163094.00 ns] SNAPSHOT fmap_load_done wgt_reads=0 fmap_reads=0 fmap_writes=0 fmap_write_resps=0 weight_done=0 fmap_load_done=1 conv_done=0 fmap_store_done=0
+[163094.00 ns] SNAPSHOT fmap_load_done fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=0 frame_store_wait=0 frame_conv_started=0 frame_conv_done_q=0
+[163094.00 ns] SNAPSHOT fmap_load_done wr_cmd_valid=0 wr_cmd_ready=1 wr_cmd_open=0 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=0 pending=0 half=0 beats_remaining=51200 burst_sent=0 burst_size=0
+[163094.00 ns] SNAPSHOT fmap_load_done first_layer_bytes=0/3276800 beats=0 dump_done=0
+[163106.00 ns] AXI WGT  AR addr=0x0000000002000000 len=2
+[163254.00 ns] AXI WGT  AR addr=0x0000000002000080 len=1
+[163386.00 ns] AXI WGT  AR addr=0x00000000020000c0 len=1
+[163518.00 ns] AXI WGT  AR addr=0x0000000000000000 len=54
+[163926.00 ns] INFO: weight_reader done bank=0 quant=1 base=0x00000000 param=0x02000000 bias0=-24996 m0=557 n0=-20 w000=0 w001=4 w002=4
+[163930.00 ns] MILESTONE: weight_done layer=1
+[163930.00 ns] SNAPSHOT weight_done done=0 accel_done=0 sched_done=0 hc_state=2 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[163930.00 ns] SNAPSHOT weight_done wgt_reads=4 fmap_reads=0 fmap_writes=0 fmap_write_resps=0 weight_done=1 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[163930.00 ns] SNAPSHOT weight_done fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=0 frame_store_wait=0 frame_conv_started=0 frame_conv_done_q=0
+[163930.00 ns] SNAPSHOT weight_done wr_cmd_valid=0 wr_cmd_ready=1 wr_cmd_open=0 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=0 pending=0 half=0 beats_remaining=51200 burst_sent=0 burst_size=0
+[163930.00 ns] SNAPSHOT weight_done first_layer_bytes=0/3276800 beats=0 dump_done=0
+[163930.00 ns] INFO: weight_tile snapshot nonzero_count=2738 first_row={0,4,4,9,5,5,3,8,9}
+[163942.00 ns] AXI FMAP RD AR addr=0x0000000010000000 len=10
+[163942.00 ns] AXI FMAP WR AW addr=0x000000001012c000 len=256          
+[164150.00 ns] AXI FMAP RD AR addr=0x0000000010064000 len=10
+[164346.00 ns] AXI FMAP RD AR addr=0x00000000100c8000 len=10
+[167114.00 ns] AXI FMAP RD AR addr=0x0000000010000280 len=10
+[167298.00 ns] AXI FMAP RD AR addr=0x0000000010064280 len=10
+[167482.00 ns] AXI FMAP RD AR addr=0x00000000100c8280 len=10
+[168078.00 ns] WATCHDOG: no completion yet, idle_for=4148.00 ns progress_events=2
+[168078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[168078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=6 fmap_writes=1 fmap_write_resps=0 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[168078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[168078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 pending=0 half=0 beats_remaining=51200 burst_sent=0 burst_size=256
+[168078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[170226.00 ns] AXI FMAP RD AR addr=0x0000000010000500 len=10
+[170422.00 ns] AXI FMAP RD AR addr=0x0000000010064500 len=10
+[173078.00 ns] WATCHDOG: no completion yet, idle_for=9148.00 ns progress_events=2
+[173078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[173078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=9 fmap_writes=1 fmap_write_resps=0 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[173078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[173078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 pending=0 half=0 beats_remaining=51200 burst_sent=0 burst_size=256
+[173078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+run: Time (s): cpu = 00:00:04 ; elapsed = 00:28:21 . Memory (MB): peak = 239.652 ; gain = 0.000
+## exit
+trace_performance.txt has been created for both NA and DC!
+trace_performance.txt has been created for both NA and DC!
+trace_performance.txt has been created for both NA and DC!
+trace_performance.txt has been created for both NA and DC!
+ADEC checks are passing!
+INFO: xsimkernel Simulation Memory Usage: 214620 KB (Peak: 214620 KB), Simulation CPU Usage: 1604577 ms
+INFO: [Common 17-206] Exiting xsim at Fri Apr  3 16:10:21 2026...

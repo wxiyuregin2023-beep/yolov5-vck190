@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# xsim v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Wed Apr  1 18:59:19 2026
+# Process ID: 3880
+# Current directory: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim_frame
+# Command line: xsim.exe -log simulate.log -mode tcl -source {xsim.dir/tb_frame_conv6_first_layer/xsim_script.tcl}
+# Log file: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim_frame/simulate.log
+# Journal file: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim_frame\xsim.jou
+# Running On: DESKTOP-ISTDRED, OS: Windows, CPU Frequency: 3110 MHz, CPU Physical cores: 12, Host memory: 16892 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_frame_conv6_first_layer/xsim_script.tcl
+# xsim {tb_frame_conv6_first_layer} -autoloadwcfg -tclbatch {run_all.tcl}
+Time resolution is 1 ps
+source run_all.tcl
+## run all
+[2048094000] INFO: dumped full-frame first-layer output to c:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim_frame/conv_00_q_nchw_int8.txt
+[2048094000] INFO: frame first-layer simulation completed. pixels=409600 outputs=102400
+$finish called at time : 2048094 ns : File "C:/Users/LOCC/Desktop/yolov5/fpga/tb_frame_conv6_first_layer.sv" Line 316
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:02:52 . Memory (MB): peak = 239.566 ; gain = 0.000
+## exit
+INFO: xsimkernel Simulation Memory Usage: 31568 KB (Peak: 31568 KB), Simulation CPU Usage: 166546 ms
+INFO: [Common 17-206] Exiting xsim at Wed Apr  1 19:02:13 2026...

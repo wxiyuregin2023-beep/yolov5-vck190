@@ -1,0 +1,2735 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Wed Mar 25 19:55:24 2026" VIVADOVERSION="2022.2">
+
+  <SYSTEMINFO ARCH="versal" BOARD="xilinx.com:vck190:part0:3.1" DEVICE="xcvc1902" NAME="vck190_noc_ddr_bd" PACKAGE="vsva2197" SPEEDGRADE="-2MP"/>
+
+  <EXTERNALPORTS>
+    <PORT DIR="I" LEFT="15" NAME="S_AXI_WGT_awid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_awid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="63" NAME="S_AXI_WGT_awaddr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awaddr">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_awaddr"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="7" NAME="S_AXI_WGT_awlen" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awlen">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_awlen"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="S_AXI_WGT_awsize" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awsize">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_awsize"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="1" NAME="S_AXI_WGT_awburst" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awburst">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_awburst"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_WGT_awlock" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awlock">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_awlock"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_WGT_awcache" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awcache">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_awcache"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="S_AXI_WGT_awprot" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awprot">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_awprot"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_WGT_awregion" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awregion">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_awregion"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_WGT_awqos" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awqos">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_awqos"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_WGT_awvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_awvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_WGT_awready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_awready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="511" NAME="S_AXI_WGT_wdata" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_wdata">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_wdata"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="63" NAME="S_AXI_WGT_wstrb" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_wstrb">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_wstrb"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_WGT_wlast" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_wlast">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_wlast"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_WGT_wvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_wvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_wvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_WGT_wready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_wready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_wready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="15" NAME="S_AXI_WGT_bid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_bid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_bid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="1" NAME="S_AXI_WGT_bresp" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_bresp">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_bresp"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_WGT_bvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_bvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_bvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_WGT_bready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_bready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_bready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="15" NAME="S_AXI_WGT_arid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_arid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="63" NAME="S_AXI_WGT_araddr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_araddr">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_araddr"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="7" NAME="S_AXI_WGT_arlen" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arlen">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_arlen"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="S_AXI_WGT_arsize" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arsize">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_arsize"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="1" NAME="S_AXI_WGT_arburst" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arburst">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_arburst"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_WGT_arlock" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arlock">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_arlock"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_WGT_arcache" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arcache">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_arcache"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="S_AXI_WGT_arprot" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arprot">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_arprot"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_WGT_arregion" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arregion">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_arregion"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_WGT_arqos" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arqos">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_arqos"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_WGT_arvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_arvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_WGT_arready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_arready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="15" NAME="S_AXI_WGT_rid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_rid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_rid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="511" NAME="S_AXI_WGT_rdata" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_rdata">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_rdata"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="1" NAME="S_AXI_WGT_rresp" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_rresp">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_rresp"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_WGT_rlast" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_rlast">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_rlast"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_WGT_rvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_rvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_rvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_WGT_rready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_rready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S00_AXI_rready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="15" NAME="S_AXI_FMAP_RD_awid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_awid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="63" NAME="S_AXI_FMAP_RD_awaddr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awaddr">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_awaddr"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="7" NAME="S_AXI_FMAP_RD_awlen" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awlen">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_awlen"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="S_AXI_FMAP_RD_awsize" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awsize">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_awsize"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="1" NAME="S_AXI_FMAP_RD_awburst" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awburst">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_awburst"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_RD_awlock" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awlock">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_awlock"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_FMAP_RD_awcache" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awcache">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_awcache"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="S_AXI_FMAP_RD_awprot" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awprot">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_awprot"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_FMAP_RD_awregion" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awregion">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_awregion"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_FMAP_RD_awqos" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awqos">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_awqos"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_RD_awvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_awvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_FMAP_RD_awready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_awready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="511" NAME="S_AXI_FMAP_RD_wdata" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_wdata">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_wdata"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="63" NAME="S_AXI_FMAP_RD_wstrb" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_wstrb">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_wstrb"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_RD_wlast" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_wlast">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_wlast"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_RD_wvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_wvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_wvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_FMAP_RD_wready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_wready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_wready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="15" NAME="S_AXI_FMAP_RD_bid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_bid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_bid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="1" NAME="S_AXI_FMAP_RD_bresp" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_bresp">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_bresp"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_FMAP_RD_bvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_bvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_bvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_RD_bready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_bready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_bready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="15" NAME="S_AXI_FMAP_RD_arid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_arid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="63" NAME="S_AXI_FMAP_RD_araddr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_araddr">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_araddr"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="7" NAME="S_AXI_FMAP_RD_arlen" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arlen">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_arlen"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="S_AXI_FMAP_RD_arsize" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arsize">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_arsize"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="1" NAME="S_AXI_FMAP_RD_arburst" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arburst">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_arburst"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_RD_arlock" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arlock">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_arlock"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_FMAP_RD_arcache" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arcache">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_arcache"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="S_AXI_FMAP_RD_arprot" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arprot">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_arprot"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_FMAP_RD_arregion" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arregion">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_arregion"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_FMAP_RD_arqos" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arqos">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_arqos"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_RD_arvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_arvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_FMAP_RD_arready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_arready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="15" NAME="S_AXI_FMAP_RD_rid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_rid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_rid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="511" NAME="S_AXI_FMAP_RD_rdata" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_rdata">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_rdata"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="1" NAME="S_AXI_FMAP_RD_rresp" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_rresp">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_rresp"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_FMAP_RD_rlast" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_rlast">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_rlast"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_FMAP_RD_rvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_rvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_rvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_RD_rready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_rready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S01_AXI_rready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="15" NAME="S_AXI_FMAP_WR_awid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_awid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="63" NAME="S_AXI_FMAP_WR_awaddr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awaddr">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_awaddr"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="7" NAME="S_AXI_FMAP_WR_awlen" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awlen">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_awlen"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="S_AXI_FMAP_WR_awsize" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awsize">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_awsize"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="1" NAME="S_AXI_FMAP_WR_awburst" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awburst">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_awburst"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_WR_awlock" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awlock">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_awlock"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_FMAP_WR_awcache" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awcache">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_awcache"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="S_AXI_FMAP_WR_awprot" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awprot">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_awprot"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_FMAP_WR_awregion" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awregion">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_awregion"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_FMAP_WR_awqos" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awqos">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_awqos"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_WR_awvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_awvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_FMAP_WR_awready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_awready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="511" NAME="S_AXI_FMAP_WR_wdata" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_wdata">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_wdata"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="63" NAME="S_AXI_FMAP_WR_wstrb" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_wstrb">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_wstrb"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_WR_wlast" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_wlast">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_wlast"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_WR_wvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_wvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_wvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_FMAP_WR_wready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_wready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_wready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="15" NAME="S_AXI_FMAP_WR_bid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_bid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_bid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="1" NAME="S_AXI_FMAP_WR_bresp" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_bresp">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_bresp"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_FMAP_WR_bvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_bvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_bvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_WR_bready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_bready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_bready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="15" NAME="S_AXI_FMAP_WR_arid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_arid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="63" NAME="S_AXI_FMAP_WR_araddr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_araddr">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_araddr"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="7" NAME="S_AXI_FMAP_WR_arlen" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arlen">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_arlen"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="S_AXI_FMAP_WR_arsize" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arsize">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_arsize"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="1" NAME="S_AXI_FMAP_WR_arburst" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arburst">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_arburst"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_WR_arlock" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arlock">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_arlock"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_FMAP_WR_arcache" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arcache">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_arcache"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="2" NAME="S_AXI_FMAP_WR_arprot" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arprot">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_arprot"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_FMAP_WR_arregion" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arregion">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_arregion"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="3" NAME="S_AXI_FMAP_WR_arqos" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arqos">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_arqos"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_WR_arvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_arvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_FMAP_WR_arready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_arready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="15" NAME="S_AXI_FMAP_WR_rid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_rid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_rid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="511" NAME="S_AXI_FMAP_WR_rdata" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_rdata">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_rdata"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="1" NAME="S_AXI_FMAP_WR_rresp" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_rresp">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_rresp"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_FMAP_WR_rlast" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_rlast">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_rlast"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="S_AXI_FMAP_WR_rvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_rvalid">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_rvalid"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="0" NAME="S_AXI_FMAP_WR_rready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_rready">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="S02_AXI_rready"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="IO" LEFT="63" NAME="ddr4_dimm1_dq" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_dq">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_dq"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="IO" LEFT="7" NAME="ddr4_dimm1_dqs_t" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_dqs_t">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_dqs_t"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="IO" LEFT="7" NAME="ddr4_dimm1_dqs_c" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_dqs_c">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_dqs_c"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="16" NAME="ddr4_dimm1_adr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_adr">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_adr"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="1" NAME="ddr4_dimm1_ba" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_ba">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_ba"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="1" NAME="ddr4_dimm1_bg" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_bg">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_bg"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="ddr4_dimm1_act_n" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_act_n">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_act_n"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="ddr4_dimm1_reset_n" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_reset_n">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_reset_n"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="ddr4_dimm1_ck_t" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_ck_t">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_ck_t"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="ddr4_dimm1_ck_c" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_ck_c">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_ck_c"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="ddr4_dimm1_cke" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_cke">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_cke"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="ddr4_dimm1_cs_n" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_cs_n">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_cs_n"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="IO" LEFT="7" NAME="ddr4_dimm1_dm_n" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_dm_n">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_dm_n"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="0" NAME="ddr4_dimm1_odt" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_odt">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="CH0_DDR4_0_odt"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT CLKFREQUENCY="200000000" DIR="I" NAME="pl_clk0" SIGIS="clk" SIGNAME="External_Ports_pl_clk0">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="aclk0"/>
+        <CONNECTION INSTANCE="axi_noc_0" PORT="sys_clk0"/>
+      </CONNECTIONS>
+    </PORT>
+  </EXTERNALPORTS>
+
+  <EXTERNALINTERFACES>
+    <BUSINTERFACE BUSNAME="External_Interface_S_AXI_WGT" DATAWIDTH="512" NAME="S_AXI_WGT" TYPE="SLAVE">
+      <PARAMETER NAME="DATA_WIDTH" VALUE="512"/>
+      <PARAMETER NAME="PROTOCOL" VALUE="AXI4"/>
+      <PARAMETER NAME="FREQ_HZ" VALUE="200000000"/>
+      <PARAMETER NAME="ID_WIDTH" VALUE="16"/>
+      <PARAMETER NAME="ADDR_WIDTH" VALUE="64"/>
+      <PARAMETER NAME="AWUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="ARUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="WUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="RUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="BUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="READ_WRITE_MODE" VALUE="READ_WRITE"/>
+      <PARAMETER NAME="HAS_BURST" VALUE="1"/>
+      <PARAMETER NAME="HAS_LOCK" VALUE="1"/>
+      <PARAMETER NAME="HAS_PROT" VALUE="1"/>
+      <PARAMETER NAME="HAS_CACHE" VALUE="1"/>
+      <PARAMETER NAME="HAS_QOS" VALUE="1"/>
+      <PARAMETER NAME="HAS_REGION" VALUE="1"/>
+      <PARAMETER NAME="HAS_WSTRB" VALUE="1"/>
+      <PARAMETER NAME="HAS_BRESP" VALUE="1"/>
+      <PARAMETER NAME="HAS_RRESP" VALUE="1"/>
+      <PARAMETER NAME="SUPPORTS_NARROW_BURST" VALUE="1"/>
+      <PARAMETER NAME="NUM_READ_OUTSTANDING" VALUE="1"/>
+      <PARAMETER NAME="NUM_WRITE_OUTSTANDING" VALUE="1"/>
+      <PARAMETER NAME="MAX_BURST_LENGTH" VALUE="256"/>
+      <PARAMETER NAME="PHASE" VALUE="0.0"/>
+      <PARAMETER NAME="CLK_DOMAIN" VALUE="vck190_noc_ddr_bd_pl_clk0"/>
+      <PARAMETER NAME="NUM_READ_THREADS" VALUE="1"/>
+      <PARAMETER NAME="NUM_WRITE_THREADS" VALUE="1"/>
+      <PARAMETER NAME="RUSER_BITS_PER_BYTE" VALUE="0"/>
+      <PARAMETER NAME="WUSER_BITS_PER_BYTE" VALUE="0"/>
+      <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+      <PORTMAPS>
+        <PORTMAP LOGICAL="AWID" PHYSICAL="S_AXI_WGT_awid"/>
+        <PORTMAP LOGICAL="AWADDR" PHYSICAL="S_AXI_WGT_awaddr"/>
+        <PORTMAP LOGICAL="AWLEN" PHYSICAL="S_AXI_WGT_awlen"/>
+        <PORTMAP LOGICAL="AWSIZE" PHYSICAL="S_AXI_WGT_awsize"/>
+        <PORTMAP LOGICAL="AWBURST" PHYSICAL="S_AXI_WGT_awburst"/>
+        <PORTMAP LOGICAL="AWLOCK" PHYSICAL="S_AXI_WGT_awlock"/>
+        <PORTMAP LOGICAL="AWCACHE" PHYSICAL="S_AXI_WGT_awcache"/>
+        <PORTMAP LOGICAL="AWPROT" PHYSICAL="S_AXI_WGT_awprot"/>
+        <PORTMAP LOGICAL="AWREGION" PHYSICAL="S_AXI_WGT_awregion"/>
+        <PORTMAP LOGICAL="AWQOS" PHYSICAL="S_AXI_WGT_awqos"/>
+        <PORTMAP LOGICAL="AWVALID" PHYSICAL="S_AXI_WGT_awvalid"/>
+        <PORTMAP LOGICAL="AWREADY" PHYSICAL="S_AXI_WGT_awready"/>
+        <PORTMAP LOGICAL="WDATA" PHYSICAL="S_AXI_WGT_wdata"/>
+        <PORTMAP LOGICAL="WSTRB" PHYSICAL="S_AXI_WGT_wstrb"/>
+        <PORTMAP LOGICAL="WLAST" PHYSICAL="S_AXI_WGT_wlast"/>
+        <PORTMAP LOGICAL="WVALID" PHYSICAL="S_AXI_WGT_wvalid"/>
+        <PORTMAP LOGICAL="WREADY" PHYSICAL="S_AXI_WGT_wready"/>
+        <PORTMAP LOGICAL="BID" PHYSICAL="S_AXI_WGT_bid"/>
+        <PORTMAP LOGICAL="BRESP" PHYSICAL="S_AXI_WGT_bresp"/>
+        <PORTMAP LOGICAL="BVALID" PHYSICAL="S_AXI_WGT_bvalid"/>
+        <PORTMAP LOGICAL="BREADY" PHYSICAL="S_AXI_WGT_bready"/>
+        <PORTMAP LOGICAL="ARID" PHYSICAL="S_AXI_WGT_arid"/>
+        <PORTMAP LOGICAL="ARADDR" PHYSICAL="S_AXI_WGT_araddr"/>
+        <PORTMAP LOGICAL="ARLEN" PHYSICAL="S_AXI_WGT_arlen"/>
+        <PORTMAP LOGICAL="ARSIZE" PHYSICAL="S_AXI_WGT_arsize"/>
+        <PORTMAP LOGICAL="ARBURST" PHYSICAL="S_AXI_WGT_arburst"/>
+        <PORTMAP LOGICAL="ARLOCK" PHYSICAL="S_AXI_WGT_arlock"/>
+        <PORTMAP LOGICAL="ARCACHE" PHYSICAL="S_AXI_WGT_arcache"/>
+        <PORTMAP LOGICAL="ARPROT" PHYSICAL="S_AXI_WGT_arprot"/>
+        <PORTMAP LOGICAL="ARREGION" PHYSICAL="S_AXI_WGT_arregion"/>
+        <PORTMAP LOGICAL="ARQOS" PHYSICAL="S_AXI_WGT_arqos"/>
+        <PORTMAP LOGICAL="ARVALID" PHYSICAL="S_AXI_WGT_arvalid"/>
+        <PORTMAP LOGICAL="ARREADY" PHYSICAL="S_AXI_WGT_arready"/>
+        <PORTMAP LOGICAL="RID" PHYSICAL="S_AXI_WGT_rid"/>
+        <PORTMAP LOGICAL="RDATA" PHYSICAL="S_AXI_WGT_rdata"/>
+        <PORTMAP LOGICAL="RRESP" PHYSICAL="S_AXI_WGT_rresp"/>
+        <PORTMAP LOGICAL="RLAST" PHYSICAL="S_AXI_WGT_rlast"/>
+        <PORTMAP LOGICAL="RVALID" PHYSICAL="S_AXI_WGT_rvalid"/>
+        <PORTMAP LOGICAL="RREADY" PHYSICAL="S_AXI_WGT_rready"/>
+      </PORTMAPS>
+      <MEMORYMAP>
+        <MEMRANGE ADDRESSBLOCK="C0_DDR_LOW0" BASENAME="C_BASEADDR" BASEVALUE="0x00000000" HIGHNAME="C_HIGHADDR" HIGHVALUE="0x7FFFFFFF" INSTANCE="axi_noc_0" IS_DATA="TRUE" IS_INSTRUCTION="TRUE" MASTERBUSINTERFACE="S_AXI_WGT" MEMTYPE="MEMORY" SLAVEBUSINTERFACE="S00_AXI"/>
+      </MEMORYMAP>
+      <PERIPHERALS>
+        <PERIPHERAL INSTANCE="axi_noc_0"/>
+      </PERIPHERALS>
+    </BUSINTERFACE>
+    <BUSINTERFACE BUSNAME="External_Interface_S_AXI_FMAP_RD" DATAWIDTH="512" NAME="S_AXI_FMAP_RD" TYPE="SLAVE">
+      <PARAMETER NAME="DATA_WIDTH" VALUE="512"/>
+      <PARAMETER NAME="PROTOCOL" VALUE="AXI4"/>
+      <PARAMETER NAME="FREQ_HZ" VALUE="200000000"/>
+      <PARAMETER NAME="ID_WIDTH" VALUE="16"/>
+      <PARAMETER NAME="ADDR_WIDTH" VALUE="64"/>
+      <PARAMETER NAME="AWUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="ARUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="WUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="RUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="BUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="READ_WRITE_MODE" VALUE="READ_WRITE"/>
+      <PARAMETER NAME="HAS_BURST" VALUE="1"/>
+      <PARAMETER NAME="HAS_LOCK" VALUE="1"/>
+      <PARAMETER NAME="HAS_PROT" VALUE="1"/>
+      <PARAMETER NAME="HAS_CACHE" VALUE="1"/>
+      <PARAMETER NAME="HAS_QOS" VALUE="1"/>
+      <PARAMETER NAME="HAS_REGION" VALUE="1"/>
+      <PARAMETER NAME="HAS_WSTRB" VALUE="1"/>
+      <PARAMETER NAME="HAS_BRESP" VALUE="1"/>
+      <PARAMETER NAME="HAS_RRESP" VALUE="1"/>
+      <PARAMETER NAME="SUPPORTS_NARROW_BURST" VALUE="1"/>
+      <PARAMETER NAME="NUM_READ_OUTSTANDING" VALUE="1"/>
+      <PARAMETER NAME="NUM_WRITE_OUTSTANDING" VALUE="1"/>
+      <PARAMETER NAME="MAX_BURST_LENGTH" VALUE="256"/>
+      <PARAMETER NAME="PHASE" VALUE="0.0"/>
+      <PARAMETER NAME="CLK_DOMAIN" VALUE="vck190_noc_ddr_bd_pl_clk0"/>
+      <PARAMETER NAME="NUM_READ_THREADS" VALUE="1"/>
+      <PARAMETER NAME="NUM_WRITE_THREADS" VALUE="1"/>
+      <PARAMETER NAME="RUSER_BITS_PER_BYTE" VALUE="0"/>
+      <PARAMETER NAME="WUSER_BITS_PER_BYTE" VALUE="0"/>
+      <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+      <PORTMAPS>
+        <PORTMAP LOGICAL="AWID" PHYSICAL="S_AXI_FMAP_RD_awid"/>
+        <PORTMAP LOGICAL="AWADDR" PHYSICAL="S_AXI_FMAP_RD_awaddr"/>
+        <PORTMAP LOGICAL="AWLEN" PHYSICAL="S_AXI_FMAP_RD_awlen"/>
+        <PORTMAP LOGICAL="AWSIZE" PHYSICAL="S_AXI_FMAP_RD_awsize"/>
+        <PORTMAP LOGICAL="AWBURST" PHYSICAL="S_AXI_FMAP_RD_awburst"/>
+        <PORTMAP LOGICAL="AWLOCK" PHYSICAL="S_AXI_FMAP_RD_awlock"/>
+        <PORTMAP LOGICAL="AWCACHE" PHYSICAL="S_AXI_FMAP_RD_awcache"/>
+        <PORTMAP LOGICAL="AWPROT" PHYSICAL="S_AXI_FMAP_RD_awprot"/>
+        <PORTMAP LOGICAL="AWREGION" PHYSICAL="S_AXI_FMAP_RD_awregion"/>
+        <PORTMAP LOGICAL="AWQOS" PHYSICAL="S_AXI_FMAP_RD_awqos"/>
+        <PORTMAP LOGICAL="AWVALID" PHYSICAL="S_AXI_FMAP_RD_awvalid"/>
+        <PORTMAP LOGICAL="AWREADY" PHYSICAL="S_AXI_FMAP_RD_awready"/>
+        <PORTMAP LOGICAL="WDATA" PHYSICAL="S_AXI_FMAP_RD_wdata"/>
+        <PORTMAP LOGICAL="WSTRB" PHYSICAL="S_AXI_FMAP_RD_wstrb"/>
+        <PORTMAP LOGICAL="WLAST" PHYSICAL="S_AXI_FMAP_RD_wlast"/>
+        <PORTMAP LOGICAL="WVALID" PHYSICAL="S_AXI_FMAP_RD_wvalid"/>
+        <PORTMAP LOGICAL="WREADY" PHYSICAL="S_AXI_FMAP_RD_wready"/>
+        <PORTMAP LOGICAL="BID" PHYSICAL="S_AXI_FMAP_RD_bid"/>
+        <PORTMAP LOGICAL="BRESP" PHYSICAL="S_AXI_FMAP_RD_bresp"/>
+        <PORTMAP LOGICAL="BVALID" PHYSICAL="S_AXI_FMAP_RD_bvalid"/>
+        <PORTMAP LOGICAL="BREADY" PHYSICAL="S_AXI_FMAP_RD_bready"/>
+        <PORTMAP LOGICAL="ARID" PHYSICAL="S_AXI_FMAP_RD_arid"/>
+        <PORTMAP LOGICAL="ARADDR" PHYSICAL="S_AXI_FMAP_RD_araddr"/>
+        <PORTMAP LOGICAL="ARLEN" PHYSICAL="S_AXI_FMAP_RD_arlen"/>
+        <PORTMAP LOGICAL="ARSIZE" PHYSICAL="S_AXI_FMAP_RD_arsize"/>
+        <PORTMAP LOGICAL="ARBURST" PHYSICAL="S_AXI_FMAP_RD_arburst"/>
+        <PORTMAP LOGICAL="ARLOCK" PHYSICAL="S_AXI_FMAP_RD_arlock"/>
+        <PORTMAP LOGICAL="ARCACHE" PHYSICAL="S_AXI_FMAP_RD_arcache"/>
+        <PORTMAP LOGICAL="ARPROT" PHYSICAL="S_AXI_FMAP_RD_arprot"/>
+        <PORTMAP LOGICAL="ARREGION" PHYSICAL="S_AXI_FMAP_RD_arregion"/>
+        <PORTMAP LOGICAL="ARQOS" PHYSICAL="S_AXI_FMAP_RD_arqos"/>
+        <PORTMAP LOGICAL="ARVALID" PHYSICAL="S_AXI_FMAP_RD_arvalid"/>
+        <PORTMAP LOGICAL="ARREADY" PHYSICAL="S_AXI_FMAP_RD_arready"/>
+        <PORTMAP LOGICAL="RID" PHYSICAL="S_AXI_FMAP_RD_rid"/>
+        <PORTMAP LOGICAL="RDATA" PHYSICAL="S_AXI_FMAP_RD_rdata"/>
+        <PORTMAP LOGICAL="RRESP" PHYSICAL="S_AXI_FMAP_RD_rresp"/>
+        <PORTMAP LOGICAL="RLAST" PHYSICAL="S_AXI_FMAP_RD_rlast"/>
+        <PORTMAP LOGICAL="RVALID" PHYSICAL="S_AXI_FMAP_RD_rvalid"/>
+        <PORTMAP LOGICAL="RREADY" PHYSICAL="S_AXI_FMAP_RD_rready"/>
+      </PORTMAPS>
+      <MEMORYMAP>
+        <MEMRANGE ADDRESSBLOCK="C0_DDR_LOW0" BASENAME="C_BASEADDR" BASEVALUE="0x00000000" HIGHNAME="C_HIGHADDR" HIGHVALUE="0x7FFFFFFF" INSTANCE="axi_noc_0" IS_DATA="TRUE" IS_INSTRUCTION="TRUE" MASTERBUSINTERFACE="S_AXI_FMAP_RD" MEMTYPE="MEMORY" SLAVEBUSINTERFACE="S01_AXI"/>
+      </MEMORYMAP>
+      <PERIPHERALS>
+        <PERIPHERAL INSTANCE="axi_noc_0"/>
+      </PERIPHERALS>
+    </BUSINTERFACE>
+    <BUSINTERFACE BUSNAME="External_Interface_S_AXI_FMAP_WR" DATAWIDTH="512" NAME="S_AXI_FMAP_WR" TYPE="SLAVE">
+      <PARAMETER NAME="DATA_WIDTH" VALUE="512"/>
+      <PARAMETER NAME="PROTOCOL" VALUE="AXI4"/>
+      <PARAMETER NAME="FREQ_HZ" VALUE="200000000"/>
+      <PARAMETER NAME="ID_WIDTH" VALUE="16"/>
+      <PARAMETER NAME="ADDR_WIDTH" VALUE="64"/>
+      <PARAMETER NAME="AWUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="ARUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="WUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="RUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="BUSER_WIDTH" VALUE="0"/>
+      <PARAMETER NAME="READ_WRITE_MODE" VALUE="READ_WRITE"/>
+      <PARAMETER NAME="HAS_BURST" VALUE="1"/>
+      <PARAMETER NAME="HAS_LOCK" VALUE="1"/>
+      <PARAMETER NAME="HAS_PROT" VALUE="1"/>
+      <PARAMETER NAME="HAS_CACHE" VALUE="1"/>
+      <PARAMETER NAME="HAS_QOS" VALUE="1"/>
+      <PARAMETER NAME="HAS_REGION" VALUE="1"/>
+      <PARAMETER NAME="HAS_WSTRB" VALUE="1"/>
+      <PARAMETER NAME="HAS_BRESP" VALUE="1"/>
+      <PARAMETER NAME="HAS_RRESP" VALUE="1"/>
+      <PARAMETER NAME="SUPPORTS_NARROW_BURST" VALUE="1"/>
+      <PARAMETER NAME="NUM_READ_OUTSTANDING" VALUE="1"/>
+      <PARAMETER NAME="NUM_WRITE_OUTSTANDING" VALUE="1"/>
+      <PARAMETER NAME="MAX_BURST_LENGTH" VALUE="256"/>
+      <PARAMETER NAME="PHASE" VALUE="0.0"/>
+      <PARAMETER NAME="CLK_DOMAIN" VALUE="vck190_noc_ddr_bd_pl_clk0"/>
+      <PARAMETER NAME="NUM_READ_THREADS" VALUE="1"/>
+      <PARAMETER NAME="NUM_WRITE_THREADS" VALUE="1"/>
+      <PARAMETER NAME="RUSER_BITS_PER_BYTE" VALUE="0"/>
+      <PARAMETER NAME="WUSER_BITS_PER_BYTE" VALUE="0"/>
+      <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+      <PORTMAPS>
+        <PORTMAP LOGICAL="AWID" PHYSICAL="S_AXI_FMAP_WR_awid"/>
+        <PORTMAP LOGICAL="AWADDR" PHYSICAL="S_AXI_FMAP_WR_awaddr"/>
+        <PORTMAP LOGICAL="AWLEN" PHYSICAL="S_AXI_FMAP_WR_awlen"/>
+        <PORTMAP LOGICAL="AWSIZE" PHYSICAL="S_AXI_FMAP_WR_awsize"/>
+        <PORTMAP LOGICAL="AWBURST" PHYSICAL="S_AXI_FMAP_WR_awburst"/>
+        <PORTMAP LOGICAL="AWLOCK" PHYSICAL="S_AXI_FMAP_WR_awlock"/>
+        <PORTMAP LOGICAL="AWCACHE" PHYSICAL="S_AXI_FMAP_WR_awcache"/>
+        <PORTMAP LOGICAL="AWPROT" PHYSICAL="S_AXI_FMAP_WR_awprot"/>
+        <PORTMAP LOGICAL="AWREGION" PHYSICAL="S_AXI_FMAP_WR_awregion"/>
+        <PORTMAP LOGICAL="AWQOS" PHYSICAL="S_AXI_FMAP_WR_awqos"/>
+        <PORTMAP LOGICAL="AWVALID" PHYSICAL="S_AXI_FMAP_WR_awvalid"/>
+        <PORTMAP LOGICAL="AWREADY" PHYSICAL="S_AXI_FMAP_WR_awready"/>
+        <PORTMAP LOGICAL="WDATA" PHYSICAL="S_AXI_FMAP_WR_wdata"/>
+        <PORTMAP LOGICAL="WSTRB" PHYSICAL="S_AXI_FMAP_WR_wstrb"/>
+        <PORTMAP LOGICAL="WLAST" PHYSICAL="S_AXI_FMAP_WR_wlast"/>
+        <PORTMAP LOGICAL="WVALID" PHYSICAL="S_AXI_FMAP_WR_wvalid"/>
+        <PORTMAP LOGICAL="WREADY" PHYSICAL="S_AXI_FMAP_WR_wready"/>
+        <PORTMAP LOGICAL="BID" PHYSICAL="S_AXI_FMAP_WR_bid"/>
+        <PORTMAP LOGICAL="BRESP" PHYSICAL="S_AXI_FMAP_WR_bresp"/>
+        <PORTMAP LOGICAL="BVALID" PHYSICAL="S_AXI_FMAP_WR_bvalid"/>
+        <PORTMAP LOGICAL="BREADY" PHYSICAL="S_AXI_FMAP_WR_bready"/>
+        <PORTMAP LOGICAL="ARID" PHYSICAL="S_AXI_FMAP_WR_arid"/>
+        <PORTMAP LOGICAL="ARADDR" PHYSICAL="S_AXI_FMAP_WR_araddr"/>
+        <PORTMAP LOGICAL="ARLEN" PHYSICAL="S_AXI_FMAP_WR_arlen"/>
+        <PORTMAP LOGICAL="ARSIZE" PHYSICAL="S_AXI_FMAP_WR_arsize"/>
+        <PORTMAP LOGICAL="ARBURST" PHYSICAL="S_AXI_FMAP_WR_arburst"/>
+        <PORTMAP LOGICAL="ARLOCK" PHYSICAL="S_AXI_FMAP_WR_arlock"/>
+        <PORTMAP LOGICAL="ARCACHE" PHYSICAL="S_AXI_FMAP_WR_arcache"/>
+        <PORTMAP LOGICAL="ARPROT" PHYSICAL="S_AXI_FMAP_WR_arprot"/>
+        <PORTMAP LOGICAL="ARREGION" PHYSICAL="S_AXI_FMAP_WR_arregion"/>
+        <PORTMAP LOGICAL="ARQOS" PHYSICAL="S_AXI_FMAP_WR_arqos"/>
+        <PORTMAP LOGICAL="ARVALID" PHYSICAL="S_AXI_FMAP_WR_arvalid"/>
+        <PORTMAP LOGICAL="ARREADY" PHYSICAL="S_AXI_FMAP_WR_arready"/>
+        <PORTMAP LOGICAL="RID" PHYSICAL="S_AXI_FMAP_WR_rid"/>
+        <PORTMAP LOGICAL="RDATA" PHYSICAL="S_AXI_FMAP_WR_rdata"/>
+        <PORTMAP LOGICAL="RRESP" PHYSICAL="S_AXI_FMAP_WR_rresp"/>
+        <PORTMAP LOGICAL="RLAST" PHYSICAL="S_AXI_FMAP_WR_rlast"/>
+        <PORTMAP LOGICAL="RVALID" PHYSICAL="S_AXI_FMAP_WR_rvalid"/>
+        <PORTMAP LOGICAL="RREADY" PHYSICAL="S_AXI_FMAP_WR_rready"/>
+      </PORTMAPS>
+      <MEMORYMAP>
+        <MEMRANGE ADDRESSBLOCK="C0_DDR_LOW0" BASENAME="C_BASEADDR" BASEVALUE="0x00000000" HIGHNAME="C_HIGHADDR" HIGHVALUE="0x7FFFFFFF" INSTANCE="axi_noc_0" IS_DATA="TRUE" IS_INSTRUCTION="TRUE" MASTERBUSINTERFACE="S_AXI_FMAP_WR" MEMTYPE="MEMORY" SLAVEBUSINTERFACE="S02_AXI"/>
+      </MEMORYMAP>
+      <PERIPHERALS>
+        <PERIPHERAL INSTANCE="axi_noc_0"/>
+      </PERIPHERALS>
+    </BUSINTERFACE>
+    <BUSINTERFACE BUSNAME="axi_noc_0_CH0_DDR4_0" DATAWIDTH="8" NAME="ddr4_dimm1" TYPE="INITIATOR">
+      <PARAMETER NAME="CAN_DEBUG" VALUE="false"/>
+      <PARAMETER NAME="TIMEPERIOD_PS" VALUE="1250"/>
+      <PARAMETER NAME="MEMORY_TYPE" VALUE="COMPONENTS"/>
+      <PARAMETER NAME="MEMORY_PART"/>
+      <PARAMETER NAME="DATA_WIDTH" VALUE="8"/>
+      <PARAMETER NAME="CS_ENABLED" VALUE="true"/>
+      <PARAMETER NAME="DATA_MASK_ENABLED" VALUE="true"/>
+      <PARAMETER NAME="SLOT" VALUE="Single"/>
+      <PARAMETER NAME="CUSTOM_PARTS"/>
+      <PARAMETER NAME="MEM_ADDR_MAP" VALUE="ROW_COLUMN_BANK"/>
+      <PARAMETER NAME="BURST_LENGTH" VALUE="8"/>
+      <PARAMETER NAME="AXI_ARBITRATION_SCHEME" VALUE="TDM"/>
+      <PARAMETER NAME="CAS_LATENCY" VALUE="11"/>
+      <PARAMETER NAME="CAS_WRITE_LATENCY" VALUE="11"/>
+      <PORTMAPS>
+        <PORTMAP LOGICAL="DQ" PHYSICAL="ddr4_dimm1_dq"/>
+        <PORTMAP LOGICAL="DQS_T" PHYSICAL="ddr4_dimm1_dqs_t"/>
+        <PORTMAP LOGICAL="DQS_C" PHYSICAL="ddr4_dimm1_dqs_c"/>
+        <PORTMAP LOGICAL="ADR" PHYSICAL="ddr4_dimm1_adr"/>
+        <PORTMAP LOGICAL="BA" PHYSICAL="ddr4_dimm1_ba"/>
+        <PORTMAP LOGICAL="BG" PHYSICAL="ddr4_dimm1_bg"/>
+        <PORTMAP LOGICAL="ACT_N" PHYSICAL="ddr4_dimm1_act_n"/>
+        <PORTMAP LOGICAL="RESET_N" PHYSICAL="ddr4_dimm1_reset_n"/>
+        <PORTMAP LOGICAL="CK_T" PHYSICAL="ddr4_dimm1_ck_t"/>
+        <PORTMAP LOGICAL="CK_C" PHYSICAL="ddr4_dimm1_ck_c"/>
+        <PORTMAP LOGICAL="CKE" PHYSICAL="ddr4_dimm1_cke"/>
+        <PORTMAP LOGICAL="CS_N" PHYSICAL="ddr4_dimm1_cs_n"/>
+        <PORTMAP LOGICAL="DM_N" PHYSICAL="ddr4_dimm1_dm_n"/>
+        <PORTMAP LOGICAL="ODT" PHYSICAL="ddr4_dimm1_odt"/>
+      </PORTMAPS>
+    </BUSINTERFACE>
+  </EXTERNALINTERFACES>
+
+  <MODULES>
+    <MODULE BD="vck190_noc_ddr_bd_axi_noc_0_1" BDTYPE="SBD" COREREVISION="1" DRIVERMODE="MIXED" FULLNAME="/axi_noc_0" HWVERSION="1.0" INSTANCE="axi_noc_0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="axi_noc" SIM_BD="vck190_noc_ddr_bd_axi_noc_0_1" VLNV="xilinx.com:ip:axi_noc:1.0">
+      <DOCUMENTS/>
+      <PARAMETERS>
+        <PARAMETER NAME="Component_Name" VALUE="vck190_noc_ddr_bd_axi_noc_0_1"/>
+        <PARAMETER NAME="NUM_SI" VALUE="3"/>
+        <PARAMETER NAME="NUM_HBM_BLI" VALUE="0"/>
+        <PARAMETER NAME="BLI_NAMES"/>
+        <PARAMETER NAME="NUM_MI" VALUE="0"/>
+        <PARAMETER NAME="NUM_NSI" VALUE="0"/>
+        <PARAMETER NAME="NUM_NMI" VALUE="0"/>
+        <PARAMETER NAME="NUM_CLKS" VALUE="1"/>
+        <PARAMETER NAME="SI_DESTID_PINS"/>
+        <PARAMETER NAME="BLI_DESTID_PINS"/>
+        <PARAMETER NAME="SI_SIDEBAND_PINS"/>
+        <PARAMETER NAME="MI_SIDEBAND_PINS"/>
+        <PARAMETER NAME="SECURE_SLR_PMC_TRAFFIC" VALUE="false"/>
+        <PARAMETER NAME="HBM_SIDEBAND_PINS"/>
+        <PARAMETER NAME="SI_USR_INTR_PINS"/>
+        <PARAMETER NAME="MI_USR_INTR_PINS"/>
+        <PARAMETER NAME="MI_INFO_PINS"/>
+        <PARAMETER NAME="SI_NAMES"/>
+        <PARAMETER NAME="MI_NAMES"/>
+        <PARAMETER NAME="NSI_NAMES"/>
+        <PARAMETER NAME="NMI_NAMES"/>
+        <PARAMETER NAME="CLK_NAMES"/>
+        <PARAMETER NAME="NOC_RD_RATE"/>
+        <PARAMETER NAME="NOC_WR_RATE"/>
+        <PARAMETER NAME="NUM_MC" VALUE="1"/>
+        <PARAMETER NAME="NUM_MCP" VALUE="1"/>
+        <PARAMETER NAME="MC_GUI" VALUE="0"/>
+        <PARAMETER NAME="MC_INTERLEAVE_SIZE" VALUE="128"/>
+        <PARAMETER NAME="MC_BOARD_INTRF_EN" VALUE="false"/>
+        <PARAMETER NAME="MC0_FLIPPED_PINOUT" VALUE="false"/>
+        <PARAMETER NAME="MC1_FLIPPED_PINOUT" VALUE="false"/>
+        <PARAMETER NAME="MC2_FLIPPED_PINOUT" VALUE="false"/>
+        <PARAMETER NAME="MC3_FLIPPED_PINOUT" VALUE="false"/>
+        <PARAMETER NAME="MC0_CONFIG_NUM" VALUE="config17"/>
+        <PARAMETER NAME="MC1_CONFIG_NUM" VALUE="config17"/>
+        <PARAMETER NAME="MC2_CONFIG_NUM" VALUE="config17"/>
+        <PARAMETER NAME="MC3_CONFIG_NUM" VALUE="config17"/>
+        <PARAMETER NAME="CH0_DDR4_0_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH0_DDR4_1_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH0_DDR4_2_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH0_DDR4_3_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH1_DDR4_0_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH1_DDR4_1_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH1_DDR4_2_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH1_DDR4_3_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH0_LPDDR4_0_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH0_LPDDR4_1_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH0_LPDDR4_2_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH0_LPDDR4_3_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH1_LPDDR4_0_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH1_LPDDR4_1_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH1_LPDDR4_2_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="CH1_LPDDR4_3_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="sys_clk0_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="sys_clk1_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="sys_clk2_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="sys_clk3_BOARD_INTERFACE" VALUE="Custom"/>
+        <PARAMETER NAME="HBM_NUM_CHNL" VALUE="0"/>
+        <PARAMETER NAME="HBM_START_CHNL" VALUE="0"/>
+        <PARAMETER NAME="HBM_START_PHYSICAL_CHNL" VALUE="-1"/>
+        <PARAMETER NAME="HBM_STACKS" VALUE="0"/>
+        <PARAMETER NAME="HBM_CHNL_PARAM" VALUE="0"/>
+        <PARAMETER NAME="HBM_CTRL_PHY_MODE" VALUE="Controller_and_Physical_Layer"/>
+        <PARAMETER NAME="HBM_NUM_PHY" VALUE="0"/>
+        <PARAMETER NAME="HBM_START_PHY" VALUE="0"/>
+        <PARAMETER NAME="HBM_REF_CLK_SELECTION" VALUE="Internal"/>
+        <PARAMETER NAME="HBM_EXT_REFCLK_IO_STANDARD" VALUE="NONE"/>
+        <PARAMETER NAME="HBM_CHNL_EN_0" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_1" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_2" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_3" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_4" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_5" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_6" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_7" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_8" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_9" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_10" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_11" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_12" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_13" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_14" VALUE="false"/>
+        <PARAMETER NAME="HBM_CHNL_EN_15" VALUE="false"/>
+        <PARAMETER NAME="HBM_AUTO_POPULATE" VALUE="yes"/>
+        <PARAMETER NAME="HBM_MEMORY_FREQ0" VALUE="1600"/>
+        <PARAMETER NAME="HBM_REF_CLK_FREQ0" VALUE="100.000"/>
+        <PARAMETER NAME="HBM_MEMORY_FREQ1" VALUE="1600"/>
+        <PARAMETER NAME="HBM_REF_CLK_FREQ1" VALUE="100.000"/>
+        <PARAMETER NAME="HBM_STACK0_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL0_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL1_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL2_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL3_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL4_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL5_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL6_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL7_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL8_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL9_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL10_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL11_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL12_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL13_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL14_CONFIG"/>
+        <PARAMETER NAME="HBM_CHNL15_CONFIG"/>
+        <PARAMETER NAME="HBM_AP_BASE_CONFIG" VALUE="HBM_CHNL0_CONFIG"/>
+        <PARAMETER NAME="HBM_DENSITY_PER_CHNL" VALUE="NA"/>
+        <PARAMETER NAME="HBM_PHY_EN_0" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_1" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_2" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_3" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_4" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_5" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_6" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_7" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_8" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_9" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_10" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_11" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_12" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_13" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_14" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_EN_15" VALUE="false"/>
+        <PARAMETER NAME="HBM_FCV_PARAM" VALUE="Disable"/>
+        <PARAMETER NAME="HBM_MEMORY_MODEL" VALUE="xilinx_responder"/>
+        <PARAMETER NAME="HBM_PHYIO_CNTRL_BLOCK" VALUE="false"/>
+        <PARAMETER NAME="HBM_ST0_EN" VALUE="false"/>
+        <PARAMETER NAME="HBM_ST1_EN" VALUE="false"/>
+        <PARAMETER NAME="HBM_SIMULATION_MODE" VALUE="BFM"/>
+        <PARAMETER NAME="HBM_DFI_CLK_DIV2_EN" VALUE="false"/>
+        <PARAMETER NAME="HBM_HPLL_TEST_PORTS_EN" VALUE="false"/>
+        <PARAMETER NAME="HBM_PHY_DEBUG_PORTS_EN" VALUE="false"/>
+        <PARAMETER NAME="HBM_GBL_REF_RST_EN" VALUE="false"/>
+        <PARAMETER NAME="HBM_VNC_EN" VALUE="false"/>
+        <PARAMETER NAME="HBM_OVERWRITE_PORTCONTROL_REG" VALUE="false"/>
+        <PARAMETER NAME="MC_NAME" VALUE="MC"/>
+        <PARAMETER NAME="LOGO_FILE" VALUE="data/noc_mc.png"/>
+        <PARAMETER NAME="CONTROLLERTYPE" VALUE="DDR4_SDRAM"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_0_ING" VALUE="0x01132400"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_0_EGR" VALUE="0x00134012"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_0_R_EGR" VALUE="0x01010100"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_0_W_EGR" VALUE="0x00010100"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_1_ING" VALUE="0x01132400"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_1_EGR" VALUE="0x00134012"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_1_R_EGR" VALUE="0x01010100"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_1_W_EGR" VALUE="0x00010100"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_2_ING" VALUE="0x01132400"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_2_EGR" VALUE="0x00134012"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_2_R_EGR" VALUE="0x01010100"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_2_W_EGR" VALUE="0x00010100"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_3_ING" VALUE="0x01132400"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_3_EGR" VALUE="0x00134012"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_3_R_EGR" VALUE="0x01010100"/>
+        <PARAMETER NAME="USER_NPI_REG_MC_NSU_3_W_EGR" VALUE="0x00010100"/>
+        <PARAMETER NAME="MC_XPLL_MODE" VALUE="VarRxVarTx"/>
+        <PARAMETER NAME="MC_XPLL_CLKOUT1_PH_CTRL" VALUE="0x3"/>
+        <PARAMETER NAME="MC_XPLL_CLKOUT2_PH_CTRL" VALUE="0x1"/>
+        <PARAMETER NAME="MC_XPLL_DSKW_DLY1" VALUE="12"/>
+        <PARAMETER NAME="MC_XPLL_DSKW_DLY2" VALUE="15"/>
+        <PARAMETER NAME="MC_XPLL_DSKW_DLY_EN1" VALUE="TRUE"/>
+        <PARAMETER NAME="MC_XPLL_DSKW_DLY_EN2" VALUE="TRUE"/>
+        <PARAMETER NAME="MC_XPLL_DSKW_DLY_PATH1" VALUE="FALSE"/>
+        <PARAMETER NAME="MC_XPLL_DSKW_DLY_PATH2" VALUE="TRUE"/>
+        <PARAMETER NAME="MC_XPLL_CLKOUT1_PHASE" VALUE="0.000"/>
+        <PARAMETER NAME="MC_XPLL_CLKOUT1_PERIOD" VALUE="2500"/>
+        <PARAMETER NAME="MC_XPLL_DIV4_CLKOUT12" VALUE="FALSE"/>
+        <PARAMETER NAME="MC_XPLL_DIV4_CLKOUT3" VALUE="TRUE"/>
+        <PARAMETER NAME="MC_XPLL_CLKOUTPHY_CASCIN_EN" VALUE="TRUE"/>
+        <PARAMETER NAME="MC_XPLL_CLKOUTPHY_CASCOUT_EN" VALUE="FALSE"/>
+        <PARAMETER NAME="MC_XPLL_DESKEW_MUXIN_SEL" VALUE="TRUE"/>
+        <PARAMETER NAME="MC_XPLL_DESKEW2_MUXIN_SEL" VALUE="TRUE"/>
+        <PARAMETER NAME="MC_XPLL_CLKOUT2_PHASE" VALUE="0.0"/>
+        <PARAMETER NAME="MC_REG_RD_DRR_TKN_P0" VALUE="0x00040404"/>
+        <PARAMETER NAME="MC_REG_RD_DRR_TKN_P1" VALUE="0x00040404"/>
+        <PARAMETER NAME="MC_REG_RD_DRR_TKN_P2" VALUE="0x00040404"/>
+        <PARAMETER NAME="MC_REG_RD_DRR_TKN_P3" VALUE="0x00040404"/>
+        <PARAMETER NAME="MC_REG_WR_DRR_TKN_P0" VALUE="0x00000404"/>
+        <PARAMETER NAME="MC_REG_WR_DRR_TKN_P1" VALUE="0x00000404"/>
+        <PARAMETER NAME="MC_REG_WR_DRR_TKN_P2" VALUE="0x00000404"/>
+        <PARAMETER NAME="MC_REG_WR_DRR_TKN_P3" VALUE="0x00000404"/>
+        <PARAMETER NAME="MC_REG_QOS0" VALUE="0x000F00F0"/>
+        <PARAMETER NAME="MC_REG_QOS1" VALUE="0x00200804"/>
+        <PARAMETER NAME="MC_REG_QOS2" VALUE="0x00000802"/>
+        <PARAMETER NAME="MC_REG_QOS_TIMEOUT0" VALUE="0x01084210"/>
+        <PARAMETER NAME="MC_REG_QOS_TIMEOUT1" VALUE="0xFFFFFFFF"/>
+        <PARAMETER NAME="MC_REG_QOS_TIMEOUT2" VALUE="0x000000FF"/>
+        <PARAMETER NAME="MC_REG_RATE_CTRL_SCALE" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_REG_P0_LLR_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P0_ISR_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P0_BER_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P0_ISW_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P0_BEW_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P1_LLR_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P1_ISR_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P1_BER_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P1_ISW_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P1_BEW_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P2_LLR_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P2_ISR_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P2_BER_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P2_ISW_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P2_BEW_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P3_LLR_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P3_ISR_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P3_BER_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P3_ISW_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_P3_BEW_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_CMDQ_CTRL0" VALUE="0x01084210"/>
+        <PARAMETER NAME="MC_REG_CMDQ_CTRL1" VALUE="0x01084210"/>
+        <PARAMETER NAME="MC_REG_CMDQ_LLR_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_CMDQ_ISR_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_CMDQ_BER_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_CMDQ_ISW_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_CMDQ_BEW_RATE_CTRL" VALUE="0x003FFC0F"/>
+        <PARAMETER NAME="MC_REG_QOS_RATE_CTRL_SCALE" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_DC_CMD_CREDITS" VALUE="0x000002A8"/>
+        <PARAMETER NAME="MC_EXMON_CLR_EXE" VALUE="0x00000100"/>
+        <PARAMETER NAME="MC_XMPU_CTRL" VALUE="0x0000000B"/>
+        <PARAMETER NAME="MC_XMPU_START_LO0" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI0" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO0" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI0" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER0" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG0" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO1" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI1" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO1" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI1" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER1" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG1" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO2" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI2" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO2" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI2" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER2" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG2" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO3" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI3" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO3" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI3" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER3" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG3" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO4" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI4" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO4" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI4" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER4" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG4" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO5" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI5" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO5" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI5" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER5" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG5" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO6" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI6" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO6" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI6" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER6" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG6" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO7" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI7" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO7" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI7" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER7" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG7" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO8" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI8" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO8" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI8" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER8" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG8" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO9" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI9" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO9" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI9" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER9" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG9" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO10" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI10" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO10" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI10" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER10" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG10" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO11" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI11" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO11" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI11" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER11" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG11" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO12" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI12" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO12" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI12" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER12" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG12" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO13" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI13" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO13" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI13" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER13" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG13" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO14" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI14" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO14" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI14" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER14" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG14" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_XMPU_START_LO15" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_START_HI15" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_LO15" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_END_HI15" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_MASTER15" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_XMPU_CONFIG15" VALUE="0x00000008"/>
+        <PARAMETER NAME="MC_REG_ADEC0" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_REG_ADEC1" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_REG_ADEC2" VALUE="0x00005000"/>
+        <PARAMETER NAME="MC_REG_ADEC3" VALUE="0x00005000"/>
+        <PARAMETER NAME="MC_REG_ADEC4" VALUE="0x279A5923"/>
+        <PARAMETER NAME="MC_REG_ADEC5" VALUE="0x1349140F"/>
+        <PARAMETER NAME="MC_REG_ADEC6" VALUE="0x185D6554"/>
+        <PARAMETER NAME="MC_REG_ADEC7" VALUE="0x1D71B699"/>
+        <PARAMETER NAME="MC_REG_ADEC8" VALUE="0x030207DE"/>
+        <PARAMETER NAME="MC_REG_ADEC9" VALUE="0x081C6144"/>
+        <PARAMETER NAME="MC_REG_ADEC10" VALUE="0x0D30B289"/>
+        <PARAMETER NAME="MC_REG_ADEC11" VALUE="0x001A284E"/>
+        <PARAMETER NAME="MC_REG_NSU0_PORT" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_REG_NSU1_PORT" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_REG_NSU2_PORT" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_REG_NSU3_PORT" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_UB_CLK_MUX" VALUE="0x00000000"/>
+        <PARAMETER NAME="MC_TCK" VALUE="628"/>
+        <PARAMETER NAME="MC_MEMORY_TIMEPERIOD0" VALUE="1250"/>
+        <PARAMETER NAME="MC_MEMORY_TIMEPERIOD1" VALUE="625"/>
+        <PARAMETER NAME="MC_OP_TIMEPERIOD0" VALUE="625"/>
+        <PARAMETER NAME="MC_IP_TIMEPERIOD0_FOR_OP" VALUE="1250"/>
+        <PARAMETER NAME="MC_FREQ_SEL" VALUE="SYS_CLK_FROM_MEMORY_CLK"/>
+        <PARAMETER NAME="MC_MEMORY_FREQUENCY1" VALUE="625"/>
+        <PARAMETER NAME="MC_MEMORY_FREQUENCY2" VALUE="625"/>
+        <PARAMETER NAME="MC_INPUT_FREQUENCY0" VALUE="200.000"/>
+        <PARAMETER NAME="MC_INPUTCLK0_PERIOD" VALUE="5000"/>
+        <PARAMETER NAME="MC_INPUT_FREQUENCY1" VALUE="400.000"/>
+        <PARAMETER NAME="MC_INPUTCLK1_PERIOD" VALUE="2500"/>
+        <PARAMETER NAME="MC_SYSTEM_CLOCK" VALUE="No_Buffer"/>
+        <PARAMETER NAME="MC_INTERNAL_SYSCLK_EN" VALUE="false"/>
+        <PARAMETER NAME="MC_MEMORY_DEVICETYPE" VALUE="UDIMMs"/>
+        <PARAMETER NAME="MC_MEMORY_SPEEDGRADE" VALUE="DDR4-3200AC(24-24-24)"/>
+        <PARAMETER NAME="MC_COMPONENT_WIDTH" VALUE="x8"/>
+        <PARAMETER NAME="MC_MEM_DEVICE_WIDTH" VALUE="x8"/>
+        <PARAMETER NAME="MC_MAIN_MODULE_NAME" VALUE="DDRMC_MAIN_0"/>
+        <PARAMETER NAME="MC_NOC_MODULE_NAME" VALUE="DDRMC_NOC_0"/>
+        <PARAMETER NAME="MC_MAIN_BASE_ADDR" VALUE="0xF6150000"/>
+        <PARAMETER NAME="MC_NOC_BASE_ADDR" VALUE="0xF6070000"/>
+        <PARAMETER NAME="MC_COMPONENT_DENSITY" VALUE="8Gb"/>
+        <PARAMETER NAME="MC_MEMORY_DENSITY" VALUE="8GB"/>
+        <PARAMETER NAME="MC_MEMORY_DEVICE_DENSITY" VALUE="8Gb"/>
+        <PARAMETER NAME="MC_TCKEMIN" VALUE="4"/>
+        <PARAMETER NAME="MC_TCKE" VALUE="4"/>
+        <PARAMETER NAME="MC_TDQSCK_MIN" VALUE="1500"/>
+        <PARAMETER NAME="MC_TDQSCK_MAX" VALUE="0"/>
+        <PARAMETER NAME="MC_TDQSS_MIN" VALUE="0.75"/>
+        <PARAMETER NAME="MC_TDQSS_MAX" VALUE="1.25"/>
+        <PARAMETER NAME="MC_TDQS2DQ_MIN" VALUE="0"/>
+        <PARAMETER NAME="MC_TDQS2DQ_MAX" VALUE="0"/>
+        <PARAMETER NAME="MC_TFAW" VALUE="25000"/>
+        <PARAMETER NAME="MC_TFAW_nCK" VALUE="20"/>
+        <PARAMETER NAME="MC_TFAW_DLR" VALUE="0"/>
+        <PARAMETER NAME="MC_TMRD" VALUE="8"/>
+        <PARAMETER NAME="MC_TMRD_div4" VALUE="0"/>
+        <PARAMETER NAME="MC_TMRD_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_TCMR_MRD" VALUE="0"/>
+        <PARAMETER NAME="MC_TRPRE" VALUE="0.9"/>
+        <PARAMETER NAME="MC_TSTAB" VALUE="0"/>
+        <PARAMETER NAME="MC_INTERNAL_CA_PARITY_EN" VALUE="FALSE"/>
+        <PARAMETER NAME="MC_PARITY" VALUE="false"/>
+        <PARAMETER NAME="MC_PARITYLATENCY" VALUE="0"/>
+        <PARAMETER NAME="MC_REGVAL_COMPARE" VALUE="false"/>
+        <PARAMETER NAME="MC_F1_PARITYLATENCY" VALUE="0"/>
+        <PARAMETER NAME="MC_TPAR_ALERT_ON" VALUE="5"/>
+        <PARAMETER NAME="MC_F1_TPAR_ALERT_ON" VALUE="0"/>
+        <PARAMETER NAME="MC_TPAR_ALERT_PW_MAX" VALUE="96"/>
+        <PARAMETER NAME="MC_F1_TPAR_ALERT_PW_MAX" VALUE="0"/>
+        <PARAMETER NAME="MC_TPDM_RD" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TPDM_RD" VALUE="0"/>
+        <PARAMETER NAME="MC_RCD_PARITY" VALUE="false"/>
+        <PARAMETER NAME="MC_TRAS" VALUE="32000"/>
+        <PARAMETER NAME="MC_TRAS_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_TRCD" VALUE="15000"/>
+        <PARAMETER NAME="MC_TRCD_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TRCD_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_TREFI" VALUE="7800000"/>
+        <PARAMETER NAME="MC_TRFC" VALUE="350000"/>
+        <PARAMETER NAME="MC_TRP" VALUE="15000"/>
+        <PARAMETER NAME="MC_SILICON_REVISION" VALUE="NA"/>
+        <PARAMETER NAME="MC_TOSCO" VALUE="0"/>
+        <PARAMETER NAME="MC_TOSCO_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_TRPST" VALUE="0.4"/>
+        <PARAMETER NAME="MC_TWPRE" VALUE="0.9"/>
+        <PARAMETER NAME="MC_TWPST" VALUE="0.33"/>
+        <PARAMETER NAME="MC_TRRD_S" VALUE="4"/>
+        <PARAMETER NAME="MC_TRRD_S_nCK" VALUE="1"/>
+        <PARAMETER NAME="MC_TRRD_L" VALUE="4"/>
+        <PARAMETER NAME="MC_TRRD_L_nCK" VALUE="1"/>
+        <PARAMETER NAME="MC_TRRD_DLR" VALUE="0"/>
+        <PARAMETER NAME="MC_TRTP" VALUE="7500"/>
+        <PARAMETER NAME="MC_TRTP_nCK" VALUE="6"/>
+        <PARAMETER NAME="MC_TMOD" VALUE="24"/>
+        <PARAMETER NAME="MC_TMOD_nCK" VALUE="24"/>
+        <PARAMETER NAME="MC_TMPRR" VALUE="1"/>
+        <PARAMETER NAME="MC_TBCW" VALUE="0"/>
+        <PARAMETER NAME="MC_TMRC" VALUE="0"/>
+        <PARAMETER NAME="MC_TWR" VALUE="15000"/>
+        <PARAMETER NAME="MC_TWR_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_TWTR_S" VALUE="2500"/>
+        <PARAMETER NAME="MC_TWTR_L" VALUE="7500"/>
+        <PARAMETER NAME="MC_TXPR" VALUE="288"/>
+        <PARAMETER NAME="MC_TXPR_nCK" VALUE="5"/>
+        <PARAMETER NAME="MC_TXPMIN" VALUE="5"/>
+        <PARAMETER NAME="MC_TXP" VALUE="5"/>
+        <PARAMETER NAME="MC_TZQCS" VALUE="128"/>
+        <PARAMETER NAME="MC_TZQCS_ITVL" VALUE="1000000000"/>
+        <PARAMETER NAME="MC_TZQ_START_ITVL" VALUE="0"/>
+        <PARAMETER NAME="MC_TZQINIT" VALUE="1024"/>
+        <PARAMETER NAME="MC_TZQLAT" VALUE="0"/>
+        <PARAMETER NAME="MC_TZQLAT_div4" VALUE="0"/>
+        <PARAMETER NAME="MC_TZQLAT_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_TMRW" VALUE="0"/>
+        <PARAMETER NAME="MC_TMRW_div4" VALUE="0"/>
+        <PARAMETER NAME="MC_TMRW_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_TMRR" VALUE="8"/>
+        <PARAMETER NAME="MC_TCCD_3DS" VALUE="0"/>
+        <PARAMETER NAME="MC_TRTW" VALUE="350"/>
+        <PARAMETER NAME="MC_TREFIPB" VALUE="0"/>
+        <PARAMETER NAME="MC_TRFCAB" VALUE="0"/>
+        <PARAMETER NAME="MC_TRFCPB" VALUE="0"/>
+        <PARAMETER NAME="MC_TPBR2PBR" VALUE="0"/>
+        <PARAMETER NAME="MC_TRPAB" VALUE="0"/>
+        <PARAMETER NAME="MC_TRPAB_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_TRPPB" VALUE="0"/>
+        <PARAMETER NAME="MC_TRPPB_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_TRRD" VALUE="0"/>
+        <PARAMETER NAME="MC_TRRD_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_TWTR" VALUE="0"/>
+        <PARAMETER NAME="MC_TWTR_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_TCCD" VALUE="0"/>
+        <PARAMETER NAME="MC_TCCDMW" VALUE="32"/>
+        <PARAMETER NAME="MC_ZQINTVL" VALUE="350"/>
+        <PARAMETER NAME="MC_RTT" VALUE="RZQ/6"/>
+        <PARAMETER NAME="MC_CLAMSHELL" VALUE="false"/>
+        <PARAMETER NAME="MC_NO_CHANNELS" VALUE="Single"/>
+        <PARAMETER NAME="MC_DATAWIDTH" VALUE="64"/>
+        <PARAMETER NAME="MC_ROWADDRESSWIDTH" VALUE="16"/>
+        <PARAMETER NAME="MC_COLUMNADDRESSWIDTH" VALUE="10"/>
+        <PARAMETER NAME="MC_BG_WIDTH" VALUE="2"/>
+        <PARAMETER NAME="MC_BA_WIDTH" VALUE="2"/>
+        <PARAMETER NAME="MC_CA_MIRROR" VALUE="false"/>
+        <PARAMETER NAME="MC_RANK" VALUE="1"/>
+        <PARAMETER NAME="MC_STACKHEIGHT" VALUE="1"/>
+        <PARAMETER NAME="MC_SLOT" VALUE="Single"/>
+        <PARAMETER NAME="MC_ECC" VALUE="false"/>
+        <PARAMETER NAME="MC_DDR4_2T" VALUE="Disable"/>
+        <PARAMETER NAME="MC_CHANNEL_INTERLEAVING" VALUE="false"/>
+        <PARAMETER NAME="MC_CH_INTERLEAVING_SIZE" VALUE="NONE"/>
+        <PARAMETER NAME="MC_CASLATENCY" VALUE="12"/>
+        <PARAMETER NAME="MC_CASWRITELATENCY" VALUE="9"/>
+        <PARAMETER NAME="MC_ORDERING" VALUE="Strict"/>
+        <PARAMETER NAME="MC_ADDRESSMAP" VALUE="ROW_COLUMN_BANK"/>
+        <PARAMETER NAME="MC_SELFREFRESH" VALUE="false"/>
+        <PARAMETER NAME="MC_SAVERESTORE" VALUE="false"/>
+        <PARAMETER NAME="MC_SIMMODE" VALUE="BFM"/>
+        <PARAMETER NAME="MC_POWERMODES" VALUE="true"/>
+        <PARAMETER NAME="MC_ZQCS_FREQUENCY" VALUE="true"/>
+        <PARAMETER NAME="MC_USERREFRESH" VALUE="false"/>
+        <PARAMETER NAME="MC_LPDDR4_REFRESH_TYPE" VALUE="ALL_BANK"/>
+        <PARAMETER NAME="MC_ADD_CMD_DELAY_EN" VALUE="Disable"/>
+        <PARAMETER NAME="MC_ADD_CMD_DELAY" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_ADD_CMD_DELAY_EN" VALUE="Disable"/>
+        <PARAMETER NAME="MC_F1_ADD_CMD_DELAY" VALUE="0"/>
+        <PARAMETER NAME="MC_ZQCS_PIN" VALUE="true"/>
+        <PARAMETER NAME="MC_SCRUBBING" VALUE="off"/>
+        <PARAMETER NAME="MC_SVFLOW" VALUE="Disable"/>
+        <PARAMETER NAME="MC_SKIPCAL" VALUE="Disable"/>
+        <PARAMETER NAME="MC_FCV_FULLCAL" VALUE="Disable"/>
+        <PARAMETER NAME="MC_PRUNECHIP_SIM_CHANGES" VALUE="Disable"/>
+        <PARAMETER NAME="MC_MEM_ADDRESS_MAP" VALUE="ROW_COLUMN_BANK"/>
+        <PARAMETER NAME="MC_TCCD_S" VALUE="4"/>
+        <PARAMETER NAME="MC_TCCD_L" VALUE="5"/>
+        <PARAMETER NAME="MC_TCCD_L_nCK" VALUE="5"/>
+        <PARAMETER NAME="MC_TRC" VALUE="47000"/>
+        <PARAMETER NAME="MC_REFRESH_RATE" VALUE="1x"/>
+        <PARAMETER NAME="MC_REFRESH_SPEED" VALUE="1x_SPEED-NORMAL_TEMPERATURE"/>
+        <PARAMETER NAME="MC_TRFC_DLR" VALUE="0"/>
+        <PARAMETER NAME="MC_CORRECT_EN" VALUE="1"/>
+        <PARAMETER NAME="MC_CLA" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_CLA" VALUE="0"/>
+        <PARAMETER NAME="MC_RCD_DELAY" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_RCD_DELAY" VALUE="0"/>
+        <PARAMETER NAME="MC_REGION" VALUE="0"/>
+        <PARAMETER NAME="MC_EN_NPP_MONITOR" VALUE="1"/>
+        <PARAMETER NAME="MC_DISABLE_DATA_CHECK" VALUE="1"/>
+        <PARAMETER NAME="MC_LR_WIDTH" VALUE="1"/>
+        <PARAMETER NAME="MC_CS_WIDTH" VALUE="1"/>
+        <PARAMETER NAME="MC_PRE_DEF_ADDR_MAP_SEL" VALUE="ROW_BANK_COLUMN_BGO"/>
+        <PARAMETER NAME="MC_USER_DEFINED_ADDRESS_MAP" VALUE="16RA-2BA-2BG-10CA"/>
+        <PARAMETER NAME="MC_ADDR_BIT43" VALUE="NA"/>
+        <PARAMETER NAME="MC_ADDR_BIT42" VALUE="NA"/>
+        <PARAMETER NAME="MC_ADDR_BIT41" VALUE="NA"/>
+        <PARAMETER NAME="MC_ADDR_BIT40" VALUE="NA"/>
+        <PARAMETER NAME="MC_ADDR_BIT39" VALUE="NA"/>
+        <PARAMETER NAME="MC_ADDR_BIT38" VALUE="NA"/>
+        <PARAMETER NAME="MC_ADDR_BIT37" VALUE="NA"/>
+        <PARAMETER NAME="MC_ADDR_BIT36" VALUE="NA"/>
+        <PARAMETER NAME="MC_ADDR_BIT35" VALUE="NA"/>
+        <PARAMETER NAME="MC_ADDR_BIT34" VALUE="NA"/>
+        <PARAMETER NAME="MC_ADDR_BIT33" VALUE="NA"/>
+        <PARAMETER NAME="MC_ADDR_BIT32" VALUE="RA15"/>
+        <PARAMETER NAME="MC_ADDR_BIT31" VALUE="RA14"/>
+        <PARAMETER NAME="MC_ADDR_BIT30" VALUE="RA13"/>
+        <PARAMETER NAME="MC_ADDR_BIT29" VALUE="RA12"/>
+        <PARAMETER NAME="MC_ADDR_BIT28" VALUE="RA11"/>
+        <PARAMETER NAME="MC_ADDR_BIT27" VALUE="RA10"/>
+        <PARAMETER NAME="MC_ADDR_BIT26" VALUE="RA9"/>
+        <PARAMETER NAME="MC_ADDR_BIT25" VALUE="RA8"/>
+        <PARAMETER NAME="MC_ADDR_BIT24" VALUE="RA7"/>
+        <PARAMETER NAME="MC_ADDR_BIT23" VALUE="RA6"/>
+        <PARAMETER NAME="MC_ADDR_BIT22" VALUE="RA5"/>
+        <PARAMETER NAME="MC_ADDR_BIT21" VALUE="RA4"/>
+        <PARAMETER NAME="MC_ADDR_BIT20" VALUE="RA3"/>
+        <PARAMETER NAME="MC_ADDR_BIT19" VALUE="RA2"/>
+        <PARAMETER NAME="MC_ADDR_BIT18" VALUE="RA1"/>
+        <PARAMETER NAME="MC_ADDR_BIT17" VALUE="RA0"/>
+        <PARAMETER NAME="MC_ADDR_BIT16" VALUE="BA1"/>
+        <PARAMETER NAME="MC_ADDR_BIT15" VALUE="BA0"/>
+        <PARAMETER NAME="MC_ADDR_BIT14" VALUE="BG1"/>
+        <PARAMETER NAME="MC_ADDR_BIT13" VALUE="CA9"/>
+        <PARAMETER NAME="MC_ADDR_BIT12" VALUE="CA8"/>
+        <PARAMETER NAME="MC_ADDR_BIT11" VALUE="CA7"/>
+        <PARAMETER NAME="MC_ADDR_BIT10" VALUE="CA6"/>
+        <PARAMETER NAME="MC_ADDR_BIT9" VALUE="CA5"/>
+        <PARAMETER NAME="MC_ADDR_BIT8" VALUE="CA4"/>
+        <PARAMETER NAME="MC_ADDR_BIT7" VALUE="CA3"/>
+        <PARAMETER NAME="MC_ADDR_BIT6" VALUE="BG0"/>
+        <PARAMETER NAME="MC_ADDR_BIT5" VALUE="CA2"/>
+        <PARAMETER NAME="MC_ADDR_BIT4" VALUE="CA1"/>
+        <PARAMETER NAME="MC_ADDR_BIT3" VALUE="CA0"/>
+        <PARAMETER NAME="MC_ADDR_BIT2" VALUE="NC"/>
+        <PARAMETER NAME="MC_ADDR_BIT1" VALUE="NC"/>
+        <PARAMETER NAME="MC_ADDR_BIT0" VALUE="NC"/>
+        <PARAMETER NAME="MC_CHAN_REGION0" VALUE="DDR_LOW0"/>
+        <PARAMETER NAME="MC_CHAN_REGION1" VALUE="NONE"/>
+        <PARAMETER NAME="MC_PHYS_NAME" VALUE="noc_mc_ddr4_v1_0"/>
+        <PARAMETER NAME="MC_MEM_INIT_FILE" VALUE="no_file_loaded"/>
+        <PARAMETER NAME="MC_DQ_WIDTH" VALUE="64"/>
+        <PARAMETER NAME="MC_DQS_WIDTH" VALUE="8"/>
+        <PARAMETER NAME="MC_DM_WIDTH" VALUE="8"/>
+        <PARAMETER NAME="MC_CK_WIDTH" VALUE="1"/>
+        <PARAMETER NAME="MC_CKE_WIDTH" VALUE="1"/>
+        <PARAMETER NAME="MC_ADDR_WIDTH" VALUE="17"/>
+        <PARAMETER NAME="MC_BURST_LENGTH" VALUE="8"/>
+        <PARAMETER NAME="MC_ODT_WIDTH" VALUE="1"/>
+        <PARAMETER NAME="MC_NUM_CK" VALUE="1"/>
+        <PARAMETER NAME="MC_LP4_PIN_EFFICIENT" VALUE="false"/>
+        <PARAMETER NAME="MC_CH0_LP4_CHA_ENABLE" VALUE="false"/>
+        <PARAMETER NAME="MC_CH0_LP4_CHB_ENABLE" VALUE="false"/>
+        <PARAMETER NAME="MC_CH1_LP4_CHA_ENABLE" VALUE="false"/>
+        <PARAMETER NAME="MC_CH1_LP4_CHB_ENABLE" VALUE="false"/>
+        <PARAMETER NAME="MC_LP4_DQ_A_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_DQ_B_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_DQS_A_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_DQS_B_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_DMI_A_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_DMI_B_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_CA_A_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_CA_B_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_CKT_A_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_CKT_B_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_CKE_A_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_CKE_B_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_CS_A_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_CS_B_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_RESETN_WIDTH" VALUE="0"/>
+        <PARAMETER NAME="MC_TEMP_DIR_DELETE" VALUE="TRUE"/>
+        <PARAMETER NAME="MC_TFAWMIN" VALUE="25000"/>
+        <PARAMETER NAME="MC_TMRDMIN" VALUE="8"/>
+        <PARAMETER NAME="MC_TRASMIN" VALUE="32000"/>
+        <PARAMETER NAME="MC_TRCDMIN" VALUE="15000"/>
+        <PARAMETER NAME="MC_TRPMIN" VALUE="15000"/>
+        <PARAMETER NAME="MC_TRCMIN" VALUE="47000"/>
+        <PARAMETER NAME="MC_TRRD_S_MIN" VALUE="4"/>
+        <PARAMETER NAME="MC_TRRD_L_MIN" VALUE="4"/>
+        <PARAMETER NAME="MC_TRTPMIN" VALUE="7500"/>
+        <PARAMETER NAME="MC_TOSCOMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_TWRMIN" VALUE="15000"/>
+        <PARAMETER NAME="MC_TWTRMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_TWTR_S_MIN" VALUE="2500"/>
+        <PARAMETER NAME="MC_TWTR_L_MIN" VALUE="0"/>
+        <PARAMETER NAME="MC_TRFCMIN" VALUE="350000"/>
+        <PARAMETER NAME="MC_TCCD_L_MIN" VALUE="5"/>
+        <PARAMETER NAME="MC_TCCD_3DS_MIN" VALUE="0"/>
+        <PARAMETER NAME="MC_TMOD_MIN" VALUE="24"/>
+        <PARAMETER NAME="MC_TRPABMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_TRPPBMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_TRRDMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_TZQCAL" VALUE="0"/>
+        <PARAMETER NAME="MC_TZQCAL_div4" VALUE="0"/>
+        <PARAMETER NAME="MC_TZQLATMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_TMRWMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_TRFCABMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_TRFCPBMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_TPBR2PBRMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_EN_ECC_SCRUBBING" VALUE="false"/>
+        <PARAMETER NAME="MC_EN_BACKGROUND_SCRUBBING" VALUE="false"/>
+        <PARAMETER NAME="MC_ECC_SCRUB_PERIOD" VALUE="0x001F40"/>
+        <PARAMETER NAME="MC_PER_RD_INTVL" VALUE="20000000"/>
+        <PARAMETER NAME="MC_INIT_MEM_USING_ECC_SCRUB" VALUE="false"/>
+        <PARAMETER NAME="MC_IDLE_TIME_ENTR_PWR_DOWN_MODE" VALUE="0x00000AA"/>
+        <PARAMETER NAME="MC_IDLE_TIME_ENTR_SELF_REF_MODE" VALUE="0x0020000"/>
+        <PARAMETER NAME="MC_WRITE_DM_DBI" VALUE="DM_NO_DBI"/>
+        <PARAMETER NAME="MC_READ_DBI" VALUE="false"/>
+        <PARAMETER NAME="MC_ATTR_FILE" VALUE="sidefile.xdc"/>
+        <PARAMETER NAME="MC_EN_INTR_RESP" VALUE="TRUE"/>
+        <PARAMETER NAME="MC_EXTENDED_WDQS" VALUE="TRUE"/>
+        <PARAMETER NAME="MC_ODTLon" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_ODTLon" VALUE="0"/>
+        <PARAMETER NAME="MC_TODTon_MIN" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TODTon_MIN" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_OPERATING_TEMP" VALUE="STANDARD"/>
+        <PARAMETER NAME="MC_CONFIG_NUM" VALUE="config17"/>
+        <PARAMETER NAME="MC_FREQ_SWITCHING_EN" VALUE="FALSE"/>
+        <PARAMETER NAME="MC_FREQ_PARAM" VALUE="F0"/>
+        <PARAMETER NAME="MC_IP_TIMEPERIOD1" VALUE="625"/>
+        <PARAMETER NAME="MC_OP_TIMEPERIOD1" VALUE="625"/>
+        <PARAMETER NAME="MC_F1_CASLATENCY" VALUE="24"/>
+        <PARAMETER NAME="MC_F1_CASWRITELATENCY" VALUE="20"/>
+        <PARAMETER NAME="MC_F1_TFAW" VALUE="21000"/>
+        <PARAMETER NAME="MC_F1_TFAWMIN" VALUE="21000"/>
+        <PARAMETER NAME="MC_F1_TFAW_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TRRD_S" VALUE="4"/>
+        <PARAMETER NAME="MC_F1_TRRD_S_MIN" VALUE="4"/>
+        <PARAMETER NAME="MC_F1_TRRD_L" VALUE="8"/>
+        <PARAMETER NAME="MC_F1_TRRD_L_MIN" VALUE="8"/>
+        <PARAMETER NAME="MC_F1_TRTP" VALUE="7500"/>
+        <PARAMETER NAME="MC_F1_TRTPMIN" VALUE="7500"/>
+        <PARAMETER NAME="MC_F1_TRTP_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TWTR_S" VALUE="2500"/>
+        <PARAMETER NAME="MC_F1_TWTR_S_MIN" VALUE="2500"/>
+        <PARAMETER NAME="MC_F1_TWTR_L" VALUE="7500"/>
+        <PARAMETER NAME="MC_F1_TWTR_L_MIN" VALUE="7500"/>
+        <PARAMETER NAME="MC_F1_TCCD_L" VALUE="8"/>
+        <PARAMETER NAME="MC_F1_TCCD_L_MIN" VALUE="8"/>
+        <PARAMETER NAME="MC_F1_TCCD_3DS" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TCCD_3DS_MIN" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TMOD" VALUE="24"/>
+        <PARAMETER NAME="MC_F1_TMOD_MIN" VALUE="24"/>
+        <PARAMETER NAME="MC_F1_TCKEMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TCKE" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TXPMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TXP" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TMRD" VALUE="8"/>
+        <PARAMETER NAME="MC_F1_TMRD_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TMRDMIN" VALUE="8"/>
+        <PARAMETER NAME="MC_F1_TRAS" VALUE="32000"/>
+        <PARAMETER NAME="MC_F1_TRAS_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TRASMIN" VALUE="32000"/>
+        <PARAMETER NAME="MC_F1_TRCD" VALUE="15000"/>
+        <PARAMETER NAME="MC_F1_TRCDMIN" VALUE="15000"/>
+        <PARAMETER NAME="MC_F1_TRPAB" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TRPAB_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TRPABMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TRPPB" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TRPPB_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TRPPBMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TRRD" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TRRDMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TRRD_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TWR" VALUE="15000"/>
+        <PARAMETER NAME="MC_F1_TWR_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TWRMIN" VALUE="15000"/>
+        <PARAMETER NAME="MC_F1_TWTR" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TWTR_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TWTRMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TZQLAT" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TZQLAT_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TZQLATMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TMRW" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TMRWMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TOSCO" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TOSCO_nCK" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_TOSCOMIN" VALUE="0"/>
+        <PARAMETER NAME="MC_F1_LPDDR4_MR1" VALUE="0x0000"/>
+        <PARAMETER NAME="MC_F1_LPDDR4_MR2" VALUE="0x0000"/>
+        <PARAMETER NAME="MC_F1_LPDDR4_MR3" VALUE="0x0000"/>
+        <PARAMETER NAME="MC_F1_LPDDR4_MR11" VALUE="0x0000"/>
+        <PARAMETER NAME="MC_F1_LPDDR4_MR13" VALUE="0x0000"/>
+        <PARAMETER NAME="MC_F1_LPDDR4_MR22" VALUE="0x0000"/>
+        <PARAMETER NAME="MC_UBLAZE_APB_INTF" VALUE="FALSE"/>
+        <PARAMETER NAME="MC_REF_AND_PER_CAL_INTF" VALUE="FALSE"/>
+        <PARAMETER NAME="MC_DDR4_CTLE" VALUE="000"/>
+        <PARAMETER NAME="MC_READ_BANDWIDTH" VALUE="6400.000"/>
+        <PARAMETER NAME="MC_WRITE_BANDWIDTH" VALUE="6400.000"/>
+        <PARAMETER NAME="MC_ECC_SCRUB_SIZE" VALUE="8192"/>
+        <PARAMETER NAME="MC_IBUFDISABLE" VALUE="false"/>
+        <PARAMETER NAME="MC_DDR_INIT_TIMEOUT" VALUE="0x000EC34C"/>
+        <PARAMETER NAME="MC_EN_PERF_STATS" VALUE="false"/>
+        <PARAMETER NAME="MC_XLNX_RESPONDER" VALUE="true"/>
+        <PARAMETER NAME="MC_VNC_ENABLE" VALUE="FALSE"/>
+        <PARAMETER NAME="MC_DEVICE_TYPE" VALUE="S80"/>
+        <PARAMETER NAME="MC_NETLIST_SIMULATION" VALUE="false"/>
+        <PARAMETER NAME="MC_DDR4_MIGRATION" VALUE="false"/>
+        <PARAMETER NAME="MC_CH0_DDR4_CK_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_CK_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_CK_SKEW_2" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_CK_SKEW_3" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_2" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_3" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_4" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_5" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_6" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_7" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_8" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_9" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_10" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_11" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_12" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_13" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_14" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_15" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_16" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ADDR_SKEW_17" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_BA_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_BA_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_BG_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_BG_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_CS_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_CS_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_CS_SKEW_2" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_CS_SKEW_3" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_CKE_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_CKE_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_CKE_SKEW_2" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_CKE_SKEW_3" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ACT_SKEW" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_PAR_SKEW" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ODT_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ODT_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ODT_SKEW_2" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_ODT_SKEW_3" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_LR_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_LR_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH0_DDR4_LR_SKEW_2" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_CK_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_CK_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_CK_SKEW_2" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_CK_SKEW_3" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_2" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_3" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_4" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_5" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_6" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_7" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_8" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_9" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_10" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_11" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_12" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_13" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_14" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_15" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_16" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ADDR_SKEW_17" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_BA_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_BA_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_BG_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_BG_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_CS_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_CS_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_CS_SKEW_2" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_CS_SKEW_3" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_CKE_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_CKE_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_CKE_SKEW_2" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_CKE_SKEW_3" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ACT_SKEW" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_PAR_SKEW" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ODT_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ODT_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ODT_SKEW_2" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_ODT_SKEW_3" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_LR_SKEW_0" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_LR_SKEW_1" VALUE="0"/>
+        <PARAMETER NAME="MC_CH1_DDR4_LR_SKEW_2" VALUE="0"/>
+        <PARAMETER NAME="MC_LP4_OVERWRITE_IO_PROP" VALUE="false"/>
+        <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
+        <PARAMETER NAME="C_BASEADDR" VALUE="0x00000000"/>
+        <PARAMETER NAME="C_HIGHADDR" VALUE="0x7FFFFFFF"/>
+      </PARAMETERS>
+      <PORTS>
+        <PORT DIR="I" LEFT="63" NAME="S00_AXI_awaddr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awaddr">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_awaddr"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="7" NAME="S00_AXI_awlen" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awlen">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_awlen"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="S00_AXI_awsize" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awsize">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_awsize"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="S00_AXI_awburst" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awburst">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_awburst"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S00_AXI_awlock" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awlock">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_awlock"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S00_AXI_awcache" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awcache">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_awcache"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="S00_AXI_awprot" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awprot">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_awprot"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S00_AXI_awregion" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awregion">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_awregion"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S00_AXI_awqos" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awqos">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_awqos"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S00_AXI_awvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_awvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S00_AXI_awready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_awready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="511" NAME="S00_AXI_wdata" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_wdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_wdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="63" NAME="S00_AXI_wstrb" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_wstrb">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_wstrb"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S00_AXI_wlast" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_wlast">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_wlast"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S00_AXI_wvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_wvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_wvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S00_AXI_wready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_wready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_wready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1" NAME="S00_AXI_bresp" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_bresp">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_bresp"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S00_AXI_bvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_bvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_bvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S00_AXI_bready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_bready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_bready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="63" NAME="S00_AXI_araddr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_araddr">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_araddr"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="7" NAME="S00_AXI_arlen" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arlen">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_arlen"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="S00_AXI_arsize" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arsize">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_arsize"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="S00_AXI_arburst" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arburst">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_arburst"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S00_AXI_arlock" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arlock">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_arlock"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S00_AXI_arcache" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arcache">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_arcache"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="S00_AXI_arprot" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arprot">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_arprot"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S00_AXI_arregion" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arregion">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_arregion"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S00_AXI_arqos" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arqos">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_arqos"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S00_AXI_arvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_arvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S00_AXI_arready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_arready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="511" NAME="S00_AXI_rdata" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_rdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_rdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1" NAME="S00_AXI_rresp" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_rresp">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_rresp"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S00_AXI_rlast" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_rlast">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_rlast"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S00_AXI_rvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_rvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_rvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S00_AXI_rready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_rready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_rready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="63" NAME="S01_AXI_awaddr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awaddr">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_awaddr"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="7" NAME="S01_AXI_awlen" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awlen">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_awlen"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="S01_AXI_awsize" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awsize">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_awsize"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="S01_AXI_awburst" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awburst">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_awburst"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S01_AXI_awlock" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awlock">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_awlock"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S01_AXI_awcache" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awcache">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_awcache"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="S01_AXI_awprot" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awprot">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_awprot"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S01_AXI_awregion" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awregion">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_awregion"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S01_AXI_awqos" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awqos">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_awqos"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S01_AXI_awvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_awvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S01_AXI_awready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_awready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="511" NAME="S01_AXI_wdata" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_wdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_wdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="63" NAME="S01_AXI_wstrb" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_wstrb">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_wstrb"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S01_AXI_wlast" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_wlast">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_wlast"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S01_AXI_wvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_wvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_wvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S01_AXI_wready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_wready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_wready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1" NAME="S01_AXI_bresp" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_bresp">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_bresp"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S01_AXI_bvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_bvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_bvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S01_AXI_bready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_bready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_bready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="63" NAME="S01_AXI_araddr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_araddr">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_araddr"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="7" NAME="S01_AXI_arlen" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arlen">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_arlen"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="S01_AXI_arsize" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arsize">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_arsize"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="S01_AXI_arburst" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arburst">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_arburst"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S01_AXI_arlock" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arlock">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_arlock"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S01_AXI_arcache" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arcache">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_arcache"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="S01_AXI_arprot" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arprot">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_arprot"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S01_AXI_arregion" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arregion">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_arregion"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S01_AXI_arqos" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arqos">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_arqos"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S01_AXI_arvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_arvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S01_AXI_arready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_arready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="511" NAME="S01_AXI_rdata" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_rdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_rdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1" NAME="S01_AXI_rresp" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_rresp">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_rresp"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S01_AXI_rlast" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_rlast">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_rlast"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S01_AXI_rvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_rvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_rvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S01_AXI_rready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_rready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_rready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="63" NAME="S02_AXI_awaddr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awaddr">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_awaddr"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="7" NAME="S02_AXI_awlen" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awlen">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_awlen"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="S02_AXI_awsize" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awsize">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_awsize"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="S02_AXI_awburst" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awburst">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_awburst"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S02_AXI_awlock" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awlock">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_awlock"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S02_AXI_awcache" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awcache">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_awcache"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="S02_AXI_awprot" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awprot">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_awprot"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S02_AXI_awregion" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awregion">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_awregion"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S02_AXI_awqos" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awqos">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_awqos"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S02_AXI_awvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_awvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S02_AXI_awready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_awready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="511" NAME="S02_AXI_wdata" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_wdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_wdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="63" NAME="S02_AXI_wstrb" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_wstrb">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_wstrb"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S02_AXI_wlast" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_wlast">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_wlast"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S02_AXI_wvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_wvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_wvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S02_AXI_wready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_wready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_wready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1" NAME="S02_AXI_bresp" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_bresp">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_bresp"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S02_AXI_bvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_bvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_bvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S02_AXI_bready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_bready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_bready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="63" NAME="S02_AXI_araddr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_araddr">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_araddr"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="7" NAME="S02_AXI_arlen" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arlen">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_arlen"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="S02_AXI_arsize" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arsize">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_arsize"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="1" NAME="S02_AXI_arburst" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arburst">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_arburst"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S02_AXI_arlock" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arlock">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_arlock"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S02_AXI_arcache" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arcache">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_arcache"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="2" NAME="S02_AXI_arprot" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arprot">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_arprot"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S02_AXI_arregion" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arregion">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_arregion"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="3" NAME="S02_AXI_arqos" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arqos">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_arqos"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S02_AXI_arvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_arvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S02_AXI_arready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_arready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="511" NAME="S02_AXI_rdata" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_rdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_rdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1" NAME="S02_AXI_rresp" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_rresp">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_rresp"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S02_AXI_rlast" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_rlast">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_rlast"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="S02_AXI_rvalid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_rvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_rvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="0" NAME="S02_AXI_rready" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_rready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_rready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT CLKFREQUENCY="200000000" DIR="I" NAME="aclk0" SIGIS="clk" SIGNAME="External_Ports_pl_clk0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="pl_clk0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT CLKFREQUENCY="200000000" DIR="I" NAME="sys_clk0" SIGIS="clk" SIGNAME="External_Ports_pl_clk0">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="pl_clk0"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="IO" LEFT="63" NAME="CH0_DDR4_0_dq" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_dq">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_dq"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="IO" LEFT="7" NAME="CH0_DDR4_0_dqs_t" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_dqs_t">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_dqs_t"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="IO" LEFT="7" NAME="CH0_DDR4_0_dqs_c" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_dqs_c">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_dqs_c"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="16" NAME="CH0_DDR4_0_adr" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_adr">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_adr"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1" NAME="CH0_DDR4_0_ba" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_ba">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_ba"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="1" NAME="CH0_DDR4_0_bg" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_bg">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_bg"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="CH0_DDR4_0_act_n" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_act_n">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_act_n"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="CH0_DDR4_0_reset_n" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_reset_n">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_reset_n"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="CH0_DDR4_0_ck_t" RIGHT="0" SIGIS="clk" SIGNAME="axi_noc_0_CH0_DDR4_0_ck_t">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_ck_t"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="CH0_DDR4_0_ck_c" RIGHT="0" SIGIS="clk" SIGNAME="axi_noc_0_CH0_DDR4_0_ck_c">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_ck_c"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="CH0_DDR4_0_cke" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_cke">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_cke"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="CH0_DDR4_0_cs_n" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_cs_n">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_cs_n"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="IO" LEFT="7" NAME="CH0_DDR4_0_dm_n" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_dm_n">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_dm_n"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="0" NAME="CH0_DDR4_0_odt" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_CH0_DDR4_0_odt">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="ddr4_dimm1_odt"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="15" NAME="S00_AXI_arid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_arid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_arid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="15" NAME="S00_AXI_awid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_awid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_awid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="15" NAME="S00_AXI_bid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_bid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_bid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="15" NAME="S00_AXI_rid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S00_AXI_rid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_WGT_rid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="15" NAME="S01_AXI_arid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_arid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_arid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="15" NAME="S01_AXI_awid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_awid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_awid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="15" NAME="S01_AXI_bid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_bid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_bid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="15" NAME="S01_AXI_rid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S01_AXI_rid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_RD_rid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="15" NAME="S02_AXI_arid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_arid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_arid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="15" NAME="S02_AXI_awid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_awid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_awid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="15" NAME="S02_AXI_bid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_bid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_bid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="15" NAME="S02_AXI_rid" RIGHT="0" SIGIS="undef" SIGNAME="axi_noc_0_S02_AXI_rid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="vck190_noc_ddr_bd_imp" PORT="S_AXI_FMAP_WR_rid"/>
+          </CONNECTIONS>
+        </PORT>
+      </PORTS>
+      <BUSINTERFACES>
+        <BUSINTERFACE BUSNAME="External_Interface_S_AXI_WGT" DATAWIDTH="512" NAME="S00_AXI" TYPE="SLAVE" VLNV="xilinx.com:interface:aximm:1.0">
+          <PARAMETER NAME="DATA_WIDTH" VALUE="512"/>
+          <PARAMETER NAME="PROTOCOL" VALUE="AXI4"/>
+          <PARAMETER NAME="FREQ_HZ" VALUE="200000000"/>
+          <PARAMETER NAME="ID_WIDTH" VALUE="16"/>
+          <PARAMETER NAME="ADDR_WIDTH" VALUE="64"/>
+          <PARAMETER NAME="AWUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="ARUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="WUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="RUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="BUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="READ_WRITE_MODE" VALUE="READ_WRITE"/>
+          <PARAMETER NAME="HAS_BURST" VALUE="1"/>
+          <PARAMETER NAME="HAS_LOCK" VALUE="1"/>
+          <PARAMETER NAME="HAS_PROT" VALUE="1"/>
+          <PARAMETER NAME="HAS_CACHE" VALUE="1"/>
+          <PARAMETER NAME="HAS_QOS" VALUE="1"/>
+          <PARAMETER NAME="HAS_REGION" VALUE="1"/>
+          <PARAMETER NAME="HAS_WSTRB" VALUE="1"/>
+          <PARAMETER NAME="HAS_BRESP" VALUE="1"/>
+          <PARAMETER NAME="HAS_RRESP" VALUE="1"/>
+          <PARAMETER NAME="SUPPORTS_NARROW_BURST" VALUE="1"/>
+          <PARAMETER NAME="NUM_READ_OUTSTANDING" VALUE="1"/>
+          <PARAMETER NAME="NUM_WRITE_OUTSTANDING" VALUE="1"/>
+          <PARAMETER NAME="MAX_BURST_LENGTH" VALUE="256"/>
+          <PARAMETER NAME="PHASE" VALUE="0.0"/>
+          <PARAMETER NAME="CLK_DOMAIN" VALUE="vck190_noc_ddr_bd_pl_clk0"/>
+          <PARAMETER NAME="NUM_READ_THREADS" VALUE="1"/>
+          <PARAMETER NAME="NUM_WRITE_THREADS" VALUE="1"/>
+          <PARAMETER NAME="RUSER_BITS_PER_BYTE" VALUE="0"/>
+          <PARAMETER NAME="WUSER_BITS_PER_BYTE" VALUE="0"/>
+          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+          <PARAMETER NAME="R_TRAFFIC_CLASS" VALUE="BEST_EFFORT"/>
+          <PARAMETER NAME="W_TRAFFIC_CLASS" VALUE="BEST_EFFORT"/>
+          <PARAMETER NAME="R_LATENCY" VALUE="300"/>
+          <PARAMETER NAME="R_RATE_LIMITER" VALUE="10"/>
+          <PARAMETER NAME="W_RATE_LIMITER" VALUE="10"/>
+          <PARAMETER NAME="R_MAX_BURST_LENGTH" VALUE="256"/>
+          <PARAMETER NAME="W_MAX_BURST_LENGTH" VALUE="256"/>
+          <PARAMETER NAME="PHYSICAL_LOC"/>
+          <PARAMETER NAME="REGION"/>
+          <PARAMETER NAME="CONNECTIONS" VALUE="MC_0 { read_bw {1720} write_bw {1720} read_avg_burst {4} write_avg_burst {4}}"/>
+          <PARAMETER NAME="DEST_IDS"/>
+          <PARAMETER NAME="WRITE_BUFFER_SIZE" VALUE="80"/>
+          <PARAMETER NAME="REMAPS"/>
+          <PARAMETER NAME="NOC_PARAMS"/>
+          <PARAMETER NAME="MY_CATEGORY" VALUE="noc"/>
+          <PARAMETER NAME="CATEGORY" VALUE="pl"/>
+          <PARAMETER NAME="PHYSICAL_CHANNEL"/>
+          <PORTMAPS>
+            <PORTMAP LOGICAL="AWADDR" PHYSICAL="S00_AXI_awaddr"/>
+            <PORTMAP LOGICAL="AWLEN" PHYSICAL="S00_AXI_awlen"/>
+            <PORTMAP LOGICAL="AWSIZE" PHYSICAL="S00_AXI_awsize"/>
+            <PORTMAP LOGICAL="AWBURST" PHYSICAL="S00_AXI_awburst"/>
+            <PORTMAP LOGICAL="AWLOCK" PHYSICAL="S00_AXI_awlock"/>
+            <PORTMAP LOGICAL="AWCACHE" PHYSICAL="S00_AXI_awcache"/>
+            <PORTMAP LOGICAL="AWPROT" PHYSICAL="S00_AXI_awprot"/>
+            <PORTMAP LOGICAL="AWREGION" PHYSICAL="S00_AXI_awregion"/>
+            <PORTMAP LOGICAL="AWQOS" PHYSICAL="S00_AXI_awqos"/>
+            <PORTMAP LOGICAL="AWVALID" PHYSICAL="S00_AXI_awvalid"/>
+            <PORTMAP LOGICAL="AWREADY" PHYSICAL="S00_AXI_awready"/>
+            <PORTMAP LOGICAL="WDATA" PHYSICAL="S00_AXI_wdata"/>
+            <PORTMAP LOGICAL="WSTRB" PHYSICAL="S00_AXI_wstrb"/>
+            <PORTMAP LOGICAL="WLAST" PHYSICAL="S00_AXI_wlast"/>
+            <PORTMAP LOGICAL="WVALID" PHYSICAL="S00_AXI_wvalid"/>
+            <PORTMAP LOGICAL="WREADY" PHYSICAL="S00_AXI_wready"/>
+            <PORTMAP LOGICAL="BRESP" PHYSICAL="S00_AXI_bresp"/>
+            <PORTMAP LOGICAL="BVALID" PHYSICAL="S00_AXI_bvalid"/>
+            <PORTMAP LOGICAL="BREADY" PHYSICAL="S00_AXI_bready"/>
+            <PORTMAP LOGICAL="ARADDR" PHYSICAL="S00_AXI_araddr"/>
+            <PORTMAP LOGICAL="ARLEN" PHYSICAL="S00_AXI_arlen"/>
+            <PORTMAP LOGICAL="ARSIZE" PHYSICAL="S00_AXI_arsize"/>
+            <PORTMAP LOGICAL="ARBURST" PHYSICAL="S00_AXI_arburst"/>
+            <PORTMAP LOGICAL="ARLOCK" PHYSICAL="S00_AXI_arlock"/>
+            <PORTMAP LOGICAL="ARCACHE" PHYSICAL="S00_AXI_arcache"/>
+            <PORTMAP LOGICAL="ARPROT" PHYSICAL="S00_AXI_arprot"/>
+            <PORTMAP LOGICAL="ARREGION" PHYSICAL="S00_AXI_arregion"/>
+            <PORTMAP LOGICAL="ARQOS" PHYSICAL="S00_AXI_arqos"/>
+            <PORTMAP LOGICAL="ARVALID" PHYSICAL="S00_AXI_arvalid"/>
+            <PORTMAP LOGICAL="ARREADY" PHYSICAL="S00_AXI_arready"/>
+            <PORTMAP LOGICAL="RDATA" PHYSICAL="S00_AXI_rdata"/>
+            <PORTMAP LOGICAL="RRESP" PHYSICAL="S00_AXI_rresp"/>
+            <PORTMAP LOGICAL="RLAST" PHYSICAL="S00_AXI_rlast"/>
+            <PORTMAP LOGICAL="RVALID" PHYSICAL="S00_AXI_rvalid"/>
+            <PORTMAP LOGICAL="RREADY" PHYSICAL="S00_AXI_rready"/>
+            <PORTMAP LOGICAL="ARID" PHYSICAL="S00_AXI_arid"/>
+            <PORTMAP LOGICAL="AWID" PHYSICAL="S00_AXI_awid"/>
+            <PORTMAP LOGICAL="BID" PHYSICAL="S00_AXI_bid"/>
+            <PORTMAP LOGICAL="RID" PHYSICAL="S00_AXI_rid"/>
+          </PORTMAPS>
+        </BUSINTERFACE>
+        <BUSINTERFACE BUSNAME="External_Interface_S_AXI_FMAP_RD" DATAWIDTH="512" NAME="S01_AXI" TYPE="SLAVE" VLNV="xilinx.com:interface:aximm:1.0">
+          <PARAMETER NAME="DATA_WIDTH" VALUE="512"/>
+          <PARAMETER NAME="PROTOCOL" VALUE="AXI4"/>
+          <PARAMETER NAME="FREQ_HZ" VALUE="200000000"/>
+          <PARAMETER NAME="ID_WIDTH" VALUE="16"/>
+          <PARAMETER NAME="ADDR_WIDTH" VALUE="64"/>
+          <PARAMETER NAME="AWUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="ARUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="WUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="RUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="BUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="READ_WRITE_MODE" VALUE="READ_WRITE"/>
+          <PARAMETER NAME="HAS_BURST" VALUE="1"/>
+          <PARAMETER NAME="HAS_LOCK" VALUE="1"/>
+          <PARAMETER NAME="HAS_PROT" VALUE="1"/>
+          <PARAMETER NAME="HAS_CACHE" VALUE="1"/>
+          <PARAMETER NAME="HAS_QOS" VALUE="1"/>
+          <PARAMETER NAME="HAS_REGION" VALUE="1"/>
+          <PARAMETER NAME="HAS_WSTRB" VALUE="1"/>
+          <PARAMETER NAME="HAS_BRESP" VALUE="1"/>
+          <PARAMETER NAME="HAS_RRESP" VALUE="1"/>
+          <PARAMETER NAME="SUPPORTS_NARROW_BURST" VALUE="1"/>
+          <PARAMETER NAME="NUM_READ_OUTSTANDING" VALUE="1"/>
+          <PARAMETER NAME="NUM_WRITE_OUTSTANDING" VALUE="1"/>
+          <PARAMETER NAME="MAX_BURST_LENGTH" VALUE="256"/>
+          <PARAMETER NAME="PHASE" VALUE="0.0"/>
+          <PARAMETER NAME="CLK_DOMAIN" VALUE="vck190_noc_ddr_bd_pl_clk0"/>
+          <PARAMETER NAME="NUM_READ_THREADS" VALUE="1"/>
+          <PARAMETER NAME="NUM_WRITE_THREADS" VALUE="1"/>
+          <PARAMETER NAME="RUSER_BITS_PER_BYTE" VALUE="0"/>
+          <PARAMETER NAME="WUSER_BITS_PER_BYTE" VALUE="0"/>
+          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+          <PARAMETER NAME="R_TRAFFIC_CLASS" VALUE="BEST_EFFORT"/>
+          <PARAMETER NAME="W_TRAFFIC_CLASS" VALUE="BEST_EFFORT"/>
+          <PARAMETER NAME="R_LATENCY" VALUE="300"/>
+          <PARAMETER NAME="R_RATE_LIMITER" VALUE="10"/>
+          <PARAMETER NAME="W_RATE_LIMITER" VALUE="10"/>
+          <PARAMETER NAME="R_MAX_BURST_LENGTH" VALUE="256"/>
+          <PARAMETER NAME="W_MAX_BURST_LENGTH" VALUE="256"/>
+          <PARAMETER NAME="PHYSICAL_LOC"/>
+          <PARAMETER NAME="REGION"/>
+          <PARAMETER NAME="CONNECTIONS" VALUE="MC_0 { read_bw {1720} write_bw {1720} read_avg_burst {4} write_avg_burst {4}}"/>
+          <PARAMETER NAME="DEST_IDS"/>
+          <PARAMETER NAME="WRITE_BUFFER_SIZE" VALUE="80"/>
+          <PARAMETER NAME="REMAPS"/>
+          <PARAMETER NAME="NOC_PARAMS"/>
+          <PARAMETER NAME="MY_CATEGORY" VALUE="noc"/>
+          <PARAMETER NAME="CATEGORY" VALUE="pl"/>
+          <PARAMETER NAME="PHYSICAL_CHANNEL"/>
+          <PORTMAPS>
+            <PORTMAP LOGICAL="AWADDR" PHYSICAL="S01_AXI_awaddr"/>
+            <PORTMAP LOGICAL="AWLEN" PHYSICAL="S01_AXI_awlen"/>
+            <PORTMAP LOGICAL="AWSIZE" PHYSICAL="S01_AXI_awsize"/>
+            <PORTMAP LOGICAL="AWBURST" PHYSICAL="S01_AXI_awburst"/>
+            <PORTMAP LOGICAL="AWLOCK" PHYSICAL="S01_AXI_awlock"/>
+            <PORTMAP LOGICAL="AWCACHE" PHYSICAL="S01_AXI_awcache"/>
+            <PORTMAP LOGICAL="AWPROT" PHYSICAL="S01_AXI_awprot"/>
+            <PORTMAP LOGICAL="AWREGION" PHYSICAL="S01_AXI_awregion"/>
+            <PORTMAP LOGICAL="AWQOS" PHYSICAL="S01_AXI_awqos"/>
+            <PORTMAP LOGICAL="AWVALID" PHYSICAL="S01_AXI_awvalid"/>
+            <PORTMAP LOGICAL="AWREADY" PHYSICAL="S01_AXI_awready"/>
+            <PORTMAP LOGICAL="WDATA" PHYSICAL="S01_AXI_wdata"/>
+            <PORTMAP LOGICAL="WSTRB" PHYSICAL="S01_AXI_wstrb"/>
+            <PORTMAP LOGICAL="WLAST" PHYSICAL="S01_AXI_wlast"/>
+            <PORTMAP LOGICAL="WVALID" PHYSICAL="S01_AXI_wvalid"/>
+            <PORTMAP LOGICAL="WREADY" PHYSICAL="S01_AXI_wready"/>
+            <PORTMAP LOGICAL="BRESP" PHYSICAL="S01_AXI_bresp"/>
+            <PORTMAP LOGICAL="BVALID" PHYSICAL="S01_AXI_bvalid"/>
+            <PORTMAP LOGICAL="BREADY" PHYSICAL="S01_AXI_bready"/>
+            <PORTMAP LOGICAL="ARADDR" PHYSICAL="S01_AXI_araddr"/>
+            <PORTMAP LOGICAL="ARLEN" PHYSICAL="S01_AXI_arlen"/>
+            <PORTMAP LOGICAL="ARSIZE" PHYSICAL="S01_AXI_arsize"/>
+            <PORTMAP LOGICAL="ARBURST" PHYSICAL="S01_AXI_arburst"/>
+            <PORTMAP LOGICAL="ARLOCK" PHYSICAL="S01_AXI_arlock"/>
+            <PORTMAP LOGICAL="ARCACHE" PHYSICAL="S01_AXI_arcache"/>
+            <PORTMAP LOGICAL="ARPROT" PHYSICAL="S01_AXI_arprot"/>
+            <PORTMAP LOGICAL="ARREGION" PHYSICAL="S01_AXI_arregion"/>
+            <PORTMAP LOGICAL="ARQOS" PHYSICAL="S01_AXI_arqos"/>
+            <PORTMAP LOGICAL="ARVALID" PHYSICAL="S01_AXI_arvalid"/>
+            <PORTMAP LOGICAL="ARREADY" PHYSICAL="S01_AXI_arready"/>
+            <PORTMAP LOGICAL="RDATA" PHYSICAL="S01_AXI_rdata"/>
+            <PORTMAP LOGICAL="RRESP" PHYSICAL="S01_AXI_rresp"/>
+            <PORTMAP LOGICAL="RLAST" PHYSICAL="S01_AXI_rlast"/>
+            <PORTMAP LOGICAL="RVALID" PHYSICAL="S01_AXI_rvalid"/>
+            <PORTMAP LOGICAL="RREADY" PHYSICAL="S01_AXI_rready"/>
+            <PORTMAP LOGICAL="ARID" PHYSICAL="S01_AXI_arid"/>
+            <PORTMAP LOGICAL="AWID" PHYSICAL="S01_AXI_awid"/>
+            <PORTMAP LOGICAL="BID" PHYSICAL="S01_AXI_bid"/>
+            <PORTMAP LOGICAL="RID" PHYSICAL="S01_AXI_rid"/>
+          </PORTMAPS>
+        </BUSINTERFACE>
+        <BUSINTERFACE BUSNAME="External_Interface_S_AXI_FMAP_WR" DATAWIDTH="512" NAME="S02_AXI" TYPE="SLAVE" VLNV="xilinx.com:interface:aximm:1.0">
+          <PARAMETER NAME="DATA_WIDTH" VALUE="512"/>
+          <PARAMETER NAME="PROTOCOL" VALUE="AXI4"/>
+          <PARAMETER NAME="FREQ_HZ" VALUE="200000000"/>
+          <PARAMETER NAME="ID_WIDTH" VALUE="16"/>
+          <PARAMETER NAME="ADDR_WIDTH" VALUE="64"/>
+          <PARAMETER NAME="AWUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="ARUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="WUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="RUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="BUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="READ_WRITE_MODE" VALUE="READ_WRITE"/>
+          <PARAMETER NAME="HAS_BURST" VALUE="1"/>
+          <PARAMETER NAME="HAS_LOCK" VALUE="1"/>
+          <PARAMETER NAME="HAS_PROT" VALUE="1"/>
+          <PARAMETER NAME="HAS_CACHE" VALUE="1"/>
+          <PARAMETER NAME="HAS_QOS" VALUE="1"/>
+          <PARAMETER NAME="HAS_REGION" VALUE="1"/>
+          <PARAMETER NAME="HAS_WSTRB" VALUE="1"/>
+          <PARAMETER NAME="HAS_BRESP" VALUE="1"/>
+          <PARAMETER NAME="HAS_RRESP" VALUE="1"/>
+          <PARAMETER NAME="SUPPORTS_NARROW_BURST" VALUE="1"/>
+          <PARAMETER NAME="NUM_READ_OUTSTANDING" VALUE="1"/>
+          <PARAMETER NAME="NUM_WRITE_OUTSTANDING" VALUE="1"/>
+          <PARAMETER NAME="MAX_BURST_LENGTH" VALUE="256"/>
+          <PARAMETER NAME="PHASE" VALUE="0.0"/>
+          <PARAMETER NAME="CLK_DOMAIN" VALUE="vck190_noc_ddr_bd_pl_clk0"/>
+          <PARAMETER NAME="NUM_READ_THREADS" VALUE="1"/>
+          <PARAMETER NAME="NUM_WRITE_THREADS" VALUE="1"/>
+          <PARAMETER NAME="RUSER_BITS_PER_BYTE" VALUE="0"/>
+          <PARAMETER NAME="WUSER_BITS_PER_BYTE" VALUE="0"/>
+          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+          <PARAMETER NAME="R_TRAFFIC_CLASS" VALUE="BEST_EFFORT"/>
+          <PARAMETER NAME="W_TRAFFIC_CLASS" VALUE="BEST_EFFORT"/>
+          <PARAMETER NAME="R_LATENCY" VALUE="300"/>
+          <PARAMETER NAME="R_RATE_LIMITER" VALUE="10"/>
+          <PARAMETER NAME="W_RATE_LIMITER" VALUE="10"/>
+          <PARAMETER NAME="R_MAX_BURST_LENGTH" VALUE="256"/>
+          <PARAMETER NAME="W_MAX_BURST_LENGTH" VALUE="256"/>
+          <PARAMETER NAME="PHYSICAL_LOC"/>
+          <PARAMETER NAME="REGION"/>
+          <PARAMETER NAME="CONNECTIONS" VALUE="MC_0 { read_bw {1720} write_bw {1720} read_avg_burst {4} write_avg_burst {4}}"/>
+          <PARAMETER NAME="DEST_IDS"/>
+          <PARAMETER NAME="WRITE_BUFFER_SIZE" VALUE="80"/>
+          <PARAMETER NAME="REMAPS"/>
+          <PARAMETER NAME="NOC_PARAMS"/>
+          <PARAMETER NAME="MY_CATEGORY" VALUE="noc"/>
+          <PARAMETER NAME="CATEGORY" VALUE="pl"/>
+          <PARAMETER NAME="PHYSICAL_CHANNEL"/>
+          <PORTMAPS>
+            <PORTMAP LOGICAL="AWADDR" PHYSICAL="S02_AXI_awaddr"/>
+            <PORTMAP LOGICAL="AWLEN" PHYSICAL="S02_AXI_awlen"/>
+            <PORTMAP LOGICAL="AWSIZE" PHYSICAL="S02_AXI_awsize"/>
+            <PORTMAP LOGICAL="AWBURST" PHYSICAL="S02_AXI_awburst"/>
+            <PORTMAP LOGICAL="AWLOCK" PHYSICAL="S02_AXI_awlock"/>
+            <PORTMAP LOGICAL="AWCACHE" PHYSICAL="S02_AXI_awcache"/>
+            <PORTMAP LOGICAL="AWPROT" PHYSICAL="S02_AXI_awprot"/>
+            <PORTMAP LOGICAL="AWREGION" PHYSICAL="S02_AXI_awregion"/>
+            <PORTMAP LOGICAL="AWQOS" PHYSICAL="S02_AXI_awqos"/>
+            <PORTMAP LOGICAL="AWVALID" PHYSICAL="S02_AXI_awvalid"/>
+            <PORTMAP LOGICAL="AWREADY" PHYSICAL="S02_AXI_awready"/>
+            <PORTMAP LOGICAL="WDATA" PHYSICAL="S02_AXI_wdata"/>
+            <PORTMAP LOGICAL="WSTRB" PHYSICAL="S02_AXI_wstrb"/>
+            <PORTMAP LOGICAL="WLAST" PHYSICAL="S02_AXI_wlast"/>
+            <PORTMAP LOGICAL="WVALID" PHYSICAL="S02_AXI_wvalid"/>
+            <PORTMAP LOGICAL="WREADY" PHYSICAL="S02_AXI_wready"/>
+            <PORTMAP LOGICAL="BRESP" PHYSICAL="S02_AXI_bresp"/>
+            <PORTMAP LOGICAL="BVALID" PHYSICAL="S02_AXI_bvalid"/>
+            <PORTMAP LOGICAL="BREADY" PHYSICAL="S02_AXI_bready"/>
+            <PORTMAP LOGICAL="ARADDR" PHYSICAL="S02_AXI_araddr"/>
+            <PORTMAP LOGICAL="ARLEN" PHYSICAL="S02_AXI_arlen"/>
+            <PORTMAP LOGICAL="ARSIZE" PHYSICAL="S02_AXI_arsize"/>
+            <PORTMAP LOGICAL="ARBURST" PHYSICAL="S02_AXI_arburst"/>
+            <PORTMAP LOGICAL="ARLOCK" PHYSICAL="S02_AXI_arlock"/>
+            <PORTMAP LOGICAL="ARCACHE" PHYSICAL="S02_AXI_arcache"/>
+            <PORTMAP LOGICAL="ARPROT" PHYSICAL="S02_AXI_arprot"/>
+            <PORTMAP LOGICAL="ARREGION" PHYSICAL="S02_AXI_arregion"/>
+            <PORTMAP LOGICAL="ARQOS" PHYSICAL="S02_AXI_arqos"/>
+            <PORTMAP LOGICAL="ARVALID" PHYSICAL="S02_AXI_arvalid"/>
+            <PORTMAP LOGICAL="ARREADY" PHYSICAL="S02_AXI_arready"/>
+            <PORTMAP LOGICAL="RDATA" PHYSICAL="S02_AXI_rdata"/>
+            <PORTMAP LOGICAL="RRESP" PHYSICAL="S02_AXI_rresp"/>
+            <PORTMAP LOGICAL="RLAST" PHYSICAL="S02_AXI_rlast"/>
+            <PORTMAP LOGICAL="RVALID" PHYSICAL="S02_AXI_rvalid"/>
+            <PORTMAP LOGICAL="RREADY" PHYSICAL="S02_AXI_rready"/>
+            <PORTMAP LOGICAL="ARID" PHYSICAL="S02_AXI_arid"/>
+            <PORTMAP LOGICAL="AWID" PHYSICAL="S02_AXI_awid"/>
+            <PORTMAP LOGICAL="BID" PHYSICAL="S02_AXI_bid"/>
+            <PORTMAP LOGICAL="RID" PHYSICAL="S02_AXI_rid"/>
+          </PORTMAPS>
+        </BUSINTERFACE>
+        <BUSINTERFACE BUSNAME="axi_noc_0_CH0_DDR4_0" DATAWIDTH="8" NAME="CH0_DDR4_0" TYPE="INITIATOR" VLNV="xilinx.com:interface:ddr4:1.0">
+          <PARAMETER NAME="CAN_DEBUG" VALUE="false"/>
+          <PARAMETER NAME="TIMEPERIOD_PS" VALUE="1250"/>
+          <PARAMETER NAME="MEMORY_TYPE" VALUE="COMPONENTS"/>
+          <PARAMETER NAME="MEMORY_PART"/>
+          <PARAMETER NAME="DATA_WIDTH" VALUE="8"/>
+          <PARAMETER NAME="CS_ENABLED" VALUE="true"/>
+          <PARAMETER NAME="DATA_MASK_ENABLED" VALUE="true"/>
+          <PARAMETER NAME="SLOT" VALUE="Single"/>
+          <PARAMETER NAME="CUSTOM_PARTS"/>
+          <PARAMETER NAME="MEM_ADDR_MAP" VALUE="ROW_COLUMN_BANK"/>
+          <PARAMETER NAME="BURST_LENGTH" VALUE="8"/>
+          <PARAMETER NAME="AXI_ARBITRATION_SCHEME" VALUE="TDM"/>
+          <PARAMETER NAME="CAS_LATENCY" VALUE="11"/>
+          <PARAMETER NAME="CAS_WRITE_LATENCY" VALUE="11"/>
+          <PARAMETER NAME="PHYSICAL_LOC"/>
+          <PARAMETER NAME="REGION"/>
+          <PARAMETER NAME="VC_MAP"/>
+          <PARAMETER NAME="WRITE_BUFFER_SIZE" VALUE="80"/>
+          <PARAMETER NAME="NOC_ID" VALUE="-1"/>
+          <PARAMETER NAME="APERTURES"/>
+          <PARAMETER NAME="NOC_PARAMS"/>
+          <PARAMETER NAME="MY_CATEGORY" VALUE="pl"/>
+          <PARAMETER NAME="CATEGORY"/>
+          <PORTMAPS>
+            <PORTMAP LOGICAL="DQ" PHYSICAL="CH0_DDR4_0_dq"/>
+            <PORTMAP LOGICAL="DQS_T" PHYSICAL="CH0_DDR4_0_dqs_t"/>
+            <PORTMAP LOGICAL="DQS_C" PHYSICAL="CH0_DDR4_0_dqs_c"/>
+            <PORTMAP LOGICAL="ADR" PHYSICAL="CH0_DDR4_0_adr"/>
+            <PORTMAP LOGICAL="BA" PHYSICAL="CH0_DDR4_0_ba"/>
+            <PORTMAP LOGICAL="BG" PHYSICAL="CH0_DDR4_0_bg"/>
+            <PORTMAP LOGICAL="ACT_N" PHYSICAL="CH0_DDR4_0_act_n"/>
+            <PORTMAP LOGICAL="RESET_N" PHYSICAL="CH0_DDR4_0_reset_n"/>
+            <PORTMAP LOGICAL="CK_T" PHYSICAL="CH0_DDR4_0_ck_t"/>
+            <PORTMAP LOGICAL="CK_C" PHYSICAL="CH0_DDR4_0_ck_c"/>
+            <PORTMAP LOGICAL="CKE" PHYSICAL="CH0_DDR4_0_cke"/>
+            <PORTMAP LOGICAL="CS_N" PHYSICAL="CH0_DDR4_0_cs_n"/>
+            <PORTMAP LOGICAL="DM_N" PHYSICAL="CH0_DDR4_0_dm_n"/>
+            <PORTMAP LOGICAL="ODT" PHYSICAL="CH0_DDR4_0_odt"/>
+          </PORTMAPS>
+        </BUSINTERFACE>
+      </BUSINTERFACES>
+    </MODULE>
+  </MODULES>
+
+</EDKSYSTEM>

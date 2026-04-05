@@ -1,0 +1,32 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Thu Mar 26 15:23:31 2026
+# Process ID: 41320
+# Current directory: C:/Users/LOCC/Desktop/yolov5/fpga/project
+# Command line: vivado.exe -mode batch -source c:\Users\LOCC\Desktop\yolov5\fpga\project\dump_sim_files.tcl
+# Log file: C:/Users/LOCC/Desktop/yolov5/fpga/project/vivado.log
+# Journal file: C:/Users/LOCC/Desktop/yolov5/fpga/project\vivado.jou
+# Running On: DESKTOP-ISTDRED, OS: Windows, CPU Frequency: 3110 MHz, CPU Physical cores: 12, Host memory: 16892 MB
+#-----------------------------------------------------------
+CRITICAL WARNING: [Common 17-741] No write access right to the local Tcl store at 'C'. XilinxTclStore is reverted to the installation area. If you want to use local Tcl Store, please change the access right and relaunch Vivado.
+source {c:\Users\LOCC\Desktop\yolov5\fpga\project\dump_sim_files.tcl}
+# open_project "c:/Users/LOCC/Desktop/yolov5/fpga/project/project.xpr"
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2022.2/data/ip'.
+open_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 1095.156 ; gain = 210.504
+# set_property top tb_vck190_yolov5 [get_filesets sim_1]
+# set out_fp [open "c:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_sim_files.txt" "w"]
+# foreach f [get_files -compile_order sources -used_in simulation -of_objects [get_filesets sim_1]] {
+#     set file_type [get_property FILE_TYPE $f]
+#     set lib [get_property LIBRARY $f]
+#     puts $out_fp "$f|$file_type|$lib"
+# }
+# close $out_fp
+# close_project
+# exit
+INFO: [Common 17-206] Exiting Vivado at Thu Mar 26 15:23:52 2026...

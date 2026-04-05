@@ -1,0 +1,9 @@
+create_project -in_memory -part xcvc1902-vsva2197-2MP-e-S
+set_property board_part xilinx.com:vck190:part0:3.1 [current_project]
+create_bd_design probe_bd21
+create_bd_cell -type ip -vlnv xilinx.com:ip:axi_noc:1.0 axi_noc_0
+set_property -dict [list CONFIG.NUM_SI {1} CONFIG.NUM_MI {0} CONFIG.NUM_CLKS {1} CONFIG.CONTROLLERTYPE {DDR4_SDRAM} CONFIG.NUM_MC {1} CONFIG.MC_BOARD_INTRF_EN {true} CONFIG.CH0_DDR4_0_BOARD_INTERFACE {ddr4_dimm1} CONFIG.sys_clk0_BOARD_INTERFACE {ddr4_dimm1_sma_clk}] [get_bd_cells axi_noc_0]
+puts "INTF_PINS=[get_bd_intf_pins -of_objects [get_bd_cells axi_noc_0]]"
+puts "PINS=[lsort [get_bd_pins -of_objects [get_bd_cells axi_noc_0]]]"
+puts "ALL_OBJS=[find_bd_objs -relation contained_by [get_bd_cells axi_noc_0]]"
+exit

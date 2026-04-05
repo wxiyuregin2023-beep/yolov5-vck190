@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<POWERDATA data="NOC Compiler" dataVersion="2019.1.0">
+<NOC_ROUTES>
+<CLK clk_freq ="1000" used_clk_buffers ="12" total_clk_buffers ="64" dfx_usage ="FLAT"></CLK>
+<PATH type ="Read" master_name="u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst/S00_AXI_nmu" master_type="PL_NMU" slave_name="u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst/MC0_ddrc" slave_type="DDRC" bandwidth ="1720" read_transaction_size="256">
+<CHANNEL source_port="DDRMC_X2Y0/Port0_resp" sink_port="NOC_NPS5555_X21Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X21Y0/port3_out" sink_port="NOC_NPS5555_X21Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X21Y1/port0_out" sink_port="NOC_NPS_VNOC_X2Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS_VNOC_X2Y1/port3_out" sink_port="NOC_NMU512_X2Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" master_name="u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst/S00_AXI_nmu" master_type="PL_NMU" slave_name="u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst/MC0_ddrc" slave_type="DDRC" bandwidth ="1827" write_transaction_size="256">
+<CHANNEL source_port="NOC_NMU512_X2Y0/req_out" sink_port="NOC_NPS_VNOC_X2Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS_VNOC_X2Y1/port2_out" sink_port="NOC_NPS5555_X21Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X21Y1/port1_out" sink_port="NOC_NPS5555_X21Y0/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X21Y0/port1_out" sink_port="DDRMC_X2Y0/Port0_req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" master_name="u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst/S01_AXI_nmu" master_type="PL_NMU" slave_name="u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst/MC0_ddrc" slave_type="DDRC" bandwidth ="1720" read_transaction_size="256">
+<CHANNEL source_port="DDRMC_X2Y0/Port0_resp" sink_port="NOC_NPS5555_X21Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X21Y0/port3_out" sink_port="NOC_NPS5555_X21Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X21Y1/port0_out" sink_port="NOC_NPS_VNOC_X2Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS_VNOC_X2Y1/port0_out" sink_port="NOC_NPS_VNOC_X2Y3/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS_VNOC_X2Y3/port3_out" sink_port="NOC_NMU512_X2Y1/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" master_name="u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst/S01_AXI_nmu" master_type="PL_NMU" slave_name="u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst/MC0_ddrc" slave_type="DDRC" bandwidth ="1827" write_transaction_size="256">
+<CHANNEL source_port="NOC_NMU512_X2Y1/req_out" sink_port="NOC_NPS_VNOC_X2Y3/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS_VNOC_X2Y3/port2_out" sink_port="NOC_NPS_VNOC_X2Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS_VNOC_X2Y1/port2_out" sink_port="NOC_NPS5555_X21Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X21Y1/port1_out" sink_port="NOC_NPS5555_X21Y0/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X21Y0/port1_out" sink_port="DDRMC_X2Y0/Port0_req" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Read" master_name="u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst/S02_AXI_nmu" master_type="PL_NMU" slave_name="u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst/MC0_ddrc" slave_type="DDRC" bandwidth ="1720" read_transaction_size="256">
+<CHANNEL source_port="DDRMC_X2Y0/Port0_resp" sink_port="NOC_NPS5555_X21Y0/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X21Y0/port0_out" sink_port="NOC_NPS5555_X18Y0/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X18Y0/port0_out" sink_port="NOC_NPS5555_X15Y0/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X15Y0/port3_out" sink_port="NOC_NPS5555_X15Y1/port1_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X15Y1/port0_out" sink_port="NOC_NPS_VNOC_X1Y1/port2_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS_VNOC_X1Y1/port3_out" sink_port="NOC_NMU512_X1Y0/resp_in" length="1.5"></CHANNEL>
+</PATH>
+<PATH type ="Write" master_name="u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst/S02_AXI_nmu" master_type="PL_NMU" slave_name="u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst/MC0_ddrc" slave_type="DDRC" bandwidth ="1827" write_transaction_size="256">
+<CHANNEL source_port="NOC_NMU512_X1Y0/req_out" sink_port="NOC_NPS_VNOC_X1Y1/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS_VNOC_X1Y1/port2_out" sink_port="NOC_NPS5555_X15Y1/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X15Y1/port1_out" sink_port="NOC_NPS5555_X15Y0/port3_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X15Y0/port2_out" sink_port="NOC_NPS5555_X18Y0/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X18Y0/port2_out" sink_port="NOC_NPS5555_X21Y0/port0_in" length="1.5"></CHANNEL>
+<CHANNEL source_port="NOC_NPS5555_X21Y0/port1_out" sink_port="DDRMC_X2Y0/Port0_req" length="1.5"></CHANNEL>
+</PATH>
+</NOC_ROUTES>
+<BLOCKTYPE name="HMC">
+<HMC name="u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst/MC0_ddrc" count="1" mode="DDR4_SDRAM" channels="1" datawidth="64" dataRate="1600" readBandWidth="5160" writeBandWidth="5481" config="x8,1 channel" inputTermination="40" outputTermination="40" eccUsage="Disabled" commandBusOption="Highest Data Rate" outputLoad="1">
+</HMC>
+</BLOCKTYPE>
+</POWERDATA>

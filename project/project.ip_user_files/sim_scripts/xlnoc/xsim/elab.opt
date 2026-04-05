@@ -1,0 +1,1 @@
+--incr --debug typical --relax --mt auto -d "USE_EXPANDED_EXPORTED_LAYER_ROM=" -d "USE_MAIN_FULL_FRAME_FIRST_LAYER="  -L xil_defaultlib -L noc_nps_v1_0_0 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot xlnoc xil_defaultlib.xlnoc xil_defaultlib.glbl -log elaborate.log

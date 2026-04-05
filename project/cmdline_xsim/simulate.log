@@ -1,0 +1,131 @@
+#-----------------------------------------------------------
+# xsim v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Wed Apr  1 16:26:48 2026
+# Process ID: 41772
+# Current directory: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim
+# Command line: xsim.exe -log simulate.log -mode tcl -source {xsim.dir/tb_vck190_yolov5_cmdline/xsim_script.tcl}
+# Log file: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim/simulate.log
+# Journal file: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim\xsim.jou
+# Running On: DESKTOP-ISTDRED, OS: Windows, CPU Frequency: 3110 MHz, CPU Physical cores: 12, Host memory: 16892 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_vck190_yolov5_cmdline/xsim_script.tcl
+# xsim {tb_vck190_yolov5_cmdline} -autoloadwcfg -tclbatch {run_all.tcl} -protoinst {protoinst_files/bd_b846.protoinst} -protoinst {protoinst_files/vck190_noc_ddr_bd.protoinst} -protoinst {protoinst_files/xlnoc.protoinst}
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_b846.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst//S00_AXI_nmu/SAXI4
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst//S01_AXI_nmu/SAXI4
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst//S02_AXI_nmu/SAXI4
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/vck190_noc_ddr_bd.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i//axi_noc_0/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i//axi_noc_0/S01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i//axi_noc_0/S02_AXI
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/xlnoc.protoinst
+Time resolution is 1 ps
+source run_all.tcl
+## run all
+File : nocattrs.dat Opened Successfully for IP bd_b846_MC0_ddrc_0
+S80 is ACTIVE
+Updating  bd_b846_S00_AXI_nmu_0 and nocattrs.dat
+Updating  bd_b846_S01_AXI_nmu_0 and nocattrs.dat
+Updating  bd_b846_S02_AXI_nmu_0 and nocattrs.dat
+Info: tb_vck190_yolov5.dut.vck190_yolov5_top_i.u_noc_ddr_bd.vck190_noc_ddr_bd_i.axi_noc_0.inst.MC0_ddrc.inst.noc_ddr4_phy.inst.u_ddr4mc_top,initDone raised at  356.00 ns 
+Time: 356 ns  Iteration: 10
+[500.00 ns] INFO: testbench asserted reset low.
+[1000.00 ns] INFO: testbench released reset.
+[1300.00 ns] INFO: entering DDR preload.
+[1300.00 ns] INFO: preload burst start addr=0x0000000000000000 beats=256
+[1300.05 ns] DDR RESP CLK edge ck_t=0 ck_c=1
+[1300.55 ns] DDR RESP CLK edge ck_t=1 ck_c=0
+[1301.05 ns] DDR RESP CLK edge ck_t=0 ck_c=1
+[1301.55 ns] DDR RESP CLK edge ck_t=1 ck_c=0
+[1302.05 ns] DDR RESP CLK edge ck_t=0 ck_c=1
+[1302.55 ns] DDR RESP CLK edge ck_t=1 ck_c=0
+[1306.00 ns] INFO: preload burst AW handshake addr=0x0000000000000000 len=256
+[1306.00 ns] AXI FMAP WR AW addr=0x0000000000000000 len=256 [preload]
+[1314.00 ns] INFO: preload burst W handshake addr=0x0000000000000000 beat=1/256
+[1322.00 ns] INFO: preload burst W handshake addr=0x0000000000000040 beat=2/256
+[1330.00 ns] INFO: preload burst W handshake addr=0x0000000000000080 beat=3/256
+[1338.00 ns] INFO: preload burst W handshake addr=0x00000000000000c0 beat=4/256
+[1396.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1396.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=00 ba=00 adr=0x00000
+[1397.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=00 ba=00 adr=0x00000
+[1397.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1400.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1400.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=01 ba=00 adr=0x00000
+[1401.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=01 ba=00 adr=0x00000
+[1401.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1408.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=0 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1408.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=0 cke=1 odt=0 bg=00 ba=00 adr=0x10008
+[1409.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=00 ba=00 adr=0x10008
+[1409.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1416.55 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0000
+[1417.05 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0000
+[1417.30 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0c06
+[1417.55 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0c06
+[1417.80 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0003
+[1418.05 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0003
+[1418.30 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0001
+[1418.55 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0001
+[3442.00 ns] AXI FMAP WR B resp=0 [preload] layer=255
+[3454.00 ns] AXI FMAP WR AW addr=0x0000000000004000 len=86 [preload]
+[4226.00 ns] AXI FMAP WR B resp=0 [preload] layer=255
+[4238.00 ns] AXI FMAP WR AW addr=0x0000000002000000 len=11 [preload]
+[4410.00 ns] AXI FMAP WR B resp=0 [preload] layer=255
+[4422.00 ns] AXI FMAP WR AW addr=0x0000000010000000 len=12 [preload]
+[4606.00 ns] AXI FMAP WR B resp=0 [preload] layer=255
+[4614.00 ns] INFO: DDR preload completed. files=9 bytes=23328 beats=365 fmap_base=0x10000000 weight_base=0x00000000
+[4614.00 ns] INFO: DDR responder monitor enabled.
+[4622.00 ns] INFO: start asserted after DDR preload and PHY/Responder boot window.
+[4626.00 ns] INFO: fmap load started for layer=1 src=0x10000000 bank=0 inputs=1
+[4634.00 ns] AXI FMAP RD AR addr=0x0000000010000000 len=12
+[4834.00 ns] AXI WGT  AR addr=0x0000000002000000 len=2
+[4994.00 ns] AXI WGT  AR addr=0x0000000002000080 len=1
+[5126.00 ns] AXI WGT  AR addr=0x00000000020000c0 len=1
+[5258.00 ns] AXI WGT  AR addr=0x0000000000000000 len=54
+[5666.00 ns] INFO: weight_reader done bank=0 quant=1 base=0x00000000 param=0x02000000 bias0=-24967 m0=558 n0=-20 w000=0 w001=4 w002=4
+[5670.00 ns] INFO: weight_tile snapshot nonzero_count=2738 first_row={0,4,4,9,5,5,3,8,9}
+[5686.00 ns] AXI WGT  AR addr=0x00000000020000c0 len=5
+[5854.00 ns] AXI WGT  AR addr=0x00000000020001c0 len=3
+[5942.00 ns] INFO: fmap store started for layer=1 dst=0x1012c000 bypass=0
+[5950.00 ns] AXI FMAP WR AW addr=0x000000001012c000 len=128          
+[5994.00 ns] AXI WGT  AR addr=0x0000000002000240 len=2
+[6130.00 ns] AXI WGT  AR addr=0x0000000000000d80 len=256
+[7334.00 ns] INFO: dumped first-layer RTL output to c:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim/first_layer_rtl_dump.txt
+[7334.00 ns] AXI FMAP WR B resp=0           layer=1
+[7346.00 ns] SCHED layer=1 parent=0 op=0 inputs=1 internal=0 src0=0x00000000 src1=0x00000000 src2=0x00000000 dst=0x0012c000 wgt=0x00000000
+[7350.00 ns] INFO: fmap load started for layer=2 src=0x1012c000 bank=1 inputs=1
+[7358.00 ns] AXI FMAP RD AR addr=0x000000001012c000 len=128
+[8806.00 ns] INFO: dumped loaded input tile to c:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim/second_layer_input_dump.txt (bank=1 channels=32)
+[8926.00 ns] AXI WGT  AR addr=0x0000000000004d80 len=32
+[9206.00 ns] INFO: weight_reader done bank=1 quant=1 base=0x00000d80 param=0x020000e0 bias0=136 m0=972 n0=-15 w000=0 w001=0 w002=0
+[9218.00 ns] INFO: layer2 conv_start weights={0,0,0,1,0,0,0,-1,0} bias0=136 m0=972 n0=-15 stride=2
+[9234.00 ns] AXI WGT  AR addr=0x0000000000003180 len=1
+[9310.00 ns] INFO: layer2 conv_valid x=0 y=0 out0=-216
+[9318.00 ns] INFO: layer2 conv_valid x=1 y=0 out0=-162
+[9326.00 ns] INFO: layer2 conv_valid x=2 y=0 out0=-162
+[9334.00 ns] INFO: layer2 conv_valid x=3 y=0 out0=-116
+[9342.00 ns] INFO: layer2 conv_valid x=4 y=0 out0=109
+[9350.00 ns] INFO: layer2 conv_valid x=5 y=0 out0=0
+[9358.00 ns] INFO: layer2 conv_valid x=6 y=0 out0=0
+[9358.00 ns] INFO: weight_reader done bank=0 quant=0 base=0x00003180 param=0x00000000 bias0=0 m0=0 n0=0 w000=0 w001=0 w002=0
+[9366.00 ns] INFO: layer2 conv_valid x=7 y=0 out0=0
+[10338.00 ns] INFO: fmap store started for layer=2 dst=0x1044c000 bypass=0
+[10346.00 ns] AXI FMAP WR AW addr=0x000000001044c000 len=256          
+[12482.00 ns] AXI FMAP WR B resp=0           layer=2
+[12494.00 ns] SCHED layer=2 parent=0 op=0 inputs=1 internal=0 src0=0x0012c000 src1=0x00000000 src2=0x00000000 dst=0x0044c000 wgt=0x00000d80
+[12498.00 ns] INFO: fmap load started for layer=3 src=0x1044c000 bank=0 inputs=1
+[12506.00 ns] AXI FMAP RD AR addr=0x000000001044c000 len=4
+[12522.00 ns] INFO: dumped second-layer RTL output to c:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim/second_layer_rtl_dump.txt
+[12522.00 ns] INFO: simulation completed. target_layer=2 done=0, wgt_reads=10, fmap_reads=3, fmap_writes=2, fmap_write_resps=2, ddr_ck_edges=22444, ddr_cmd_events=5152, ddr_data_events=15753
+[12522.00 ns] INFO: layer2 conv_valid_count=64
+trace_performance.txt has been created for both NA and DC!
+trace_performance.txt has been created for both NA and DC!
+trace_performance.txt has been created for both NA and DC!
+trace_performance.txt has been created for both NA and DC!
+ADEC checks are passing!
+$finish called at time : 12522 ns : File "c:/Users/LOCC/Desktop/yolov5/fpga/tb_vck190_yolov5.sv" Line 977
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:01:24 . Memory (MB): peak = 252.730 ; gain = 17.242
+## exit
+INFO: xsimkernel Simulation Memory Usage: 81664 KB (Peak: 81664 KB), Simulation CPU Usage: 80702 ms
+INFO: [Common 17-206] Exiting xsim at Wed Apr  1 16:28:14 2026...

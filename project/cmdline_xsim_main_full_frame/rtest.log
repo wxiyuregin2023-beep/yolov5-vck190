@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# xsim v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Thu Apr  2 22:53:18 2026
+# Process ID: 46536
+# Current directory: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim_main_full_frame
+# Command line: xsim.exe -log rtest.log -mode tcl -source {xsim.dir/tb_vck190_yolov5_cmdline/xsim_script.tcl}
+# Log file: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim_main_full_frame/rtest.log
+# Journal file: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim_main_full_frame\xsim.jou
+# Running On: DESKTOP-ISTDRED, OS: Windows, CPU Frequency: 3110 MHz, CPU Physical cores: 12, Host memory: 16892 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_vck190_yolov5_cmdline/xsim_script.tcl
+# xsim {tb_vck190_yolov5_cmdline} -autoloadwcfg -runall -onfinish quit
+Time resolution is 1 ps
+run -all
+File : nocattrs.dat Opened Successfully for IP bd_b846_MC0_ddrc_0
+S80 is ACTIVE
+Updating  bd_b846_S00_AXI_nmu_0 and nocattrs.dat
+Updating  bd_b846_S01_AXI_nmu_0 and nocattrs.dat
+Updating  bd_b846_S02_AXI_nmu_0 and nocattrs.dat
+Info: tb_vck190_yolov5.dut.vck190_yolov5_top_i.u_noc_ddr_bd.vck190_noc_ddr_bd_i.axi_noc_0.inst.MC0_ddrc.inst.noc_ddr4_phy.inst.u_ddr4mc_top,initDone raised at  356.00 ns 
+Time: 356 ns  Iteration: 10
+[500.00 ns] INFO: testbench asserted reset low.

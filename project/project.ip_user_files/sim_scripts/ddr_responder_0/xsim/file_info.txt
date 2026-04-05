@@ -1,0 +1,4 @@
+ddr_model.sv,systemverilog,xil_defaultlib,../../../../project.gen/sources_1/ip/ddr_responder_0/hdl/model/ddr_model.sv,incdir="$ref_dir/../../../../project.gen/sources_1/ip/ddr_responder_0/hdl"incdir="../../../../project.gen/sources_1/ip/ddr_responder_0/hdl"
+ddr_model_wrapper.sv,systemverilog,xil_defaultlib,../../../../project.gen/sources_1/ip/ddr_responder_0/hdl/model/ddr_model_wrapper.sv,incdir="$ref_dir/../../../../project.gen/sources_1/ip/ddr_responder_0/hdl"incdir="../../../../project.gen/sources_1/ip/ddr_responder_0/hdl"
+ddr_responder_0.sv,systemverilog,xil_defaultlib,../../../../project.gen/sources_1/ip/ddr_responder_0/hdl/ddr_responder_0.sv,incdir="$ref_dir/../../../../project.gen/sources_1/ip/ddr_responder_0/hdl"incdir="../../../../project.gen/sources_1/ip/ddr_responder_0/hdl"
+glbl.v,Verilog,xil_defaultlib,glbl.v

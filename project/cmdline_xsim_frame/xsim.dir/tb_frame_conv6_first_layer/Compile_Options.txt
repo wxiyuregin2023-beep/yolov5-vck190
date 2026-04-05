@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" --snapshot "tb_frame_conv6_first_layer" "xil_defaultlib.tb_frame_conv6_first_layer" "xil_defaultlib.glbl" -log "elaborate.log" 

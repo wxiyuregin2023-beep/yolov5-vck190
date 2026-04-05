@@ -1,0 +1,55 @@
+Time resolution is 1 ps
+File : nocattrs.dat Opened Successfully for IP bd_b846_MC0_ddrc_0
+S80 is ACTIVE
+Updating  bd_b846_S00_AXI_nmu_0 and nocattrs.dat
+Updating  bd_b846_S01_AXI_nmu_0 and nocattrs.dat
+Updating  bd_b846_S02_AXI_nmu_0 and nocattrs.dat
+Info: tb_vck190_yolov5.dut.vck190_yolov5_top_i.u_noc_ddr_bd.vck190_noc_ddr_bd_i.axi_noc_0.inst.MC0_ddrc.inst.noc_ddr4_phy.inst.u_ddr4mc_top,initDone raised at  356.00 ns 
+Time: 356 ns  Iteration: 10
+[500.00 ns] INFO: testbench asserted reset low.
+[1000.00 ns] INFO: testbench released reset.
+[1300.00 ns] INFO: entering DDR preload.
+[1300.00 ns] INFO: preload burst start addr=0x0000000000000000 beats=54
+[1300.05 ns] DDR RESP CLK edge ck_t=0 ck_c=1
+[1300.55 ns] DDR RESP CLK edge ck_t=1 ck_c=0
+[1301.05 ns] DDR RESP CLK edge ck_t=0 ck_c=1
+[1301.55 ns] DDR RESP CLK edge ck_t=1 ck_c=0
+[1302.05 ns] DDR RESP CLK edge ck_t=0 ck_c=1
+[1302.55 ns] DDR RESP CLK edge ck_t=1 ck_c=0
+[1306.00 ns] INFO: preload burst AW handshake addr=0x0000000000000000 len=54
+[1306.00 ns] AXI FMAP WR AW addr=0x0000000000000000 len=54 [preload]
+[1314.00 ns] INFO: preload burst W handshake addr=0x0000000000000000 beat=1/54
+[1322.00 ns] INFO: preload burst W handshake addr=0x0000000000000040 beat=2/54
+[1330.00 ns] INFO: preload burst W handshake addr=0x0000000000000080 beat=3/54
+[1338.00 ns] INFO: preload burst W handshake addr=0x00000000000000c0 beat=4/54
+[1396.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1396.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=00 ba=00 adr=0x00000
+[1397.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=00 ba=00 adr=0x00000
+[1397.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1400.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1400.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=01 ba=00 adr=0x00000
+[1401.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=01 ba=00 adr=0x00000
+[1401.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1408.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=0 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1408.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=0 cke=1 odt=0 bg=00 ba=00 adr=0x10008
+[1409.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=00 ba=00 adr=0x10008
+[1409.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1416.55 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0000
+[1417.05 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0000
+[1417.30 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0c06
+[1417.55 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0c06
+[1417.80 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0003
+[1418.05 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0003
+[1418.30 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0001
+[1418.55 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0001
+Error: tb_vck190_yolov5.dut.vck190_yolov5_top_i.u_noc_ddr_bd.vck190_noc_ddr_bd_i.axi_noc_0.inst.MC0_ddrc.inst.noc_ddr4_phy.inst.u_ddr4mc_top.ddrmc_na_u.I_DDRMC_NA_NSU_0.I_INGRESS_FIFO_BEW, FiFo size inside ASYNC FIFO is not empty at the end of simulation, size =1 
+Time: 19933297 ps  Iteration: 0
+trace_performance.txt has been created for both NA and DC!
+trace_performance.txt has been created for both NA and DC!
+trace_performance.txt has been created for both NA and DC!
+trace_performance.txt has been created for both NA and DC!
+Error: tb_vck190_yolov5.dut.vck190_yolov5_top_i.u_noc_ddr_bd.vck190_noc_ddr_bd_i.axi_noc_0.inst.MC0_ddrc.inst.noc_ddr4_phy.inst.u_ddr4mc_top.ddrmc_na_u.CMDSYNC_CH0_U.CMD_ASYNC_FIFO_NA2DC, FiFo size inside ASYNC FIFO is not empty at the end of simulation, size =1 
+Time: 19933297 ps  Iteration: 0
+Error: the number of pushes didnt match push_count=       2195,push_count_ff=       2194
+ADEC checks are passing!
+INFO: xsimkernel Simulation Memory Usage: 106228 KB (Peak: 106228 KB), Simulation CPU Usage: 107156 ms

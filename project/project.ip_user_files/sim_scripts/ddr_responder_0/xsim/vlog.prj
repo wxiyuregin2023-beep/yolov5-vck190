@@ -1,0 +1,8 @@
+sv xil_defaultlib --include "../../../../project.gen/sources_1/ip/ddr_responder_0/hdl" \
+"../../../../project.gen/sources_1/ip/ddr_responder_0/hdl/model/ddr_model.sv" \
+"../../../../project.gen/sources_1/ip/ddr_responder_0/hdl/model/ddr_model_wrapper.sv" \
+"../../../../project.gen/sources_1/ip/ddr_responder_0/hdl/ddr_responder_0.sv" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

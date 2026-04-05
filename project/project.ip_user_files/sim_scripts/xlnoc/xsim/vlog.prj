@@ -1,0 +1,24 @@
+verilog xil_defaultlib --include "../../../../project.gen/sim_1/bd/xlnoc/ipshared/cc08/hdl/bfm" \
+"../../../bd/xlnoc/sim/xlnoc.v" \
+
+sv xil_defaultlib --include "../../../../project.gen/sim_1/bd/xlnoc/ipshared/cc08/hdl/bfm" \
+"../../../bd/xlnoc/ip/xlnoc_nps_0_0/hdl/bfm/xlnoc_nps_0_0_top.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_0_0/hdl/bfm/xlnoc_nps_0_0.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_1_0/hdl/bfm/xlnoc_nps_1_0_top.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_1_0/hdl/bfm/xlnoc_nps_1_0.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_2_0/hdl/bfm/xlnoc_nps_2_0_top.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_2_0/hdl/bfm/xlnoc_nps_2_0.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_3_0/hdl/bfm/xlnoc_nps_3_0_top.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_3_0/hdl/bfm/xlnoc_nps_3_0.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_4_0/hdl/bfm/xlnoc_nps_4_0_top.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_4_0/hdl/bfm/xlnoc_nps_4_0.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_5_0/hdl/bfm/xlnoc_nps_5_0_top.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_5_0/hdl/bfm/xlnoc_nps_5_0.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_6_0/hdl/bfm/xlnoc_nps_6_0_top.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_6_0/hdl/bfm/xlnoc_nps_6_0.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_7_0/hdl/bfm/xlnoc_nps_7_0_top.sv" \
+"../../../bd/xlnoc/ip/xlnoc_nps_7_0/hdl/bfm/xlnoc_nps_7_0.sv" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

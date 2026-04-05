@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_vck190_yolov5_cmdline/xsimk.exe -simmode gui -wdb tb_vck190_yolov5_cmdline.wdb -simrunnum 0 -socket 2155
+Design successfully loaded
+Design Loading Memory Usage: 25520 KB (Peak: 25520 KB)
+Design Loading CPU Usage: 93 ms

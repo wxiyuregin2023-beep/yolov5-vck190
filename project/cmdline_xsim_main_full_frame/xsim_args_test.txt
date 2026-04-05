@@ -1,0 +1,5 @@
+tb_vck190_yolov5_cmdline
+-tclbatch run_200us.tcl
+-onfinish quit
+-log direct_file_test.log
+

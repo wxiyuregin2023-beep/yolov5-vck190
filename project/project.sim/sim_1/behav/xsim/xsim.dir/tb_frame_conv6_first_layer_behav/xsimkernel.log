@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_frame_conv6_first_layer_behav/xsimk.exe -simmode gui -wdb tb_frame_conv6_first_layer_behav.wdb -simrunnum 0 -socket 5849
+Design successfully loaded
+Design Loading Memory Usage: 18788 KB (Peak: 18788 KB)
+Design Loading CPU Usage: 62 ms
+Simulation completed
+Simulation Memory Usage: 47856 KB (Peak: 47856 KB)
+Simulation CPU Usage: 4874 ms

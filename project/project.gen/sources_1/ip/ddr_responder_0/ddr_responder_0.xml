@@ -1,0 +1,3183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spirit:component xmlns:xilinx="http://www.xilinx.com" xmlns:spirit="http://www.spiritconsortium.org/XMLSchema/SPIRIT/1685-2009" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <spirit:vendor>xilinx.com</spirit:vendor>
+  <spirit:library>customized_ip</spirit:library>
+  <spirit:name>ddr_responder_0</spirit:name>
+  <spirit:version>1.0</spirit:version>
+  <spirit:busInterfaces>
+    <spirit:busInterface>
+      <spirit:name>CH0_IN_DDR4</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="ddr4" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="ddr4_rtl" spirit:version="1.0"/>
+      <spirit:slave/>
+      <spirit:connectionRequired>true</spirit:connectionRequired>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>ACT_N</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_act_n</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>ADR</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_adr</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>ALERT_N</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_alert_n</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>BA</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_ba</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>BG</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_bg</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>C_ID</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_c</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CK_C</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_ck_c</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CK_T</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_ck_t</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CKE</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_cke</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CS_N</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_cs_n</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DM_N</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_dm_dbi_n</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQ</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_dq</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQS_C</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_dqs_c</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQS_T</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_dqs_t</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>ODT</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_odt</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>PAR</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_parity</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>RESET_N</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_reset_n</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+      <spirit:parameters>
+        <spirit:parameter>
+          <spirit:name>CAN_DEBUG</spirit:name>
+          <spirit:value spirit:format="bool" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.CAN_DEBUG">false</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>TIMEPERIOD_PS</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.TIMEPERIOD_PS">1250</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>MEMORY_TYPE</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.MEMORY_TYPE">COMPONENTS</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>MEMORY_PART</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.MEMORY_PART"/>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>DATA_WIDTH</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.DATA_WIDTH">8</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>CS_ENABLED</spirit:name>
+          <spirit:value spirit:format="bool" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.CS_ENABLED">true</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>DATA_MASK_ENABLED</spirit:name>
+          <spirit:value spirit:format="bool" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.DATA_MASK_ENABLED">true</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>SLOT</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.SLOT">Single</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>CUSTOM_PARTS</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.CUSTOM_PARTS"/>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>MEM_ADDR_MAP</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.MEM_ADDR_MAP">ROW_COLUMN_BANK</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>BURST_LENGTH</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.BURST_LENGTH">8</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>AXI_ARBITRATION_SCHEME</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.AXI_ARBITRATION_SCHEME">TDM</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>CAS_LATENCY</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.CAS_LATENCY">11</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>CAS_WRITE_LATENCY</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_DDR4.CAS_WRITE_LATENCY">11</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+      </spirit:parameters>
+      <spirit:vendorExtensions>
+        <xilinx:busInterfaceInfo>
+          <xilinx:enablement>
+            <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="BUSIF_ENABLEMENT.CH0_IN_DDR4" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+          </xilinx:enablement>
+        </xilinx:busInterfaceInfo>
+      </spirit:vendorExtensions>
+    </spirit:busInterface>
+    <spirit:busInterface>
+      <spirit:name>CH0_DDR4</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="ddr4" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="ddr4_rtl" spirit:version="1.0"/>
+      <spirit:master/>
+      <spirit:connectionRequired>true</spirit:connectionRequired>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>ACT_N</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_act_n</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>ADR</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_adr</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>ALERT_N</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_alert_n</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>BA</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_ba</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>BG</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_bg</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>C_ID</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_c</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CK_C</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_ck_c</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CK_T</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_ck_t</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CKE</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_cke</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CS_N</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_cs_n</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DM_N</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_dm_dbi_n</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQ</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_dq</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQS_C</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_dqs_c</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQS_T</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_dqs_t</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>ODT</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_odt</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>PAR</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_parity</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>RESET_N</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ddr4_out_reset_n</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+      <spirit:parameters>
+        <spirit:parameter>
+          <spirit:name>CAN_DEBUG</spirit:name>
+          <spirit:value spirit:format="bool" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.CAN_DEBUG">false</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>TIMEPERIOD_PS</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.TIMEPERIOD_PS">1250</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>MEMORY_TYPE</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.MEMORY_TYPE">COMPONENTS</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>MEMORY_PART</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.MEMORY_PART"/>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>DATA_WIDTH</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.DATA_WIDTH">8</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>CS_ENABLED</spirit:name>
+          <spirit:value spirit:format="bool" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.CS_ENABLED">true</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>DATA_MASK_ENABLED</spirit:name>
+          <spirit:value spirit:format="bool" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.DATA_MASK_ENABLED">true</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>SLOT</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.SLOT">Single</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>CUSTOM_PARTS</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.CUSTOM_PARTS"/>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>MEM_ADDR_MAP</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.MEM_ADDR_MAP">ROW_COLUMN_BANK</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>BURST_LENGTH</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.BURST_LENGTH">8</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>AXI_ARBITRATION_SCHEME</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.AXI_ARBITRATION_SCHEME">TDM</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>CAS_LATENCY</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.CAS_LATENCY">11</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>CAS_WRITE_LATENCY</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_DDR4.CAS_WRITE_LATENCY">11</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+      </spirit:parameters>
+      <spirit:vendorExtensions>
+        <xilinx:busInterfaceInfo>
+          <xilinx:enablement>
+            <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="BUSIF_ENABLEMENT.CH0_DDR4" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+          </xilinx:enablement>
+        </xilinx:busInterfaceInfo>
+      </spirit:vendorExtensions>
+    </spirit:busInterface>
+    <spirit:busInterface>
+      <spirit:name>CH0_IN_LPDDR4</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="lpddr4" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="lpddr4_rtl" spirit:version="1.0"/>
+      <spirit:slave/>
+      <spirit:connectionRequired>true</spirit:connectionRequired>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CA_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_ca_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CA_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_ca_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CK_C_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_ck_c_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CK_C_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_ck_c_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CK_T_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_ck_t_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CK_T_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_ck_t_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CKE_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_cke_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CKE_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_cke_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CS_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_cs_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CS_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_cs_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DMI_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_dmi_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DMI_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_dmi_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQ_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_dq_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQ_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_dq_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQS_C_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_dqs_c_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQS_C_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_dqs_c_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQS_T_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_dqs_t_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQS_T_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_dqs_t_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>RESET_N</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_reset_n</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+      <spirit:parameters>
+        <spirit:parameter>
+          <spirit:name>CAN_DEBUG</spirit:name>
+          <spirit:value spirit:format="bool" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_IN_LPDDR4.CAN_DEBUG">false</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+      </spirit:parameters>
+      <spirit:vendorExtensions>
+        <xilinx:busInterfaceInfo>
+          <xilinx:enablement>
+            <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="BUSIF_ENABLEMENT.CH0_IN_LPDDR4" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot; )">false</xilinx:isEnabled>
+          </xilinx:enablement>
+        </xilinx:busInterfaceInfo>
+      </spirit:vendorExtensions>
+    </spirit:busInterface>
+    <spirit:busInterface>
+      <spirit:name>CH0_LPDDR4</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="lpddr4" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="lpddr4_rtl" spirit:version="1.0"/>
+      <spirit:master/>
+      <spirit:connectionRequired>true</spirit:connectionRequired>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CA_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_ca_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CA_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_ca_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CK_C_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_ck_c_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CK_C_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_ck_c_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CK_T_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_ck_t_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CK_T_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_ck_t_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CKE_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_cke_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CKE_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_cke_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CS_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_cs_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CS_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_cs_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DMI_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_dmi_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DMI_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_dmi_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQ_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_dq_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQ_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_dq_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQS_C_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_dqs_c_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQS_C_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_dqs_c_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQS_T_A</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_dqs_t_a</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DQS_T_B</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_dqs_t_b</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>RESET_N</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>lpddr4_out_reset_n</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+      <spirit:parameters>
+        <spirit:parameter>
+          <spirit:name>CAN_DEBUG</spirit:name>
+          <spirit:value spirit:format="bool" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.CH0_LPDDR4.CAN_DEBUG">false</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+      </spirit:parameters>
+      <spirit:vendorExtensions>
+        <xilinx:busInterfaceInfo>
+          <xilinx:enablement>
+            <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="BUSIF_ENABLEMENT.CH0_LPDDR4" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot; )">false</xilinx:isEnabled>
+          </xilinx:enablement>
+        </xilinx:busInterfaceInfo>
+      </spirit:vendorExtensions>
+    </spirit:busInterface>
+  </spirit:busInterfaces>
+  <spirit:model>
+    <spirit:views>
+      <spirit:view>
+        <spirit:name>xilinx_veriloginstantiationtemplate</spirit:name>
+        <spirit:displayName>Verilog Instantiation Template</spirit:displayName>
+        <spirit:envIdentifier>verilogSource:vivado.xilinx.com:synthesis.template</spirit:envIdentifier>
+        <spirit:language>verilog</spirit:language>
+        <spirit:fileSetRef>
+          <spirit:localName>xilinx_veriloginstantiationtemplate_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>GENtimestamp</spirit:name>
+            <spirit:value>Thu Mar 26 07:44:50 UTC 2026</spirit:value>
+          </spirit:parameter>
+          <spirit:parameter>
+            <spirit:name>outputProductCRC</spirit:name>
+            <spirit:value>9:fd57271b</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:view>
+      <spirit:view>
+        <spirit:name>xilinx_verilogsynthesiswrapper</spirit:name>
+        <spirit:displayName>Verilog Synthesis Wrapper</spirit:displayName>
+        <spirit:envIdentifier>verilogSource:vivado.xilinx.com:synthesis.wrapper</spirit:envIdentifier>
+        <spirit:language>verilog</spirit:language>
+        <spirit:modelName>ddr_responder_0</spirit:modelName>
+        <spirit:fileSetRef>
+          <spirit:localName>xilinx_verilogsynthesiswrapper_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>GENtimestamp</spirit:name>
+            <spirit:value>Thu Mar 26 07:44:53 UTC 2026</spirit:value>
+          </spirit:parameter>
+          <spirit:parameter>
+            <spirit:name>outputProductCRC</spirit:name>
+            <spirit:value>9:fd57271b</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:view>
+      <spirit:view>
+        <spirit:name>xilinx_verilogbehavioralsimulation</spirit:name>
+        <spirit:displayName>Verilog Simulation</spirit:displayName>
+        <spirit:envIdentifier>verilogSource:vivado.xilinx.com:simulation</spirit:envIdentifier>
+        <spirit:language>verilog</spirit:language>
+        <spirit:modelName>ddr_responder_v1_0_5</spirit:modelName>
+        <spirit:fileSetRef>
+          <spirit:localName>xilinx_verilogbehavioralsimulation_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>GENtimestamp</spirit:name>
+            <spirit:value>Thu Mar 26 07:44:54 UTC 2026</spirit:value>
+          </spirit:parameter>
+          <spirit:parameter>
+            <spirit:name>outputProductCRC</spirit:name>
+            <spirit:value>9:a62712e7</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:view>
+      <spirit:view>
+        <spirit:name>xilinx_verilogsimulationwrapper</spirit:name>
+        <spirit:displayName>Verilog Simulation Wrapper</spirit:displayName>
+        <spirit:envIdentifier>verilogSource:vivado.xilinx.com:simulation.wrapper</spirit:envIdentifier>
+        <spirit:language>verilog</spirit:language>
+        <spirit:modelName>ddr_responder_0</spirit:modelName>
+        <spirit:fileSetRef>
+          <spirit:localName>xilinx_verilogsimulationwrapper_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>GENtimestamp</spirit:name>
+            <spirit:value>Thu Mar 26 07:44:53 UTC 2026</spirit:value>
+          </spirit:parameter>
+          <spirit:parameter>
+            <spirit:name>outputProductCRC</spirit:name>
+            <spirit:value>9:a62712e7</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:view>
+      <spirit:view>
+        <spirit:name>xilinx_versioninformation</spirit:name>
+        <spirit:displayName>Version Information</spirit:displayName>
+        <spirit:envIdentifier>:vivado.xilinx.com:docs.versioninfo</spirit:envIdentifier>
+        <spirit:fileSetRef>
+          <spirit:localName>xilinx_versioninformation_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>GENtimestamp</spirit:name>
+            <spirit:value>Thu Mar 26 07:44:54 UTC 2026</spirit:value>
+          </spirit:parameter>
+          <spirit:parameter>
+            <spirit:name>outputProductCRC</spirit:name>
+            <spirit:value>9:fd57271b</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:view>
+    </spirit:views>
+    <spirit:ports>
+      <spirit:port>
+        <spirit:name>ddr4_adr</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_ADDR_WIDTH&apos;))-1">16</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_adr" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_ba</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_BA_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_ba" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_bg</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_BG_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_bg" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_cke</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_CKE_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_cke" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_ck_t</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_CK_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_ck_t" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_ck_c</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_CK_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_ck_c" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_cs_n</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_CS_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_cs_n" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_c</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LR_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_c" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.MC_STACKHEIGHT&apos;)) > 1 &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_dm_dbi_n</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_DM_WIDTH&apos;))-1">7</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_dm_dbi_n" xilinx:dependency="( (spirit:decode(id(&apos;PARAM_VALUE.MC_WRITE_DM_DBI&apos;)) != &quot;NONE&quot; || spirit:decode(id(&apos;PARAM_VALUE.MC_READ_DBI&apos;)) = true) &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_dq</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_DQ_WIDTH&apos;))-1">63</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_dq" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_dqs_c</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_DQS_WIDTH&apos;))-1">7</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_dqs_c" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_dqs_t</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_DQS_WIDTH&apos;))-1">7</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_dqs_t" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_odt</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_ODT_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_odt" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_parity</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_parity" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; &amp;&amp; ( spirit:decode(id(&apos;PARAM_VALUE.MC_PARITY&apos;)) = true ||  spirit:decode(id(&apos;PARAM_VALUE.MC_MEMORY_DEVICETYPE&apos;)) = &quot;RDIMMs&quot;  ||  spirit:decode(id(&apos;PARAM_VALUE.MC_MEMORY_DEVICETYPE&apos;)) = &quot;LRDIMMs&quot;))">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_reset_n</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_reset_n" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_alert_n</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_alert_n" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; &amp;&amp; ( spirit:decode(id(&apos;PARAM_VALUE.MC_PARITY&apos;)) = true ||  spirit:decode(id(&apos;PARAM_VALUE.MC_MEMORY_DEVICETYPE&apos;)) = &quot;RDIMMs&quot;  ||  spirit:decode(id(&apos;PARAM_VALUE.MC_MEMORY_DEVICETYPE&apos;)) = &quot;LRDIMMs&quot;))">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_act_n</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_act_n" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_dq_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DQ_A_WIDTH&apos;))-1">15</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_dq_a" xilinx:dependency="( ( (spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; ( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_dqs_t_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DQS_A_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_dqs_t_a" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_dqs_c_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DQS_A_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_dqs_c_a" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_ca_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CA_A_WIDTH&apos;))-1">5</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_ca_a" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_cs_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CS_A_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_cs_a" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_ck_t_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CKT_A_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_ck_t_a" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_ck_c_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CKT_A_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_ck_c_a" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_cke_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CKE_A_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_cke_a" xilinx:dependency="( ((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_dmi_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DMI_A_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_dmi_a" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp;  ( spirit:decode(id(&apos;PARAM_VALUE.MC_WRITE_DM_DBI&apos;)) != &quot;NONE&quot; || spirit:decode(id(&apos;PARAM_VALUE.MC_READ_DBI&apos;)) = true) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_dq_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DQ_B_WIDTH&apos;))-1">15</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_dq_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_dqs_t_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DQS_B_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_dqs_t_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_dqs_c_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DQS_B_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_dqs_c_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_ca_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CA_B_WIDTH&apos;))-1">5</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_ca_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_PIN_EFFICIENT&apos;)) = false) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_cs_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CS_B_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_cs_b" xilinx:dependency="( ( (spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_PIN_EFFICIENT&apos;)) = false) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_ck_t_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CKT_B_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_ck_t_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_PIN_EFFICIENT&apos;)) = false) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_ck_c_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CKT_B_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_ck_c_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_PIN_EFFICIENT&apos;)) = false) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_cke_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CKE_B_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_cke_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_PIN_EFFICIENT&apos;)) = false) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_dmi_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DMI_B_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_dmi_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp; ( spirit:decode(id(&apos;PARAM_VALUE.MC_WRITE_DM_DBI&apos;)) != &quot;NONE&quot; || spirit:decode(id(&apos;PARAM_VALUE.MC_READ_DBI&apos;)) = true) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_reset_n</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_RESETN_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_reset_n" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot; )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_adr</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_ADDR_WIDTH&apos;))-1">16</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_adr" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_ba</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_BA_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_ba" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_bg</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_BG_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_bg" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_cke</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_CKE_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_cke" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_ck_t</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_CK_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_ck_t" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_ck_c</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_CK_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_ck_c" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_cs_n</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_CS_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_cs_n" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_c</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LR_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_c" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.MC_STACKHEIGHT&apos;)) > 1 &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_dm_dbi_n</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_DM_WIDTH&apos;))-1">7</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_dm_dbi_n" xilinx:dependency="( (spirit:decode(id(&apos;PARAM_VALUE.MC_WRITE_DM_DBI&apos;)) != &quot;NONE&quot; || spirit:decode(id(&apos;PARAM_VALUE.MC_READ_DBI&apos;)) = true) &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_dq</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_DQ_WIDTH&apos;))-1">63</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_dq" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_dqs_c</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_DQS_WIDTH&apos;))-1">7</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_dqs_c" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_dqs_t</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_DQS_WIDTH&apos;))-1">7</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_dqs_t" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_odt</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_ODT_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_odt" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_parity</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_parity" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; &amp;&amp; ( spirit:decode(id(&apos;PARAM_VALUE.MC_PARITY&apos;)) = true ||  spirit:decode(id(&apos;PARAM_VALUE.MC_MEMORY_DEVICETYPE&apos;)) = &quot;RDIMMs&quot;  ||  spirit:decode(id(&apos;PARAM_VALUE.MC_MEMORY_DEVICETYPE&apos;)) = &quot;LRDIMMs&quot;))">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_reset_n</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_reset_n" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_alert_n</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_alert_n" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; &amp;&amp; ( spirit:decode(id(&apos;PARAM_VALUE.MC_PARITY&apos;)) = true ||  spirit:decode(id(&apos;PARAM_VALUE.MC_MEMORY_DEVICETYPE&apos;)) = &quot;RDIMMs&quot;  ||  spirit:decode(id(&apos;PARAM_VALUE.MC_MEMORY_DEVICETYPE&apos;)) = &quot;LRDIMMs&quot;))">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ddr4_out_act_n</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.ddr4_out_act_n" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;DDR4_SDRAM&quot; )">true</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_dq_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DQ_A_WIDTH&apos;))-1">15</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_dq_a" xilinx:dependency="(  ((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_dqs_t_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DQS_A_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_dqs_t_a" xilinx:dependency="( ( (spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_dqs_c_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DQS_A_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_dqs_c_a" xilinx:dependency="( ( (spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_ca_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CA_A_WIDTH&apos;))-1">5</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_ca_a" xilinx:dependency="( ( (spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_cs_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CS_A_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_cs_a" xilinx:dependency="( ( (spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; ( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_ck_t_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CKT_A_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_ck_t_a" xilinx:dependency="( ( (spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_ck_c_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CKT_A_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_ck_c_a" xilinx:dependency="( ( (spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_cke_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CKE_A_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_cke_a" xilinx:dependency="( (  (spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_dmi_a</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DMI_A_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_dmi_a" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp;  ( spirit:decode(id(&apos;PARAM_VALUE.MC_WRITE_DM_DBI&apos;)) != &quot;NONE&quot; || spirit:decode(id(&apos;PARAM_VALUE.MC_READ_DBI&apos;)) = true) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_dq_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DQ_B_WIDTH&apos;))-1">15</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_dq_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_dqs_t_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DQS_B_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_dqs_t_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_dqs_c_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DQS_B_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_dqs_c_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_ca_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CA_B_WIDTH&apos;))-1">5</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_ca_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_PIN_EFFICIENT&apos;)) = false) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_cs_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CS_B_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_cs_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_PIN_EFFICIENT&apos;)) = false) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_ck_t_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CKT_B_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_ck_t_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_PIN_EFFICIENT&apos;)) = false))">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_ck_c_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CKT_B_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_ck_c_b" xilinx:dependency="(((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_PIN_EFFICIENT&apos;)) = false) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_cke_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_CKE_B_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_cke_b" xilinx:dependency="( ((spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp;  (spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_PIN_EFFICIENT&apos;)) = false) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_dmi_b</spirit:name>
+        <spirit:wire>
+          <spirit:direction>inout</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_DMI_B_WIDTH&apos;))-1">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_dmi_b" xilinx:dependency="( ( (spirit:decode(id(&apos;PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE&apos;)) = true &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH0_LPDDR4&quot; ) || (spirit:decode(id(&apos;PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE&apos;)) = true  &amp;&amp; spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_INTF&apos;)) = &quot;CH1_LPDDR4&quot; )) &amp;&amp; (spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot;) &amp;&amp; ( spirit:decode(id(&apos;PARAM_VALUE.MC_WRITE_DM_DBI&apos;)) != &quot;NONE&quot; || spirit:decode(id(&apos;PARAM_VALUE.MC_READ_DBI&apos;)) = true) )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>lpddr4_out_reset_n</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="spirit:decode(id(&apos;PARAM_VALUE.MC_LP4_RESETN_WIDTH&apos;))-1">0</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+          <spirit:driver>
+            <spirit:defaultValue spirit:format="long">0</spirit:defaultValue>
+          </spirit:driver>
+        </spirit:wire>
+        <spirit:vendorExtensions>
+          <xilinx:portInfo>
+            <xilinx:enablement>
+              <xilinx:isEnabled xilinx:resolve="dependent" xilinx:id="PORT_ENABLEMENT.lpddr4_out_reset_n" xilinx:dependency="( spirit:decode(id(&apos;PARAM_VALUE.CONTROLLERTYPE&apos;)) = &quot;LPDDR4_SDRAM&quot; )">false</xilinx:isEnabled>
+            </xilinx:enablement>
+          </xilinx:portInfo>
+        </spirit:vendorExtensions>
+      </spirit:port>
+    </spirit:ports>
+  </spirit:model>
+  <spirit:choices>
+    <spirit:choice>
+      <spirit:name>choice_list_062d4409</spirit:name>
+      <spirit:enumeration>DDR4</spirit:enumeration>
+      <spirit:enumeration>LPDDR4</spirit:enumeration>
+    </spirit:choice>
+    <spirit:choice>
+      <spirit:name>choice_list_09ec3310</spirit:name>
+      <spirit:enumeration>Single</spirit:enumeration>
+      <spirit:enumeration>Dual</spirit:enumeration>
+    </spirit:choice>
+    <spirit:choice>
+      <spirit:name>choice_list_34c5244e</spirit:name>
+      <spirit:enumeration>Components</spirit:enumeration>
+      <spirit:enumeration>UDIMMs</spirit:enumeration>
+      <spirit:enumeration>SODIMMs</spirit:enumeration>
+      <spirit:enumeration>RDIMMs</spirit:enumeration>
+      <spirit:enumeration>LRDIMMs</spirit:enumeration>
+    </spirit:choice>
+    <spirit:choice>
+      <spirit:name>choice_list_7a7dde49</spirit:name>
+      <spirit:enumeration>true</spirit:enumeration>
+      <spirit:enumeration>false</spirit:enumeration>
+    </spirit:choice>
+    <spirit:choice>
+      <spirit:name>choice_list_8bfe59d8</spirit:name>
+      <spirit:enumeration>DDR4_SDRAM</spirit:enumeration>
+      <spirit:enumeration>LPDDR4_SDRAM</spirit:enumeration>
+    </spirit:choice>
+    <spirit:choice>
+      <spirit:name>choice_list_da58cfab</spirit:name>
+      <spirit:enumeration>DM_NO_DBI</spirit:enumeration>
+      <spirit:enumeration>NO_DM_DBI</spirit:enumeration>
+      <spirit:enumeration>NO_DM_AC_DBI</spirit:enumeration>
+      <spirit:enumeration>NO_DM_DC_DBI</spirit:enumeration>
+      <spirit:enumeration>NONE</spirit:enumeration>
+      <spirit:enumeration>DM_DC_DBI</spirit:enumeration>
+    </spirit:choice>
+    <spirit:choice>
+      <spirit:name>choice_list_e42ba42f</spirit:name>
+      <spirit:enumeration>false</spirit:enumeration>
+      <spirit:enumeration>true</spirit:enumeration>
+    </spirit:choice>
+    <spirit:choice>
+      <spirit:name>choice_list_f2f56aa3</spirit:name>
+      <spirit:enumeration>XILINX_MODEL</spirit:enumeration>
+      <spirit:enumeration>MICRON_MODEL</spirit:enumeration>
+    </spirit:choice>
+    <spirit:choice>
+      <spirit:name>choice_pairs_71c3c041</spirit:name>
+      <spirit:enumeration spirit:text="Standard (-25 to +85C)">STANDARD</spirit:enumeration>
+      <spirit:enumeration spirit:text="High (+85 to +125C)">HIGH</spirit:enumeration>
+    </spirit:choice>
+  </spirit:choices>
+  <spirit:fileSets>
+    <spirit:fileSet>
+      <spirit:name>xilinx_veriloginstantiationtemplate_view_fileset</spirit:name>
+      <spirit:file>
+        <spirit:name>ddr_responder_0.vho</spirit:name>
+        <spirit:userFileType>vhdlTemplate</spirit:userFileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>ddr_responder_0.veo</spirit:name>
+        <spirit:userFileType>verilogTemplate</spirit:userFileType>
+      </spirit:file>
+    </spirit:fileSet>
+    <spirit:fileSet>
+      <spirit:name>xilinx_verilogsynthesiswrapper_view_fileset</spirit:name>
+      <spirit:file>
+        <spirit:name>hdl/ddr_responder_0.sv</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+    </spirit:fileSet>
+    <spirit:fileSet>
+      <spirit:name>xilinx_verilogbehavioralsimulation_view_fileset</spirit:name>
+      <spirit:file>
+        <spirit:name>hdl/responder_defines.vh</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>hdl/ddr_responder_0_macros.vh</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>hdl/model/ddr_model.sv</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+        <spirit:userFileType>USED_IN_simulation</spirit:userFileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>hdl/noc_na_v1_0_0_dc_common_define.vh</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+        <spirit:userFileType>USED_IN_simulation</spirit:userFileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>hdl/model/ddr_model_wrapper.sv</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+        <spirit:userFileType>USED_IN_simulation</spirit:userFileType>
+        <spirit:userFileType>NETLIST_SIMULATION</spirit:userFileType>
+      </spirit:file>
+    </spirit:fileSet>
+    <spirit:fileSet>
+      <spirit:name>xilinx_verilogsimulationwrapper_view_fileset</spirit:name>
+      <spirit:file>
+        <spirit:name>hdl/ddr_responder_0.sv</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+    </spirit:fileSet>
+    <spirit:fileSet>
+      <spirit:name>xilinx_versioninformation_view_fileset</spirit:name>
+      <spirit:file>
+        <spirit:name>doc/ddr_responder_v1_0_changelog.txt</spirit:name>
+        <spirit:userFileType>text</spirit:userFileType>
+      </spirit:file>
+    </spirit:fileSet>
+  </spirit:fileSets>
+  <spirit:description>DDR Responder Core for Versal</spirit:description>
+  <spirit:parameters>
+    <spirit:parameter>
+      <spirit:name>MODEL_TYPE</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.MODEL_TYPE" spirit:choiceRef="choice_list_f2f56aa3" spirit:order="2">XILINX_MODEL</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>CONTROLLERTYPE</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.CONTROLLERTYPE" spirit:choiceRef="choice_list_8bfe59d8" spirit:order="3">DDR4_SDRAM</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_MEMORY_DEVICETYPE</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.MC_MEMORY_DEVICETYPE" spirit:choiceRef="choice_list_34c5244e" spirit:order="4">Components</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_MEMORY_TIMEPERIOD0</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_MEMORY_TIMEPERIOD0" spirit:order="5">625</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_COMPONENT_WIDTH</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.MC_COMPONENT_WIDTH" spirit:order="6">x8</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_DATAWIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_DATAWIDTH" spirit:order="7">64</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_ROWADDRESSWIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_ROWADDRESSWIDTH" spirit:order="8">16</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_COLUMNADDRESSWIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_COLUMNADDRESSWIDTH" spirit:order="9">10</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_BG_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_BG_WIDTH" spirit:order="10">2</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_BA_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_BA_WIDTH" spirit:order="11">2</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_WRITE_DM_DBI</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.MC_WRITE_DM_DBI" spirit:choiceRef="choice_list_da58cfab" spirit:order="12">DM_NO_DBI</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_READ_DBI</spirit:name>
+      <spirit:value spirit:format="bool" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_READ_DBI" spirit:choiceRef="choice_list_7a7dde49" spirit:order="13">false</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_CASLATENCY</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_CASLATENCY" spirit:order="14">24</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_CASWRITELATENCY</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_CASWRITELATENCY" spirit:order="15">20</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LR_WIDTH</spirit:name>
+      <spirit:displayName>LR WIDTH</spirit:displayName>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LR_WIDTH" spirit:order="16">0</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_CS_WIDTH</spirit:name>
+      <spirit:displayName>CS WIDTH</spirit:displayName>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_CS_WIDTH" spirit:order="17">1</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_DQ_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_DQ_WIDTH" spirit:order="18">64</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_DQS_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_DQS_WIDTH" spirit:order="19">8</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_DM_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_DM_WIDTH" spirit:order="20">8</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_CK_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_CK_WIDTH" spirit:order="21">1</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_CKE_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_CKE_WIDTH" spirit:order="22">1</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_ADDR_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_ADDR_WIDTH" spirit:order="23">17</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_ODT_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_ODT_WIDTH" spirit:order="31">1</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_PIN_EFFICIENT</spirit:name>
+      <spirit:value spirit:format="bool" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_PIN_EFFICIENT" spirit:choiceRef="choice_list_7a7dde49" spirit:order="25">false</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_PARITY</spirit:name>
+      <spirit:value spirit:format="bool" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_PARITY" spirit:order="52">true</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_CH0_LP4_CHA_ENABLE</spirit:name>
+      <spirit:value spirit:format="bool" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_CH0_LP4_CHA_ENABLE" spirit:choiceRef="choice_list_7a7dde49" spirit:order="27">true</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_CH0_LP4_CHB_ENABLE</spirit:name>
+      <spirit:value spirit:format="bool" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_CH0_LP4_CHB_ENABLE" spirit:choiceRef="choice_list_7a7dde49" spirit:order="28">true</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_CH1_LP4_CHA_ENABLE</spirit:name>
+      <spirit:value spirit:format="bool" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_CH1_LP4_CHA_ENABLE" spirit:choiceRef="choice_list_7a7dde49" spirit:order="29">false</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_CH1_LP4_CHB_ENABLE</spirit:name>
+      <spirit:value spirit:format="bool" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_CH1_LP4_CHB_ENABLE" spirit:choiceRef="choice_list_7a7dde49" spirit:order="30">false</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_DQ_A_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_DQ_A_WIDTH" spirit:order="32">16</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_DQ_B_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_DQ_B_WIDTH" spirit:order="33">16</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_DQS_A_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_DQS_A_WIDTH" spirit:order="34">2</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_DQS_B_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_DQS_B_WIDTH" spirit:order="35">2</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_DMI_A_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_DMI_A_WIDTH" spirit:order="36">2</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_DMI_B_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_DMI_B_WIDTH" spirit:order="37">2</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_CA_A_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_CA_A_WIDTH" spirit:order="38">6</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_CA_B_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_CA_B_WIDTH" spirit:order="39">6</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_CKT_A_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_CKT_A_WIDTH" spirit:order="40">1</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_CKT_B_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_CKT_B_WIDTH" spirit:order="41">1</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_CKE_A_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_CKE_A_WIDTH" spirit:order="42">2</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_CKE_B_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_CKE_B_WIDTH" spirit:order="43">2</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_CS_A_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_CS_A_WIDTH" spirit:order="44">2</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_CS_B_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_CS_B_WIDTH" spirit:order="45">2</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_RESETN_WIDTH</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_RESETN_WIDTH" spirit:order="46">1</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_RANK</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_RANK" spirit:order="47">1</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_SLOT</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.MC_SLOT" spirit:choiceRef="choice_list_09ec3310" spirit:order="48">Single</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_STACKHEIGHT</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_STACKHEIGHT" spirit:order="49">1</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MEMORY_RESPONDER_TYPE</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.MEMORY_RESPONDER_TYPE" spirit:choiceRef="choice_list_062d4409" spirit:order="50">DDR4</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_RCD_DELAY</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_RCD_DELAY" spirit:order="51">0</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_PARITYLATENCY</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_PARITYLATENCY" spirit:order="53">0</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_TDQSCK_MIN</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_TDQSCK_MIN" spirit:order="54">1500</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_TDQSCK_MAX</spirit:name>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_TDQSCK_MAX" spirit:order="55">3500</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_TDQSS_MIN</spirit:name>
+      <spirit:value spirit:format="float" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_TDQSS_MIN" spirit:order="56">0.75</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_TDQSS_MAX</spirit:name>
+      <spirit:value spirit:format="float" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_TDQSS_MAX" spirit:order="57">1.25</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>DDR4_CONTROLLERTYPE</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.DDR4_CONTROLLERTYPE" spirit:order="58">HARD_MC</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_CLAMSHELL</spirit:name>
+      <spirit:value spirit:format="bool" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_CLAMSHELL" spirit:order="59">false</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_INTF</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_INTF" spirit:order="60">CH0_LPDDR4</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_EN_PERF_STATS</spirit:name>
+      <spirit:value spirit:format="bool" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_EN_PERF_STATS" spirit:order="61">false</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_MEMORY_SPEEDGRADE</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.MC_MEMORY_SPEEDGRADE" spirit:order="62">DDR4-3200AC(24-24-24)</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_COMPONENT_DENSITY</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.MC_COMPONENT_DENSITY" spirit:order="63">4Gb</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_CA_MIRROR</spirit:name>
+      <spirit:value spirit:format="bool" spirit:resolve="user" spirit:id="PARAM_VALUE.MC_CA_MIRROR" spirit:choiceRef="choice_list_e42ba42f" spirit:order="64">false</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>MC_LP4_OPERATING_TEMP</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.MC_LP4_OPERATING_TEMP" spirit:choiceRef="choice_pairs_71c3c041" spirit:order="65">STANDARD</spirit:value>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>Component_Name</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.Component_Name" spirit:order="1">ddr_responder_0</spirit:value>
+    </spirit:parameter>
+  </spirit:parameters>
+  <spirit:vendorExtensions>
+    <xilinx:coreExtensions>
+      <xilinx:displayName>DDR Responder Core</xilinx:displayName>
+      <xilinx:coreRevision>5</xilinx:coreRevision>
+      <xilinx:configElementInfos>
+        <xilinx:configElementInfo xilinx:referenceId="PARAM_VALUE.MC_READ_DBI" xilinx:valueSource="user"/>
+      </xilinx:configElementInfos>
+    </xilinx:coreExtensions>
+    <xilinx:packagingInfo>
+      <xilinx:xilinxVersion>2022.2</xilinx:xilinxVersion>
+      <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="63881abf"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="5c117431"/>
+      <xilinx:checksum xilinx:scope="ports" xilinx:value="36a73bd5"/>
+      <xilinx:checksum xilinx:scope="parameters" xilinx:value="6e963f26"/>
+    </xilinx:packagingInfo>
+  </spirit:vendorExtensions>
+</spirit:component>

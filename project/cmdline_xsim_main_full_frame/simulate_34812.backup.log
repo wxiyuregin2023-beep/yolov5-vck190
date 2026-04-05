@@ -1,0 +1,367 @@
+#-----------------------------------------------------------
+# xsim v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Fri Apr  3 16:31:21 2026
+# Process ID: 34812
+# Current directory: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim_main_full_frame
+# Command line: xsim.exe -log simulate.log -mode tcl -source {xsim.dir/tb_vck190_yolov5_cmdline/xsim_script.tcl}
+# Log file: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim_main_full_frame/simulate.log
+# Journal file: C:/Users/LOCC/Desktop/yolov5/fpga/project/cmdline_xsim_main_full_frame\xsim.jou
+# Running On: DESKTOP-ISTDRED, OS: Windows, CPU Frequency: 3110 MHz, CPU Physical cores: 12, Host memory: 16892 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_vck190_yolov5_cmdline/xsim_script.tcl
+# xsim {tb_vck190_yolov5_cmdline} -autoloadwcfg -tclbatch {run_all.tcl} -onfinish quit -protoinst {protoinst_files/bd_b846.protoinst} -protoinst {protoinst_files/vck190_noc_ddr_bd.protoinst} -protoinst {protoinst_files/xlnoc.protoinst}
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/bd_b846.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst//S00_AXI_nmu/SAXI4
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst//S01_AXI_nmu/SAXI4
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i/axi_noc_0/inst//S02_AXI_nmu/SAXI4
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/vck190_noc_ddr_bd.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i//axi_noc_0/S00_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i//axi_noc_0/S01_AXI
+INFO: [Wavedata 42-564]   Found protocol instance at /tb_vck190_yolov5/dut/vck190_yolov5_top_i/u_noc_ddr_bd/vck190_noc_ddr_bd_i//axi_noc_0/S02_AXI
+INFO: [Wavedata 42-565] Reading protoinst file protoinst_files/xlnoc.protoinst
+Time resolution is 1 ps
+source run_all.tcl
+## run all
+File : nocattrs.dat Opened Successfully for IP bd_b846_MC0_ddrc_0
+S80 is ACTIVE
+Updating  bd_b846_S00_AXI_nmu_0 and nocattrs.dat
+Updating  bd_b846_S01_AXI_nmu_0 and nocattrs.dat
+Updating  bd_b846_S02_AXI_nmu_0 and nocattrs.dat
+Info: tb_vck190_yolov5.dut.vck190_yolov5_top_i.u_noc_ddr_bd.vck190_noc_ddr_bd_i.axi_noc_0.inst.MC0_ddrc.inst.noc_ddr4_phy.inst.u_ddr4mc_top,initDone raised at  356.00 ns 
+Time: 356 ns  Iteration: 10
+[500.00 ns] INFO: testbench asserted reset low.
+[1000.00 ns] INFO: testbench released reset.
+[1300.00 ns] INFO: entering DDR preload.
+[1300.00 ns] INFO: preload burst start addr=0x0000000000000000 beats=54
+[1300.05 ns] DDR RESP CLK edge ck_t=0 ck_c=1
+[1300.55 ns] DDR RESP CLK edge ck_t=1 ck_c=0
+[1301.05 ns] DDR RESP CLK edge ck_t=0 ck_c=1
+[1301.55 ns] DDR RESP CLK edge ck_t=1 ck_c=0
+[1302.05 ns] DDR RESP CLK edge ck_t=0 ck_c=1
+[1302.55 ns] DDR RESP CLK edge ck_t=1 ck_c=0
+[1306.00 ns] INFO: preload burst AW handshake addr=0x0000000000000000 len=54
+[1306.00 ns] AXI FMAP WR AW addr=0x0000000000000000 len=54 [preload]
+[1314.00 ns] INFO: preload burst W handshake addr=0x0000000000000000 beat=1/54
+[1322.00 ns] INFO: preload burst W handshake addr=0x0000000000000040 beat=2/54
+[1330.00 ns] INFO: preload burst W handshake addr=0x0000000000000080 beat=3/54
+[1338.00 ns] INFO: preload burst W handshake addr=0x00000000000000c0 beat=4/54
+[1396.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1396.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=00 ba=00 adr=0x00000
+[1397.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=00 ba=00 adr=0x00000
+[1397.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1400.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1400.05 ns] DDR RESP CMD reset_n=1 act_n=0 cs_n=0 cke=1 odt=0 bg=01 ba=00 adr=0x00000
+[1401.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=01 ba=00 adr=0x00000
+[1401.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1408.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=0 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1408.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=0 cke=1 odt=0 bg=00 ba=00 adr=0x10008
+[1409.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=00 ba=00 adr=0x10008
+[1409.05 ns] DDR RESP CMD reset_n=1 act_n=1 cs_n=1 cke=1 odt=0 bg=11 ba=11 adr=0x1ffff
+[1416.55 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0000
+[1417.05 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0000
+[1417.30 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0c06
+[1417.55 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0c06
+[1417.80 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0003
+[1418.05 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0003
+[1418.30 ns] DDR RESP DATA dm=ff dqs_t=00 dqs_c=ff dq[15:0]=0x0001
+[1418.55 ns] DDR RESP DATA dm=ff dqs_t=ff dqs_c=00 dq[15:0]=0x0001
+[9998.00 ns] INFO: preload progress beats=1024/19258 addr=0x000000001000f140
+[18590.00 ns] INFO: preload progress beats=2048/19258 addr=0x000000001001f140
+[27182.00 ns] INFO: preload progress beats=3072/19258 addr=0x000000001002f140
+[35774.00 ns] INFO: preload progress beats=4096/19258 addr=0x000000001003f140
+[44366.00 ns] INFO: preload progress beats=5120/19258 addr=0x000000001004f140
+[52958.00 ns] INFO: preload progress beats=6144/19258 addr=0x000000001005f140
+[61550.00 ns] INFO: preload progress beats=7168/19258 addr=0x000000001006f140
+[70142.00 ns] INFO: preload progress beats=8192/19258 addr=0x000000001007f140
+[78734.00 ns] INFO: preload progress beats=9216/19258 addr=0x000000001008f140
+[87326.00 ns] INFO: preload progress beats=10240/19258 addr=0x000000001009f140
+[95934.00 ns] INFO: preload progress beats=11264/19258 addr=0x00000000100af140
+[104526.00 ns] INFO: preload progress beats=12288/19258 addr=0x00000000100bf140
+[113118.00 ns] INFO: preload progress beats=13312/19258 addr=0x00000000100cf140
+[121710.00 ns] INFO: preload progress beats=14336/19258 addr=0x00000000100df140
+[130302.00 ns] INFO: preload progress beats=15360/19258 addr=0x00000000100ef140
+[138894.00 ns] INFO: preload progress beats=16384/19258 addr=0x00000000100ff140
+[147486.00 ns] INFO: preload progress beats=17408/19258 addr=0x000000001010f140
+[156078.00 ns] INFO: preload progress beats=18432/19258 addr=0x000000001011f140
+[162986.00 ns] INFO: preload progress beats=19258/19258 addr=0x000000001012bfc0
+[163078.00 ns] INFO: DDR preload completed. files=5 bytes=1232480 beats=19258 fmap_base=0x10000000 weight_base=0x00000000
+[163078.00 ns] INFO: DDR responder monitor enabled.
+[163086.00 ns] INFO: start asserted after DDR preload and PHY/Responder boot window.
+[163090.00 ns] INFO: fmap load started for layer=1 src=0x10000000 bank=0 inputs=1
+[163090.00 ns] INFO: feature_map_pool frame-stream load_start layer=1 src=0x10000000 dst=0x1012c000
+[163094.00 ns] MILESTONE: fmap_load_done layer=1 bank=0
+[163094.00 ns] SNAPSHOT fmap_load_done done=0 accel_done=0 sched_done=0 hc_state=1 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=1
+[163094.00 ns] SNAPSHOT fmap_load_done wgt_reads=0 fmap_reads=0 fmap_writes=0 fmap_write_resps=0 weight_done=0 fmap_load_done=1 conv_done=0 fmap_store_done=0
+[163094.00 ns] SNAPSHOT fmap_load_done fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=0 frame_store_wait=0 frame_conv_started=0 frame_conv_done_q=0
+[163094.00 ns] SNAPSHOT fmap_load_done frame_px_valid=0 frame_px_ready=0 emit_x=0 rd_row=0 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[163094.00 ns] SNAPSHOT fmap_load_done frame_win_state=0 load_x=0 load_y=0 emit_row=0 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[163094.00 ns] SNAPSHOT fmap_load_done wr_cmd_valid=0 wr_cmd_ready=1 wr_cmd_open=0 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=0 fifo_count=0 half=0 beats_remaining=51200 burst_sent=0 burst_size=0
+[163094.00 ns] SNAPSHOT fmap_load_done first_layer_bytes=0/3276800 beats=0 dump_done=0
+[163106.00 ns] AXI WGT  AR addr=0x0000000002000000 len=2
+[163254.00 ns] AXI WGT  AR addr=0x0000000002000080 len=1
+[163386.00 ns] AXI WGT  AR addr=0x00000000020000c0 len=1
+[163518.00 ns] AXI WGT  AR addr=0x0000000000000000 len=54
+[163926.00 ns] INFO: weight_reader done bank=0 quant=1 base=0x00000000 param=0x02000000 bias0=-24996 m0=557 n0=-20 w000=0 w001=4 w002=4
+[163930.00 ns] MILESTONE: weight_done layer=1
+[163930.00 ns] SNAPSHOT weight_done done=0 accel_done=0 sched_done=0 hc_state=2 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[163930.00 ns] SNAPSHOT weight_done wgt_reads=4 fmap_reads=0 fmap_writes=0 fmap_write_resps=0 weight_done=1 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[163930.00 ns] SNAPSHOT weight_done fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=0 frame_store_wait=0 frame_conv_started=0 frame_conv_done_q=0
+[163930.00 ns] SNAPSHOT weight_done frame_px_valid=0 frame_px_ready=0 emit_x=0 rd_row=0 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[163930.00 ns] SNAPSHOT weight_done frame_win_state=0 load_x=0 load_y=0 emit_row=0 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[163930.00 ns] SNAPSHOT weight_done wr_cmd_valid=0 wr_cmd_ready=1 wr_cmd_open=0 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=0 fifo_count=0 half=0 beats_remaining=51200 burst_sent=0 burst_size=0
+[163930.00 ns] SNAPSHOT weight_done first_layer_bytes=0/3276800 beats=0 dump_done=0
+[163930.00 ns] INFO: weight_tile snapshot nonzero_count=2738 first_row={0,4,4,9,5,5,3,8,9}
+[163942.00 ns] AXI FMAP RD AR addr=0x0000000010000000 len=10
+[163942.00 ns] AXI FMAP WR AW addr=0x000000001012c000 len=256          
+[164150.00 ns] AXI FMAP RD AR addr=0x0000000010064000 len=10
+[164346.00 ns] AXI FMAP RD AR addr=0x00000000100c8000 len=10
+[164550.00 ns] MILESTONE: layer1 first frame pixel handshake px={114,114,114}
+[164550.00 ns] SNAPSHOT layer1_first_frame_pixel done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[164550.00 ns] SNAPSHOT layer1_first_frame_pixel wgt_reads=4 fmap_reads=3 fmap_writes=1 fmap_write_resps=0 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[164550.00 ns] SNAPSHOT layer1_first_frame_pixel fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[164550.00 ns] SNAPSHOT layer1_first_frame_pixel frame_px_valid=1 frame_px_ready=1 emit_x=0 rd_row=0 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[164550.00 ns] SNAPSHOT layer1_first_frame_pixel frame_win_state=1 load_x=0 load_y=0 emit_row=0 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[164550.00 ns] SNAPSHOT layer1_first_frame_pixel wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=51200 burst_sent=0 burst_size=256
+[164550.00 ns] SNAPSHOT layer1_first_frame_pixel first_layer_bytes=0/3276800 beats=0 dump_done=0
+[167114.00 ns] AXI FMAP RD AR addr=0x0000000010000280 len=10
+[167298.00 ns] AXI FMAP RD AR addr=0x0000000010064280 len=10
+[167482.00 ns] AXI FMAP RD AR addr=0x00000000100c8280 len=10
+[168078.00 ns] WATCHDOG: no completion yet, idle_for=3528.00 ns progress_events=3
+[168078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[168078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=6 fmap_writes=1 fmap_write_resps=0 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[168078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[168078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=104 rd_row=1 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[168078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=104 load_y=1 emit_row=0 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[168078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=51200 burst_sent=0 burst_size=256
+[168078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[170226.00 ns] AXI FMAP RD AR addr=0x0000000010000500 len=10
+[170422.00 ns] AXI FMAP RD AR addr=0x0000000010064500 len=10
+[173078.00 ns] WATCHDOG: no completion yet, idle_for=8528.00 ns progress_events=3
+[173078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[173078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=9 fmap_writes=1 fmap_write_resps=0 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[173078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[173078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=567 rd_row=2 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[173078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=567 load_y=2 emit_row=0 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[173078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=51200 burst_sent=0 burst_size=256
+[173078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[176482.00 ns] MILESTONE: layer1 first window valid x=0 y=0 w00={0,0,0}
+[176482.00 ns] SNAPSHOT layer1_first_window_valid done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[176482.00 ns] SNAPSHOT layer1_first_window_valid wgt_reads=4 fmap_reads=12 fmap_writes=1 fmap_write_resps=0 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[176482.00 ns] SNAPSHOT layer1_first_window_valid fmp_store_busy=0 frame_mode=1 frame_rd_active=1 frame_emit_active=0 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[176482.00 ns] SNAPSHOT layer1_first_window_valid frame_px_valid=0 frame_px_ready=0 emit_x=0 rd_row=4 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[176482.00 ns] SNAPSHOT layer1_first_window_valid frame_win_state=2 load_x=0 load_y=4 emit_row=0 emit_col=0 flush_row=319 win_valid=1 win_done=0
+[176482.00 ns] SNAPSHOT layer1_first_window_valid wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=51200 burst_sent=0 burst_size=256
+[176482.00 ns] SNAPSHOT layer1_first_window_valid first_layer_bytes=0/3276800 beats=0 dump_done=0
+[176486.00 ns] MILESTONE: layer1 first conv_valid x=0 y=0 out0=-3876 out1=10488
+[176486.00 ns] SNAPSHOT layer1_first_conv_valid done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[176486.00 ns] SNAPSHOT layer1_first_conv_valid wgt_reads=4 fmap_reads=12 fmap_writes=1 fmap_write_resps=0 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[176486.00 ns] SNAPSHOT layer1_first_conv_valid fmp_store_busy=0 frame_mode=1 frame_rd_active=1 frame_emit_active=0 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[176486.00 ns] SNAPSHOT layer1_first_conv_valid frame_px_valid=0 frame_px_ready=0 emit_x=0 rd_row=4 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[176486.00 ns] SNAPSHOT layer1_first_conv_valid frame_win_state=2 load_x=0 load_y=4 emit_row=0 emit_col=1 flush_row=319 win_valid=1 win_done=0
+[176486.00 ns] SNAPSHOT layer1_first_conv_valid wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=51200 burst_sent=0 burst_size=256
+[176486.00 ns] SNAPSHOT layer1_first_conv_valid first_layer_bytes=0/3276800 beats=0 dump_done=0
+[178078.00 ns] WATCHDOG: no completion yet, idle_for=1592.00 ns progress_events=5
+[178078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[178078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=15 fmap_writes=1 fmap_write_resps=0 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[178078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[178078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=79 rd_row=4 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[178078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=79 load_y=4 emit_row=0 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[178078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=51200 burst_sent=160 burst_size=256
+[178078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[183078.00 ns] WATCHDOG: no completion yet, idle_for=6592.00 ns progress_events=5
+[183078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[183078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=18 fmap_writes=1 fmap_write_resps=0 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[183078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[183078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=551 rd_row=5 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[183078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=551 load_y=5 emit_row=0 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[183078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=51200 burst_sent=160 burst_size=256
+[183078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[184302.00 ns] AXI FMAP WR B resp=0           layer=255
+[184306.00 ns] INFO: frame store wr_done remaining_beats=50944 next_addr=0x10130000 fifo_count=12 half=1
+[184314.00 ns] AXI FMAP WR AW addr=0x0000000010130000 len=256          
+[188078.00 ns] WATCHDOG: no completion yet, idle_for=11592.00 ns progress_events=5
+[188078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[188078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=24 fmap_writes=2 fmap_write_resps=1 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[188078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=1 frame_emit_active=0 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[188078.00 ns] SNAPSHOT watchdog frame_px_valid=0 frame_px_ready=1 emit_x=0 rd_row=7 rd_ch=2 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[188078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=0 load_y=7 emit_row=1 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[188078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=50944 burst_sent=64 burst_size=256
+[188078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[193078.00 ns] WATCHDOG: no completion yet, idle_for=16592.00 ns progress_events=5
+[193078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[193078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=27 fmap_writes=2 fmap_write_resps=1 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[193078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[193078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=276 rd_row=8 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[193078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=276 load_y=8 emit_row=2 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[193078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=50944 burst_sent=224 burst_size=256
+[193078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[198038.00 ns] AXI FMAP WR B resp=0           layer=255
+[198042.00 ns] INFO: frame store wr_done remaining_beats=50688 next_addr=0x10134000 fifo_count=12 half=1
+[198050.00 ns] AXI FMAP WR AW addr=0x0000000010134000 len=256          
+[198078.00 ns] WATCHDOG: no completion yet, idle_for=21592.00 ns progress_events=5
+[198078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[198078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=33 fmap_writes=3 fmap_write_resps=2 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[198078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=1 frame_emit_active=0 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[198078.00 ns] SNAPSHOT watchdog frame_px_valid=0 frame_px_ready=0 emit_x=0 rd_row=10 rd_ch=2 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[198078.00 ns] SNAPSHOT watchdog frame_win_state=2 load_x=0 load_y=10 emit_row=3 emit_col=99 flush_row=319 win_valid=1 win_done=0
+[198078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=1 wr_data_ready=1 fifo_count=13 half=0 beats_remaining=50688 burst_sent=3 burst_size=256
+[198078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[203078.00 ns] WATCHDOG: no completion yet, idle_for=26592.00 ns progress_events=5
+[203078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[203078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=36 fmap_writes=3 fmap_write_resps=2 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[203078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[203078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=242 rd_row=11 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[203078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=242 load_y=11 emit_row=3 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[203078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=50688 burst_sent=128 burst_size=256
+[203078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[205794.00 ns] AXI FMAP WR B resp=0           layer=255
+[205798.00 ns] INFO: frame store wr_done remaining_beats=50432 next_addr=0x10138000 fifo_count=12 half=1
+[205806.00 ns] AXI FMAP WR AW addr=0x0000000010138000 len=256          
+[208078.00 ns] WATCHDOG: no completion yet, idle_for=31592.00 ns progress_events=5
+[208078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[208078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=39 fmap_writes=4 fmap_write_resps=3 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[208078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[208078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=532 rd_row=12 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[208078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=532 load_y=12 emit_row=4 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[208078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=50432 burst_sent=32 burst_size=256
+[208078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[213078.00 ns] WATCHDOG: no completion yet, idle_for=36592.00 ns progress_events=5
+[213078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[213078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=45 fmap_writes=4 fmap_write_resps=3 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[213078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[213078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=35 rd_row=14 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[213078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=35 load_y=14 emit_row=5 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[213078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=50432 burst_sent=192 burst_size=256
+[213078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[218078.00 ns] WATCHDOG: no completion yet, idle_for=41592.00 ns progress_events=5
+[218078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[218078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=48 fmap_writes=4 fmap_write_resps=3 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[218078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[218078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=498 rd_row=15 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[218078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=498 load_y=15 emit_row=5 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[218078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=50432 burst_sent=192 burst_size=256
+[218078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[219258.00 ns] AXI FMAP WR B resp=0           layer=255
+[219262.00 ns] INFO: frame store wr_done remaining_beats=50176 next_addr=0x1013c000 fifo_count=12 half=1
+[219270.00 ns] AXI FMAP WR AW addr=0x000000001013c000 len=256          
+[223078.00 ns] WATCHDOG: no completion yet, idle_for=46592.00 ns progress_events=5
+[223078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[223078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=54 fmap_writes=5 fmap_write_resps=4 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[223078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[223078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=10 rd_row=17 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[223078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=10 load_y=17 emit_row=6 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[223078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=50176 burst_sent=96 burst_size=256
+[223078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[226978.00 ns] AXI FMAP WR B resp=0           layer=255
+[226990.00 ns] AXI FMAP WR AW addr=0x0000000010140000 len=256          
+[228078.00 ns] WATCHDOG: no completion yet, idle_for=51592.00 ns progress_events=5
+[228078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[228078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=57 fmap_writes=6 fmap_write_resps=5 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[228078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[228078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=300 rd_row=18 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[228078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=300 load_y=18 emit_row=7 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[228078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=49920 burst_sent=0 burst_size=256
+[228078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[233078.00 ns] WATCHDOG: no completion yet, idle_for=56592.00 ns progress_events=5
+[233078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[233078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=63 fmap_writes=6 fmap_write_resps=5 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[233078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=1 frame_emit_active=0 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[233078.00 ns] SNAPSHOT watchdog frame_px_valid=0 frame_px_ready=0 emit_x=0 rd_row=20 rd_ch=2 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[233078.00 ns] SNAPSHOT watchdog frame_win_state=2 load_x=0 load_y=20 emit_row=8 emit_col=132 flush_row=319 win_valid=1 win_done=0
+[233078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=1 wr_data_ready=1 fifo_count=0 half=1 beats_remaining=49920 burst_sent=64 burst_size=256
+[233078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[238078.00 ns] WATCHDOG: no completion yet, idle_for=61592.00 ns progress_events=5
+[238078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[238078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=66 fmap_writes=6 fmap_write_resps=5 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[238078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[238078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=278 rd_row=21 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[238078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=278 load_y=21 emit_row=8 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[238078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=49920 burst_sent=160 burst_size=256
+[238078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[240394.00 ns] AXI FMAP WR B resp=0           layer=255
+[240406.00 ns] AXI FMAP WR AW addr=0x0000000010144000 len=256          
+[243078.00 ns] WATCHDOG: no completion yet, idle_for=66592.00 ns progress_events=5
+[243078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[243078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=69 fmap_writes=7 fmap_write_resps=6 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[243078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[243078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=568 rd_row=22 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[243078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=568 load_y=22 emit_row=9 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[243078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=49664 burst_sent=64 burst_size=256
+[243078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[248078.00 ns] WATCHDOG: no completion yet, idle_for=71592.00 ns progress_events=5
+[248078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[248078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=75 fmap_writes=7 fmap_write_resps=6 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[248078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[248078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=0 emit_x=0 rd_row=24 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[248078.00 ns] SNAPSHOT watchdog frame_win_state=2 load_x=0 load_y=24 emit_row=10 emit_col=305 flush_row=319 win_valid=1 win_done=0
+[248078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=0 fifo_count=1 half=0 beats_remaining=49664 burst_sent=215 burst_size=256
+[248078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[253078.00 ns] WATCHDOG: no completion yet, idle_for=76592.00 ns progress_events=5
+[253078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[253078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=78 fmap_writes=7 fmap_write_resps=6 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[253078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[253078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=442 rd_row=25 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[253078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=442 load_y=25 emit_row=10 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[253078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=49664 burst_sent=224 burst_size=256
+[253078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[254226.00 ns] AXI FMAP WR B resp=0           layer=255
+[254238.00 ns] AXI FMAP WR AW addr=0x0000000010148000 len=256          
+[258078.00 ns] WATCHDOG: no completion yet, idle_for=81592.00 ns progress_events=5
+[258078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[258078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=83 fmap_writes=8 fmap_write_resps=7 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[258078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=1 frame_emit_active=0 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[258078.00 ns] SNAPSHOT watchdog frame_px_valid=0 frame_px_ready=1 emit_x=0 rd_row=27 rd_ch=1 rd_bytes=448 rd_data_valid=1 rd_data_last=0
+[258078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=0 load_y=27 emit_row=11 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[258078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=49408 burst_sent=128 burst_size=256
+[258078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[261982.00 ns] AXI FMAP WR B resp=0           layer=255
+[263078.00 ns] WATCHDOG: no completion yet, idle_for=86592.00 ns progress_events=5
+[263078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[263078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=87 fmap_writes=9 fmap_write_resps=8 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[263078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[263078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=235 rd_row=28 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[263078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=235 load_y=28 emit_row=12 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[263078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=49152 burst_sent=32 burst_size=256
+[263078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[268078.00 ns] WATCHDOG: no completion yet, idle_for=91592.00 ns progress_events=5
+[268078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[268078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=92 fmap_writes=9 fmap_write_resps=8 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[268078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=1 frame_emit_active=0 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[268078.00 ns] SNAPSHOT watchdog frame_px_valid=0 frame_px_ready=0 emit_x=0 rd_row=30 rd_ch=1 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[268078.00 ns] SNAPSHOT watchdog frame_win_state=2 load_x=0 load_y=30 emit_row=13 emit_col=58 flush_row=319 win_valid=1 win_done=0
+[268078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=1 wr_data_ready=1 fifo_count=0 half=1 beats_remaining=49152 burst_sent=59 burst_size=256
+[268078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[273078.00 ns] WATCHDOG: no completion yet, idle_for=96592.00 ns progress_events=5
+[273078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[273078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=96 fmap_writes=9 fmap_write_resps=8 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[273078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[273078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=198 rd_row=31 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[273078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=198 load_y=31 emit_row=13 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[273078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=49152 burst_sent=192 burst_size=256
+[273078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[278078.00 ns] WATCHDOG: no completion yet, idle_for=101592.00 ns progress_events=5
+[278078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[278078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=99 fmap_writes=10 fmap_write_resps=9 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[278078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[278078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=488 rd_row=32 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[278078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=488 load_y=32 emit_row=14 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[278078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=48896 burst_sent=96 burst_size=256
+[278078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[283078.00 ns] WATCHDOG: no completion yet, idle_for=106592.00 ns progress_events=5
+[283078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[283078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=105 fmap_writes=10 fmap_write_resps=9 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[283078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[283078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=0 rd_row=34 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[283078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=0 load_y=34 emit_row=15 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[283078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=1 wr_data_ready=1 fifo_count=0 half=1 beats_remaining=48896 burst_sent=254 burst_size=256
+[283078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0
+[288078.00 ns] WATCHDOG: no completion yet, idle_for=111592.00 ns progress_events=5
+[288078.00 ns] SNAPSHOT watchdog done=0 accel_done=0 sched_done=0 hc_state=3 active_layer=1 target_store_seen=0 store_layer=0 store_valid=0 pending_load_layer=1 pending_load_valid=0
+[288078.00 ns] SNAPSHOT watchdog wgt_reads=4 fmap_reads=108 fmap_writes=11 fmap_write_resps=10 weight_done=0 fmap_load_done=0 conv_done=0 fmap_store_done=0
+[288078.00 ns] SNAPSHOT watchdog fmp_store_busy=0 frame_mode=1 frame_rd_active=0 frame_emit_active=1 frame_store_wait=0 frame_conv_started=1 frame_conv_done_q=0
+[288078.00 ns] SNAPSHOT watchdog frame_px_valid=1 frame_px_ready=1 emit_x=472 rd_row=35 rd_ch=0 rd_bytes=0 rd_data_valid=0 rd_data_last=0
+[288078.00 ns] SNAPSHOT watchdog frame_win_state=1 load_x=472 load_y=35 emit_row=15 emit_col=0 flush_row=319 win_valid=0 win_done=0
+[288078.00 ns] SNAPSHOT watchdog wr_cmd_valid=0 wr_cmd_ready=0 wr_cmd_open=1 wr_wait_resp=0 wr_data_valid=0 wr_data_ready=1 fifo_count=0 half=0 beats_remaining=48640 burst_sent=0 burst_size=256
+[288078.00 ns] SNAPSHOT watchdog first_layer_bytes=0/3276800 beats=0 dump_done=0

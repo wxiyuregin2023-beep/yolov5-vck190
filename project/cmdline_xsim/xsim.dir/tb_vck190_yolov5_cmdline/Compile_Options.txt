@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "xlconstant_v1_1_7" -L "uvm" -L "unisims_ver" -L "unimacro_ver" -L "secureip" -L "xpm" -L "noc_nps_v1_0_0" --snapshot "tb_vck190_yolov5_cmdline" "xil_defaultlib.tb_vck190_yolov5" "xil_defaultlib.glbl" -log "elaborate.log" 

@@ -1,0 +1,1 @@
+xsim {tb_vck190_yolov5_cmdline} -autoloadwcfg -tclbatch {run_all.tcl} -onfinish quit -protoinst {protoinst_files/bd_b846.protoinst} -protoinst {protoinst_files/vck190_noc_ddr_bd.protoinst} -protoinst {protoinst_files/xlnoc.protoinst}

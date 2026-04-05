@@ -1,0 +1,30 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Thu Apr  2 15:16:34 2026
+# Process ID: 159248
+# Current directory: C:/Users/LOCC/Desktop/yolov5/fpga/project
+# Command line: vivado.exe -mode batch -source check_sim_scripts.tcl
+# Log file: C:/Users/LOCC/Desktop/yolov5/fpga/project/vivado.log
+# Journal file: C:/Users/LOCC/Desktop/yolov5/fpga/project\vivado.jou
+# Running On: DESKTOP-ISTDRED, OS: Windows, CPU Frequency: 3110 MHz, CPU Physical cores: 12, Host memory: 16892 MB
+#-----------------------------------------------------------
+CRITICAL WARNING: [Common 17-741] No write access right to the local Tcl store at 'C'. XilinxTclStore is reverted to the installation area. If you want to use local Tcl Store, please change the access right and relaunch Vivado.
+source check_sim_scripts.tcl
+# open_project project.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2022.2/data/ip'.
+open_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:25 . Memory (MB): peak = 1094.039 ; gain = 209.523
+# set_param project.enableCentralSimRepo 0
+# set_property top vck190_yolov5_top [get_filesets sources_1]
+# set_property top tb_vck190_yolov5 [get_filesets sim_1]
+# update_compile_order -fileset sources_1
+# update_compile_order -fileset sim_1
+update_compile_order: Time (s): cpu = 00:00:00 ; elapsed = 00:00:11 . Memory (MB): peak = 1094.039 ; gain = 0.000
+# launch_simulation -scripts_only -run_dir {C:/Users/LOCC/Desktop/yolov5/fpga/project/.simcheck/xsim}
+ERROR: [Common 17-170] Unknown option '-run_dir', please type 'launch_simulation -help' for usage info.
+INFO: [Common 17-206] Exiting Vivado at Thu Apr  2 15:17:15 2026...

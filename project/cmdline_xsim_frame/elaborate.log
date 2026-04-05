@@ -1,0 +1,21 @@
+Vivado Simulator v2022.2
+Copyright 1986-1999, 2001-2022 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2022.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib --snapshot tb_frame_conv6_first_layer xil_defaultlib.tb_frame_conv6_first_layer xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4100] "C:/Users/LOCC/Desktop/yolov5/fpga/tb_frame_conv6_first_layer.sv" Line 3. Module tb_frame_conv6_first_layer has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/Users/LOCC/Desktop/yolov5/fpga/tb_frame_conv6_first_layer.sv" Line 3. Module tb_frame_conv6_first_layer has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/Xilinx/Vivado/2022.2/data/verilog/src/glbl.v" Line 6. Module glbl has a timescale but at least one module in design doesn't have timescale.
+WARNING: [XSIM 43-4100] "C:/Xilinx/Vivado/2022.2/data/verilog/src/glbl.v" Line 6. Module glbl has a timescale but at least one module in design doesn't have timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.yolo_fpga_pkg
+Compiling module xil_defaultlib.frame_stream6_window_gen_default
+Compiling module xil_defaultlib.conv6_mac_core(OUT_CHANNELS=32,I...
+Compiling module xil_defaultlib.frame_conv6_first_layer
+Compiling module xil_defaultlib.tb_frame_conv6_first_layer
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_frame_conv6_first_layer

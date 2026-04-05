@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_frame_conv_layer_sim/xsimk.exe -runall -simmode gui -wdb tb_frame_conv_layer_sim.wdb -simrunnum 0 -socket 8652
+Design successfully loaded
+Design Loading Memory Usage: 18616 KB (Peak: 18616 KB)
+Design Loading CPU Usage: 109 ms

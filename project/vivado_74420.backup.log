@@ -1,0 +1,46 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Thu Mar 26 15:19:40 2026
+# Process ID: 74420
+# Current directory: C:/Users/LOCC/Desktop/yolov5/fpga/project
+# Command line: vivado.exe -mode batch -source c:\Users\LOCC\Desktop\yolov5\fpga\project\run_behav_sim.tcl
+# Log file: C:/Users/LOCC/Desktop/yolov5/fpga/project/vivado.log
+# Journal file: C:/Users/LOCC/Desktop/yolov5/fpga/project\vivado.jou
+# Running On: DESKTOP-ISTDRED, OS: Windows, CPU Frequency: 3110 MHz, CPU Physical cores: 12, Host memory: 16892 MB
+#-----------------------------------------------------------
+CRITICAL WARNING: [Common 17-741] No write access right to the local Tcl store at 'C'. XilinxTclStore is reverted to the installation area. If you want to use local Tcl Store, please change the access right and relaunch Vivado.
+source {c:\Users\LOCC\Desktop\yolov5\fpga\project\run_behav_sim.tcl}
+# open_project "c:/Users/LOCC/Desktop/yolov5/fpga/project/project.xpr"
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2022.2/data/ip'.
+open_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 1096.031 ; gain = 211.340
+# set_property top tb_vck190_yolov5 [get_filesets sim_1]
+# reset_simulation [get_filesets sim_1]
+INFO: [Vivado 12-2266] Removing simulation data...
+WARNING: [Vivado 12-3661] Failed to remove file:c:/Users/LOCC/Desktop/yolov5/fpga/project/project.sim/sim_1/behav/xsim/simulate.log
+WARNING: [Vivado 12-3661] Failed to remove file:c:/Users/LOCC/Desktop/yolov5/fpga/project/project.sim/sim_1/behav/xsim/tb_vck190_yolov5_behav.wdb
+WARNING: [Vivado 12-3661] Failed to remove file:c:/Users/LOCC/Desktop/yolov5/fpga/project/project.sim/sim_1/behav/xsim/trace_performance.txt
+WARNING: [Vivado 12-3661] Failed to remove file:c:/Users/LOCC/Desktop/yolov5/fpga/project/project.sim/sim_1/behav/xsim/trace_performance_dc.txt
+WARNING: [Vivado 12-3661] Failed to remove file:c:/Users/LOCC/Desktop/yolov5/fpga/project/project.sim/sim_1/behav/xsim/xelab.pb
+WARNING: [Vivado 12-3661] Failed to remove file:c:/Users/LOCC/Desktop/yolov5/fpga/project/project.sim/sim_1/behav/xsim/xsim.dir/tb_vck190_yolov5_behav/xsim.svtype
+WARNING: [Vivado 12-3661] Failed to remove file:c:/Users/LOCC/Desktop/yolov5/fpga/project/project.sim/sim_1/behav/xsim/xsim.dir/tb_vck190_yolov5_behav/xsim.xdbg
+WARNING: [Vivado 12-3661] Failed to remove file:c:/Users/LOCC/Desktop/yolov5/fpga/project/project.sim/sim_1/behav/xsim/xsim.dir/tb_vck190_yolov5_behav/xsimcrash.log
+WARNING: [Vivado 12-3661] Failed to remove file:c:/Users/LOCC/Desktop/yolov5/fpga/project/project.sim/sim_1/behav/xsim/xsim.dir/tb_vck190_yolov5_behav/xsimk.exe
+WARNING: [Vivado 12-3661] Failed to remove file:c:/Users/LOCC/Desktop/yolov5/fpga/project/project.sim/sim_1/behav/xsim/xsim.dir/tb_vck190_yolov5_behav/xsimkernel.log
+WARNING: [Vivado 12-4421] Failed to remove directory:c:/Users/LOCC/Desktop/yolov5/fpga/project/project.sim/sim_1/behav/xsim/xsim.dir/tb_vck190_yolov5_behav
+WARNING: [Vivado 12-4421] Failed to remove directory:c:/Users/LOCC/Desktop/yolov5/fpga/project/project.sim/sim_1/behav/xsim/xsim.dir
+INFO: [Vivado 12-2267] Reset complete
+# launch_simulation -simset sim_1 -mode behavioral
+Command: launch_simulation  -simset sim_1 -mode behavioral
+INFO: [Vivado 12-12493] Simulation top is 'tb_vck190_yolov5'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+boost::filesystem::remove: 另一个程序正在使用此文件，进程无法访问。: "c:/Users/LOCC/Desktop/yolov5/fpga/project/project.sim/sim_1/behav/xsim/simulate.log"
+    while executing
+"launch_simulation -simset sim_1 -mode behavioral"
+    (file "c:\Users\LOCC\Desktop\yolov5\fpga\project\run_behav_sim.tcl" line 6)
+INFO: [Common 17-206] Exiting Vivado at Thu Mar 26 15:20:00 2026...

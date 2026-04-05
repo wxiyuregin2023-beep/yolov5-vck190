@@ -1,0 +1,23 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.835007",
+   "Default View_TopLeft":"-269,-204",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port S_AXI_WGT -pg 1 -lvl 0 -x -100 -y 60 -defaultsOSRD
+preplace port S_AXI_FMAP_RD -pg 1 -lvl 0 -x -100 -y 80 -defaultsOSRD
+preplace port S_AXI_FMAP_WR -pg 1 -lvl 0 -x -100 -y 100 -defaultsOSRD
+preplace port ddr4_dimm1 -pg 1 -lvl 2 -x 300 -y 100 -defaultsOSRD
+preplace port port-id_pl_clk0 -pg 1 -lvl 0 -x -100 -y 120 -defaultsOSRD
+preplace inst axi_noc_0 -pg 1 -lvl 1 -x 110 -y 100 -defaultsOSRD
+preplace netloc pl_clk0_1 1 0 1 -80 120n
+preplace netloc S_AXI_FMAP_RD_1 1 0 1 NJ 80
+preplace netloc S_AXI_FMAP_WR_1 1 0 1 NJ 100
+preplace netloc S_AXI_WGT_1 1 0 1 NJ 60
+preplace netloc axi_noc_0_CH0_DDR4_0 1 1 1 N 100
+levelinfo -pg 1 -100 110 300
+pagesize -pg 1 -db -bbox -sgen -250 -10 420 980
+"
+}
+0

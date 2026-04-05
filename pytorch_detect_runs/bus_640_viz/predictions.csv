@@ -1,0 +1,6 @@
+Image Name,Prediction,Confidence
+bus.jpg,person,0.26
+bus.jpg,person,0.67
+bus.jpg,bus,0.71
+bus.jpg,person,0.73
+bus.jpg,person,0.79
